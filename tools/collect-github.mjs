@@ -3,6 +3,7 @@ import { getJson, sleep } from './lib/http.mjs';
 import { ROOT, today, readJson, writeJson, pruneDir, daysBetween } from './lib/util.mjs';
 import { diversify } from './lib/score.mjs';
 import { spamReason, spamScore } from './lib/spam.mjs';
+import { createSourceAuditor, sourceUnavailable } from './lib/repo-source.mjs';
 
 const WINDOWS = [
   { key: 'daily', days: 3, minStars: 2, pages: 4 },
@@ -56,6 +57,9 @@ export async function collectGithub(health) {
   const windows = {};
   const all = new Map();
   const filtered = {};
+  const sourceCache = readJson(join(ROOT, 'state/github-source.json'), {});
+  const audit = createSourceAuditor({ cache: sourceCache });
+  const sourceCounts = {};
 
   for (const w of WINDOWS) {
     const q = encodeURIComponent(`created:>${isoDaysAgo(w.days)} stars:>${w.minStars}`);
@@ -114,21 +118,37 @@ export async function collectGithub(health) {
       }))
       .sort((a, b) => b.hot - a.hot);
     // 同一 owner 只留一条；同一热点主题最多 2 条（19 条里 7 条同话题会让榜单失去信息量）
-    windows[key] = diversify(windows[key], { maxPerOwner: 1, maxPerTopic: 2 })
+    const checked = [];
+    for (const it of windows[key]) {
+      const sourceCheck = await audit(it);
+      sourceCounts[sourceCheck.status] = (sourceCounts[sourceCheck.status] ?? 0) + 1;
+      if (sourceUnavailable(sourceCheck)) continue;
+      checked.push({ ...it, sourceCheck });
+      if (diversify(checked, { maxPerOwner: 1, maxPerTopic: 2 }).length >= KEEP) break;
+    }
+    windows[key] = diversify(checked, { maxPerOwner: 1, maxPerTopic: 2 })
       .slice(0, KEEP)
       .map((it, i) => ({ ...it, rank: i + 1 }));
   }
 
-  const tracked = [...all.values()]
+  const trackedCandidates = [...all.values()]
     .map((it) => ({ ...it, ...velocityFor(it.fullName) }))
     .filter((it) => it.velocity != null && it.velocity > 0)
-    .sort((a, b) => b.velocity - a.velocity)
-    .slice(0, 30)
-    .map((it, i) => ({ ...it, rank: i + 1 }));
+    .sort((a, b) => b.velocity - a.velocity);
+  const tracked = [];
+  for (const it of trackedCandidates) {
+    const sourceCheck = await audit(it);
+    if (sourceUnavailable(sourceCheck)) continue;
+    tracked.push({ ...it, sourceCheck, rank: tracked.length + 1 });
+    if (tracked.length >= KEEP) break;
+  }
 
   const snapshot = Object.fromEntries([...all.values()].map((it) => [it.fullName, it.stars]));
   writeJson(join(ROOT, 'state/github', `${DATE}.json`), snapshot);
   pruneDir(join(ROOT, 'state/github'), 40, (n) => n.replace(/\.json$/, ''));
+  writeJson(join(ROOT, 'state/github-source.json'), Object.fromEntries(
+    Object.entries(sourceCache).filter(([, check]) => Date.parse(check.checkedAt) > Date.now() - 7 * 86400000),
+  ));
 
   writeJson(join(ROOT, 'raw/github.json'), {
     generatedAt: new Date().toISOString(),
@@ -142,6 +162,7 @@ export async function collectGithub(health) {
     ok: true,
     windows: WINDOWS.length,
     tracked: tracked.length,
+    sourceChecks: sourceCounts,
     filtered: Object.fromEntries(Object.entries(filtered).map(([k, v]) => [k, `${v.kept}/${v.raw}`])),
     ms: Date.now() - started,
   });

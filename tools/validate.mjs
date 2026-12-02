@@ -1,6 +1,7 @@
 import { join } from 'node:path';
 import { existsSync, readFileSync } from 'node:fs';
 import { ROOT, readJson, sha, bytes } from './lib/util.mjs';
+import { sourceUnavailable } from './lib/repo-source.mjs';
 
 const problems = [];
 const dataDir = join(ROOT, 'data');
@@ -31,6 +32,12 @@ for (const shard of manifest?.shards ?? []) {
 }
 
 const required = ['github/daily.json'];
+for (const name of [...seen].filter((p) => p.startsWith('github/') || /^indie\/github-/.test(p))) {
+  const j = readJson(join(dataDir, name));
+  for (const item of j.items ?? []) {
+    if (sourceUnavailable(item.sourceCheck)) problems.push(`${name} 包含源码不可用项目 ${item.fullName ?? item.id}`);
+  }
+}
 for (const r of required) if (!seen.has(r)) problems.push(`缺必需分片 ${r}`);
 if (![...seen].some((p) => p.startsWith('rising/apple/'))) problems.push('缺 rising/apple 分片');
 const platforms = (process.env.PLATFORMS ?? 'apple,mac,podcasts,github').split(',');

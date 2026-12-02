@@ -45,7 +45,7 @@ function githubSection(w) {
     const spark = `<img src="${SITE}/charts/spark/${slugOf(r.fullName)}.svg" width="120" height="36" alt="star trend">`;
     return `<tr>
 <td align="right">${r.rank}</td>
-<td><a href="${esc(r.url)}"><b>${esc(r.fullName)}</b></a><br><code>${esc(r.language ?? '—')}</code>${r.license ? ` · ${esc(r.license)}` : ''}</td>
+<td><a href="${esc(r.url)}"><b>${esc(r.fullName)}</b></a><br><code>${esc(r.language ?? '—')}</code>${r.license ? ` · ${esc(r.license)}` : ''}<br><sub>${esc(({ 'source-present': 'Source files found', 'content-only': 'Content / skills only' })[r.sourceCheck?.status] ?? 'Source not verified')}</sub></td>
 <td>${esc(clip(r.description ?? '—', 150))}</td>
 <td align="right"><b>${n(r.stars)}</b><br><sub>${trendLabel}</sub></td>
 <td>${spark}</td>
@@ -231,6 +231,7 @@ export function generateReadme(manifest) {
   parts.push('- Star charts are built from our daily snapshots; on day one they show a size bar and switch to a line as soon as a second snapshot exists. The GitHub `stargazers` endpoint now returns 404 for everyone, so there is no historic backfill.');
   parts.push('- Rotating storefronts are sampled every few days; rank and rating deltas are normalised per day so regions with a 2–3 day gap stay comparable.');
   parts.push('- Small = fewer than 5,000 ratings; big publishers, gambling, dating and VPN apps are filtered. GitHub recent-creation results are ~90% star-farm spam and are filtered.');
+  parts.push('- GitHub candidates are checked against the current default-branch file tree. Repositories with no recognized source/content or inaccessible repositories are excluded. Content/skill collections remain labeled; rate limits and incomplete checks mean "not verified", not "deleted". Source files found does not imply a successful build or deployment.');
   parts.push('');
   parts.push('### Files');
   parts.push('');

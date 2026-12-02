@@ -3,7 +3,8 @@ import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { readdirSync } from 'node:fs';
 import { getJson } from './lib/http.mjs';
-import { ROOT, writeJson } from './lib/util.mjs';
+import { ROOT, writeJson, readJson } from './lib/util.mjs';
+import { createSourceAuditor, sourceUnavailable } from './lib/repo-source.mjs';
 
 const LIMIT = Number(process.env.INDIE_LIMIT ?? 30);
 const METRIC = {
@@ -420,10 +421,19 @@ async function githubTopic(health, topic, label, days = 30, minStars = 5) {
     });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const j = await r.json();
-    const items = (j.items ?? []).map((it, i) => ({
+    const cache = readJson(join(ROOT, 'state/github-source.json'), {});
+    const audit = createSourceAuditor({ cache, maxChecks: LIMIT });
+    const checked = [];
+    for (const it of j.items ?? []) {
+      const sourceCheck = await audit(it);
+      if (!sourceUnavailable(sourceCheck)) checked.push({ ...it, sourceCheck });
+    }
+    writeJson(join(ROOT, 'state/github-source.json'), cache);
+    const items = checked.map((it, i) => ({
       rank: i + 1,
       id: it.full_name,
       title: it.full_name,
+      sourceCheck: it.sourceCheck,
       summary: short(it.description ?? '', 120),
       url: it.html_url,
       stars: it.stargazers_count ?? 0,

@@ -144,6 +144,12 @@ function openDetail({ title, subtitle, points, invert, label, unit }){
 }
 $('#overlay').onclick=(e)=>{ if(e.target.id==='overlay') e.currentTarget.classList.remove('on'); };
 
+function sourceBadge(check){
+  const labels={'source-present':'Source files found','content-only':'Content / skills only','no-source':'No source found',inaccessible:'Repository inaccessible',unknown:'Source not verified'};
+  const badge=el('span','badge',labels[check?.status]||labels.unknown);
+  badge.title='File-tree check only; not a build or deployment verification'+(check?.checkedAt?' · Checked '+check.checkedAt:'');
+  return badge;
+}
 function repoRow(r){
   const row=el('div','item');
   row.appendChild(el('div','rank','#'+r.rank));
@@ -152,6 +158,7 @@ function repoRow(r){
   const a=el('a',null,r.fullName); a.href=r.url||'#'; a.target='_blank'; a.rel='noopener'; name.appendChild(a);
   if(r.language) name.appendChild(el('span','badge',r.language));
   if(r.license) name.appendChild(el('span','badge',r.license));
+  name.appendChild(sourceBadge(r.sourceCheck));
   mid.appendChild(name);
   const s=el('div','sub2');
   if(r.description) s.appendChild(el('span',null,r.description.slice(0,110)+(r.description.length>110?'…':'')));
@@ -218,6 +225,7 @@ function indieRow(x){
   const name=el('div','name');
   const a=el('a',null,x.title||x.name||x.id); a.href=x.url||'#'; a.target='_blank'; a.rel='noopener'; name.appendChild(a);
   if(x.sdk) name.appendChild(el('span','badge',x.sdk));
+  if(x.sourceCheck || ['github-indie','github-selfhosted'].includes(state.indie)) name.appendChild(sourceBadge(x.sourceCheck));
   mid.appendChild(name);
   const sub=el('div','sub2');
   if(x.summary) sub.appendChild(el('span',null,String(x.summary).slice(0,110)));
