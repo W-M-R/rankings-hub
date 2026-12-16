@@ -2,220 +2,220 @@
 
 Rising apps and GitHub repositories, rebuilt every day. Tables and star charts below are regenerated from the latest run.
 
-**Last update:** 2026-12-15 21:26 UTC · **[Open the site](https://w-m-r.github.io/rankings-hub/)**
+**Last update:** 2026-12-16 13:22 UTC · **[Open the site](https://w-m-r.github.io/rankings-hub/)**
 
 ## GitHub · daily
 
 <table><thead><tr><th>#</th><th>Repository</th><th>What it does</th><th align="right">Stars</th><th>Star trend</th></tr></thead><tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/sahenjp/RustXNG"><b>sahenjp/RustXNG</b></a><br><code>Rust</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.</td>
-<td align="right"><b>289</b><br><sub>+55/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sahenjp__RustXNG.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</td>
+<td align="right"><b>13.9k</b><br><sub>+8180/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/walidboulanouar__freefall.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/thita-ai/take-home-assignments"><b>thita-ai/take-home-assignments</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnab…</td>
-<td align="right"><b>276</b><br><sub>+35/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/thita-ai__take-home-assignments.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/ds-kimi/keytremor"><b>ds-kimi/keytremor</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluatio…</td>
+<td align="right"><b>583</b><br><sub>+106/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ds-kimi__keytremor.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/ardov/lumos-ar"><b>ardov/lumos-ar</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
 <td>Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for sma…</td>
-<td align="right"><b>268</b><br><sub>+122/day · 1d</sub></td>
+<td align="right"><b>293</b><br><sub>+25/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ardov__lumos-ar.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/cth9191/cpp-motion-guide"><b>cth9191/cpp-motion-guide</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
-<td>Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT promp…</td>
-<td align="right"><b>225</b><br><sub>+130/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cth9191__cpp-motion-guide.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, o…</td>
+<td align="right"><b>1671</b><br><sub>+900/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/saadkamal__opensky.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/shino369/live2d-from-image"><b>shino369/live2d-from-image</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA.</td>
-<td align="right"><b>189</b><br><sub>+45/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/shino369__live2d-from-image.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><code>Swift</code> · MIT<br><sub>Source files found</sub></td>
+<td>read the color of anything you hold to your macbook's screen, with the camera off</td>
+<td align="right"><b>209</b><br><sub>+102/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/os6__nocamera.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/erick-hj010/muse-self-guide"><b>erick-hj010/muse-self-guide</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
-<td>把 Muse 用成班子：一个技能装上，她自己盘点、逐个问确认、一步步落地立班子，再逐个推荐安装可选技能，每日自升级等主人审核。</td>
-<td align="right"><b>135</b><br><sub>+92/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/erick-hj010__muse-self-guide.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/oil-oil/xhs-check"><b>oil-oil/xhs-check</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill</td>
-<td align="right"><b>125</b><br><sub>+94/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/oil-oil__xhs-check.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/inspatio/InSpatio-R2S2R"><b>inspatio/InSpatio-R2S2R</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.</td>
-<td align="right"><b>125</b><br><sub>+97/day · 1d</sub></td>
+<td align="right"><b>159</b><br><sub>+34/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/inspatio__InSpatio-R2S2R.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><a href="https://github.com/jaytel0/direct-screen-sharing"><b>jaytel0/direct-screen-sharing</b></a><br><code>Swift</code> · MIT<br><sub>Source files found</sub></td>
-<td>Real-time, low-latency screen sharing over a direct Thunderbolt connection. Swipe between Macs in Mission Control with one display, keyboard, and mou…</td>
-<td align="right"><b>123</b><br><sub>+22/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/jaytel0__direct-screen-sharing.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/typenoon/tsn"><b>typenoon/tsn</b></a><br><code>C</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>A TypeScript subset compiled ahead-of-time to native executables via C</td>
-<td align="right"><b>120</b><br><sub>+19/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/typenoon__tsn.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir…</td>
-<td align="right"><b>813</b><br><sub>+233/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cayden970207__nb3-pixel-character-craft.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/momozi1996/awesome-gpt-6.3-astra-games"><b>momozi1996/awesome-gpt-6.3-astra-games</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
-<td>GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt</td>
-<td align="right"><b>104</b><br><sub>+68/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/momozi1996__awesome-gpt-6.3-astra-games.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Lunarion31/Sweep"><b>Lunarion31/Sweep</b></a><br><code>Swift</code> · GPL-3.0<br><sub>Source files found</sub></td>
-<td>A free Mac cleaner and storage monitor</td>
-<td align="right"><b>399</b><br><sub>+39/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Lunarion31__Sweep.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/waterdolphinkiller/sao-100-floors"><b>waterdolphinkiller/sao-100-floors</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>刀劍神域 100 層開源共創計畫 | SAO アインクラッド全100層オープンソース共創プロジェクト | Open-source Aincrad 100-floor world, 3D demos, bosses &amp; lore</td>
-<td align="right"><b>208</b><br><sub>+15/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/waterdolphinkiller__sao-100-floors.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/krishnerkar/sagrada-familia"><b>krishnerkar/sagrada-familia</b></a><br><code>Python</code><br><sub>Source files found</sub></td>
-<td>Casa de Llum · 144 years of the Sagrada Família in two minutes. Blender scenes, film, code and historical research, frame by frame.</td>
-<td align="right"><b>145</b><br><sub>+25/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/krishnerkar__sagrada-familia.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/DrHazemAli/well-architected"><b>DrHazemAli/well-architected</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budget…</td>
-<td align="right"><b>125</b><br><sub>+71/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/DrHazemAli__well-architected.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/Leaf296/Windows-Timer-Resolution"><b>Leaf296/Windows-Timer-Resolution</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
-<td>Windows timer resolution utility for adjusting system timer intervals and measuring Sleep() precision</td>
-<td align="right"><b>110</b><br><sub>+64/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Leaf296__Windows-Timer-Resolution.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Juno-24/sunshine-game-stream-host"><b>Juno-24/sunshine-game-stream-host</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
-<td>Self-hosted game streaming server for Moonlight remote gaming on Windows PCs and compatible devices.</td>
-<td align="right"><b>125</b><br><sub>+58/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Juno-24__sunshine-game-stream-host.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/kai59244/Minecraft-Instance-Launcher"><b>kai59244/Minecraft-Instance-Launcher</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
-<td>Open-source Minecraft launcher for managing game instances, mods, Forge, Fabric, Quilt and Modrinth on Windows.</td>
-<td align="right"><b>112</b><br><sub>+67/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/kai59244__Minecraft-Instance-Launcher.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/KJGX66F/FreeNexaNode"><b>KJGX66F/FreeNexaNode</b></a><br><code>JavaScript</code><br><sub>Source files found</sub></td>
-<td>NexaCloud 免费容器 VLESS+WS 节点：Node 外壳 + 官方 Xray-core 内核</td>
-<td align="right"><b>184</b><br><sub>+2/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/KJGX66F__FreeNexaNode.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</td>
-<td align="right"><b>5699</b><br><sub>~5699/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/walidboulanouar__freefall.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/FONSmartChain/fsc-signet"><b>FONSmartChain/fsc-signet</b></a><br><code>Elixir</code> · MIT<br><sub>Source files found</sub></td>
-<td>Lightweight Ethereum Key Manager &amp; RPC Client in Elixir</td>
-<td align="right"><b>271</b><br><sub>+1/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/FONSmartChain__fsc-signet.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/ds-kimi/keytremor"><b>ds-kimi/keytremor</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluatio…</td>
-<td align="right"><b>477</b><br><sub>~239/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ds-kimi__keytremor.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/soflomart/proof-of-humanity"><b>soflomart/proof-of-humanity</b></a><br><code>TypeScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed arc…</td>
-<td align="right"><b>238</b><br><sub>~238/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/soflomart__proof-of-humanity.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/earthtojake/swingverse"><b>earthtojake/swingverse</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock.</td>
-<td align="right"><b>229</b><br><sub>~115/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/earthtojake__swingverse.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/current/matter"><b>current/matter</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>The best way to control Claude Code, Codex and more from any computer or phone</td>
-<td align="right"><b>214</b><br><sub>~214/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/current__matter.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/felixpy/tailfin"><b>felixpy/tailfin</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.</td>
-<td align="right"><b>208</b><br><sub>~104/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/felixpy__tailfin.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">28</td>
+<td align="right">7</td>
 <td><a href="https://github.com/A7s-AI/a7s-builder"><b>A7s-AI/a7s-builder</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
 <td>Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments &amp; a7S growth. (MIT)</td>
-<td align="right"><b>135</b><br><sub>~135/day avg</sub></td>
+<td align="right"><b>153</b><br><sub>+18/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/A7s-AI__a7s-builder.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">8</td>
+<td><a href="https://github.com/oil-oil/xhs-check"><b>oil-oil/xhs-check</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill</td>
+<td align="right"><b>151</b><br><sub>+26/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/oil-oil__xhs-check.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/directed-games/charbaby"><b>directed-games/charbaby</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
 <td>Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT.</td>
-<td align="right"><b>133</b><br><sub>~133/day avg</sub></td>
+<td align="right"><b>141</b><br><sub>+8/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/directed-games__charbaby.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
+<td align="right">10</td>
+<td><a href="https://github.com/icodehq/icode-dive"><b>icodehq/icode-dive</b></a><br><code>Go</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor,…</td>
+<td align="right"><b>489</b><br><sub>+172/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/icodehq__icode-dive.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/RitOnchain/awesome-free-fable"><b>RitOnchain/awesome-free-fable</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.</td>
+<td align="right"><b>435</b><br><sub>+28/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/RitOnchain__awesome-free-fable.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/geohot0199/JEPA"><b>geohot0199/JEPA</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Here is it what you need.</td>
+<td align="right"><b>434</b><br><sub>+254/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/geohot0199__JEPA.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/budongdaimadejilao/BandPilot"><b>budongdaimadejilao/BandPilot</b></a><br><code>Kotlin</code><br><sub>Source files found</sub></td>
+<td>BandPilot（频段领航）1.2.4：完整保留原始求助海报与赞赏码（无损 PNG），开屏 5 秒倒计时；按运营商选最优频段，root/Shizuku 下频段级强锁 + 通用制式 + 厂商工程模式；Android APK + iOS 16+ 未签名 IPA。</td>
+<td align="right"><b>296</b><br><sub>+16/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/budongdaimadejilao__BandPilot.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/EschatiaLabs/localdive"><b>EschatiaLabs/localdive</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your…</td>
+<td align="right"><b>259</b><br><sub>+86/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/EschatiaLabs__localdive.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/DrHazemAli/well-architected"><b>DrHazemAli/well-architected</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budget…</td>
+<td align="right"><b>139</b><br><sub>+14/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/DrHazemAli__well-architected.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/fishaudio/fish-realtime"><b>fishaudio/fish-realtime</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>SOTA Open Source S2S</td>
+<td align="right"><b>198</b><br><sub>+23/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/fishaudio__fish-realtime.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/Linus-Ma/CryptoPerpML"><b>Linus-Ma/CryptoPerpML</b></a><br><code>Python</code><br><sub>Source files found</sub></td>
+<td>Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, ev…</td>
+<td align="right"><b>169</b><br><sub>+64/day · 2d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Linus-Ma__CryptoPerpML.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Shyammartins/autodesk-navisworks-simulate-2026"><b>Shyammartins/autodesk-navisworks-simulate-2026</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>For construction and design coordinators, Autodesk Navisworks Simulate 2026 is the Windows app that aggregates multi-format models and runs clash and…</td>
+<td align="right"><b>137</b><br><sub>+34/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Shyammartins__autodesk-navisworks-simulate-2026.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/melissateam05/spitfire-audio-aperture"><b>melissateam05/spitfire-audio-aperture</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>For film and game composers, Spitfire Audio Aperture is the Windows instrument that layers expressive orchestral textures into evolving cinematic sco…</td>
+<td align="right"><b>140</b><br><sub>+38/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/melissateam05__spitfire-audio-aperture.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/Sm3non/u-he-satin"><b>Sm3non/u-he-satin</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>U He Satin is a Windows audio plugin that applies smooth saturation and harmonic coloring to vocals and mix buses.</td>
+<td align="right"><b>140</b><br><sub>+39/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Sm3non__u-he-satin.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/merge-online/sql-prompt-11"><b>merge-online/sql-prompt-11</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Red Gate's Sql Prompt 11 brings its T-SQL code completion and formatting tools to Windows developers, adding a suggestion engine that ranks candidate…</td>
+<td align="right"><b>140</b><br><sub>+37/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/merge-online__sql-prompt-11.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/Ssokol0v04/rob-papen-rp-amod"><b>Ssokol0v04/rob-papen-rp-amod</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Rob Papen's Rp Amod is an amplitude modulation synth plugin from the Dutch sound designer, used for rhythmic pulsing textures and motion-heavy pads o…</td>
+<td align="right"><b>139</b><br><sub>+35/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Ssokol0v04__rob-papen-rp-amod.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/softworks61/autodesk-formit-pro-2026"><b>softworks61/autodesk-formit-pro-2026</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Autodesk Formit Pro 2026; conceptual BIM sketching tool for Windows desktop; massing studies, real-time energy analysis and Revit interoperability. E…</td>
+<td align="right"><b>139</b><br><sub>+37/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/softworks61__autodesk-formit-pro-2026.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/martinschloe77/synthogy-ivory-3"><b>martinschloe77/synthogy-ivory-3</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>For composers and sound designers, Synthogy Ivory 3 is the Windows piano instrument that renders acoustic grand pianos with sample-based modeled resp…</td>
+<td align="right"><b>137</b><br><sub>+34/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/martinschloe77__synthogy-ivory-3.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/Lataagarwal98/siemens-simcenter-star-ccm-plus"><b>Lataagarwal98/siemens-simcenter-star-ccm-plus</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Siemens Simcenter Star CCM Plus is a CFD simulation suite for Windows engineering workflows. Supports multiphysics modeling, automated meshing and de…</td>
+<td align="right"><b>137</b><br><sub>+36/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Lataagarwal98__siemens-simcenter-star-ccm-plus.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/slowloudsnow20/pixologic-zbrush-2025"><b>slowloudsnow20/pixologic-zbrush-2025</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>ZBrush 2025 is digital sculpting and painting software used by 3D artists to build detailed models with virtual clay on Windows.</td>
+<td align="right"><b>137</b><br><sub>+31/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/slowloudsnow20__pixologic-zbrush-2025.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/red-team4120/boris-fx-mocha-pro-2024"><b>red-team4120/boris-fx-mocha-pro-2024</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Boris Fx Mocha Pro 2024 is a planar tracking and VFX plugin for Windows post-production. Includes masking tools, 3D camera solve and object removal, …</td>
+<td align="right"><b>136</b><br><sub>+35/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/red-team4120__boris-fx-mocha-pro-2024.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/loudcraftfire2004/klevgrand-digiphaser"><b>loudcraftfire2004/klevgrand-digiphaser</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Klevgrand Digiphaser brings the Swedish studio's phase modulation effect to Windows, with dual phaser engines and tempo-synced modulation for guitar …</td>
+<td align="right"><b>136</b><br><sub>+33/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/loudcraftfire2004__klevgrand-digiphaser.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/smallquietdata/analog-obsession-pre-f00"><b>smallquietdata/analog-obsession-pre-f00</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Analog Obsession Pre F00 is a preamp emulation plugin from the independent developer, modeled on classic console input stages and usable on Windows s…</td>
+<td align="right"><b>136</b><br><sub>+33/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/smallquietdata__analog-obsession-pre-f00.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
 <td align="right">30</td>
-<td><a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with G…</td>
-<td align="right"><b>771</b><br><sub>~771/day avg</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/saadkamal__opensky.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/parkeromkar1/tal-togu-vocoder"><b>parkeromkar1/tal-togu-vocoder</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Tal Togu Vocoder is a Windows audio plugin that applies robotic vocoder effects to vocal tracks in real time.</td>
+<td align="right"><b>136</b><br><sub>+34/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/parkeromkar1__tal-togu-vocoder.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 </tbody></table>
 
@@ -224,213 +224,213 @@ Rising apps and GitHub repositories, rebuilt every day. Tables and star charts b
 <table><thead><tr><th>#</th><th>Repository</th><th>What it does</th><th align="right">Stars</th><th>Star trend</th></tr></thead><tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/51bodila/all-uncensored-ai"><b>51bodila/all-uncensored-ai</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free,…</td>
-<td align="right"><b>6983</b><br><sub>+390/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/51bodila__all-uncensored-ai.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</td>
+<td align="right"><b>13.9k</b><br><sub>+8180/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/walidboulanouar__freefall.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash"><b>ACE-Music/ACE-Music-V1-Flash</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder …</td>
-<td align="right"><b>2676</b><br><sub>+348/day · 1d</sub></td>
+<td align="right"><b>2841</b><br><sub>+165/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ACE-Music__ACE-Music-V1-Flash.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a><br><code>C++</code> · GPL-3.0<br><sub>Source files found</sub></td>
-<td>Open an app. You're in iOS.</td>
-<td align="right"><b>13.9k</b><br><sub>+1139/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/tiann__iDroid.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/petergpt/cpp-3d-styles"><b>petergpt/cpp-3d-styles</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
 <td>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.</td>
-<td align="right"><b>1942</b><br><sub>+359/day · 1d</sub></td>
+<td align="right"><b>2057</b><br><sub>+115/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/petergpt__cpp-3d-styles.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">5</td>
-<td><a href="https://github.com/anomalyco/tear"><b>anomalyco/tear</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Deterministic simulation and model-based testing. Verify your code.</td>
-<td align="right"><b>1887</b><br><sub>+109/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anomalyco__tear.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/facebookresearch/universal-brain"><b>facebookresearch/universal-brain</b></a><br><code>Jupyter Notebook</code> · MIT<br><sub>Source files found</sub></td>
-<td>Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS</td>
-<td align="right"><b>1672</b><br><sub>+78/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/facebookresearch__universal-brain.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/warpdotdev/open-factory-spec"><b>warpdotdev/open-factory-spec</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
-<td>Open Factory Spec is an open, declarative specification for building software factories.</td>
-<td align="right"><b>1400</b><br><sub>+94/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/warpdotdev__open-factory-spec.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/maobao-ai/banana3-25d-parallax"><b>maobao-ai/banana3-25d-parallax</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess…</td>
-<td align="right"><b>1287</b><br><sub>+148/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/maobao-ai__banana3-25d-parallax.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/huami1314/Facet"><b>huami1314/Facet</b></a><br><code>Swift</code> · GPL-3.0<br><sub>Source files found</sub></td>
-<td>iOS Wallet card face, status bar &amp; system customization utility (iOS 16.0–27.3 RC)</td>
-<td align="right"><b>985</b><br><sub>+119/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/huami1314__Facet.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/ShintoKosei/Opusetta"><b>ShintoKosei/Opusetta</b></a><br><code>Kotlin</code> · GPL-3.0<br><sub>Source files found</sub></td>
-<td>LSPosed (API 102) Device Region &amp; Environment Guard Module for Android</td>
-<td align="right"><b>982</b><br><sub>+104/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ShintoKosei__Opusetta.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/zhenbai123/GPT-code-video-skills"><b>zhenbai123/GPT-code-video-skills</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</td>
-<td align="right"><b>923</b><br><sub>+264/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/zhenbai123__GPT-code-video-skills.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/erick-hj010/vpngate-auto-sub"><b>erick-hj010/vpngate-auto-sub</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班</td>
-<td align="right"><b>910</b><br><sub>+52/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/erick-hj010__vpngate-auto-sub.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Jaksenc/icon-design"><b>Jaksenc/icon-design</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.</td>
-<td align="right"><b>872</b><br><sub>+95/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Jaksenc__icon-design.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">14</td>
+<td align="right">4</td>
 <td><a href="https://github.com/future-agi/omega"><b>future-agi/omega</b></a><br><code>TypeScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</td>
-<td align="right"><b>854</b><br><sub>+574/day · 1d</sub></td>
+<td align="right"><b>1130</b><br><sub>+276/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/future-agi__omega.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><a href="https://github.com/hejingzhouai/geminidock"><b>hejingzhouai/geminidock</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-…</td>
-<td align="right"><b>800</b><br><sub>+34/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/hejingzhouai__geminidock.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">5</td>
+<td><a href="https://github.com/huami1314/Facet"><b>huami1314/Facet</b></a><br><code>Swift</code> · GPL-3.0<br><sub>Source files found</sub></td>
+<td>iOS Wallet card face, status bar &amp; system customization utility (iOS 16.0–27.3 RC)</td>
+<td align="right"><b>1067</b><br><sub>+82/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/huami1314__Facet.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">6</td>
+<td><a href="https://github.com/zhenbai123/GPT-code-video-skills"><b>zhenbai123/GPT-code-video-skills</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本</td>
+<td align="right"><b>994</b><br><sub>+71/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/zhenbai123__GPT-code-video-skills.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/O2eg/prompt-and-agent-engineering"><b>O2eg/prompt-and-agent-engineering</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, pr…</td>
-<td align="right"><b>765</b><br><sub>+127/day · 1d</sub></td>
+<td align="right"><b>822</b><br><sub>+57/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/O2eg__prompt-and-agent-engineering.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">8</td>
 <td><a href="https://github.com/lovisdotio/cloud-lab"><b>lovisdotio/cloud-lab</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
 <td>Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.</td>
-<td align="right"><b>722</b><br><sub>+68/day · 1d</sub></td>
+<td align="right"><b>764</b><br><sub>+42/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/lovisdotio__cloud-lab.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">9</td>
 <td><a href="https://github.com/xsser/agx"><b>xsser/agx</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
 <td>2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; T…</td>
-<td align="right"><b>642</b><br><sub>+136/day · 1d</sub></td>
+<td align="right"><b>682</b><br><sub>+40/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/xsser__agx.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Intelfy-Co/virality-skills"><b>Intelfy-Co/virality-skills</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games i…</td>
-<td align="right"><b>547</b><br><sub>+146/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Intelfy-Co__virality-skills.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">10</td>
+<td><a href="https://github.com/ds-kimi/keytremor"><b>ds-kimi/keytremor</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluatio…</td>
+<td align="right"><b>583</b><br><sub>+106/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ds-kimi__keytremor.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Misakago/langcore-live2d-studio"><b>Misakago/langcore-live2d-studio</b></a><br><code>TypeScript</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</td>
-<td align="right"><b>3429</b><br><sub>+162/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Misakago__langcore-live2d-studio.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Jaciezyt/bot-avatar"><b>Jaciezyt/bot-avatar</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)</td>
-<td align="right"><b>465</b><br><sub>+21/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Jaciezyt__bot-avatar.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/RitOnchain/awesome-free-ai-apis"><b>RitOnchain/awesome-free-ai-apis</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</td>
-<td align="right"><b>2945</b><br><sub>+129/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/RitOnchain__awesome-free-ai-apis.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/sahib453/WinMac"><b>sahib453/WinMac</b></a><br><code>HLSL</code> · GPL-3.0<br><sub>Source files found</sub></td>
-<td>Run an Xbox Series title you own on Apple Silicon Macs: native Metal backend, CrossOver Wine, Rosetta 2</td>
-<td align="right"><b>419</b><br><sub>+91/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sahib453__WinMac.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">24</td>
+<td align="right">11</td>
 <td><a href="https://github.com/VGLALALA/vodka-rdna"><b>VGLALALA/vodka-rdna</b></a><br><code>Rust</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.</td>
-<td align="right"><b>410</b><br><sub>+117/day · 1d</sub></td>
+<td align="right"><b>455</b><br><sub>+45/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/VGLALALA__vodka-rdna.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><a href="https://github.com/marselnenaj/tachyon"><b>marselnenaj/tachyon</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
-<td>A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.</td>
-<td align="right"><b>407</b><br><sub>+17/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/marselnenaj__tachyon.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/portable-markdown/pmd-rs"><b>portable-markdown/pmd-rs</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
-<td>The reference implementation of Portable Markdown (PMD) in Rust</td>
-<td align="right"><b>385</b><br><sub>+51/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/portable-markdown__pmd-rs.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">27</td>
+<td align="right">12</td>
 <td><a href="https://github.com/HyunSeob/droidpod"><b>HyunSeob/droidpod</b></a><br><code>Java</code> · MIT<br><sub>Source files found</sub></td>
 <td>Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.</td>
-<td align="right"><b>357</b><br><sub>+117/day · 1d</sub></td>
+<td align="right"><b>428</b><br><sub>+71/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HyunSeob__droidpod.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
+<td align="right">13</td>
+<td><a href="https://github.com/51bodila/jailbreak-ai"><b>51bodila/jailbreak-ai</b></a><br><code>Python</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>Remove refusals, AI slop, or sycophancy from Claude &amp; GPT &amp; Gemini (currently working, but please read README) + any open weight model in one command…</td>
+<td align="right"><b>308</b><br><sub>+16/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/51bodila__jailbreak-ai.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/sahenjp/RustXNG"><b>sahenjp/RustXNG</b></a><br><code>Rust</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.</td>
+<td align="right"><b>299</b><br><sub>+10/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sahenjp__RustXNG.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/ShintoKosei/Opusetta"><b>ShintoKosei/Opusetta</b></a><br><code>Kotlin</code> · GPL-3.0<br><sub>Source files found</sub></td>
+<td>LSPosed (API 102) Device Region &amp; Environment Guard Module for Android</td>
+<td align="right"><b>1014</b><br><sub>+32/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ShintoKosei__Opusetta.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/ardov/lumos-ar"><b>ardov/lumos-ar</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
+<td>Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for sma…</td>
+<td align="right"><b>293</b><br><sub>+25/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ardov__lumos-ar.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/cr545l/offidia"><b>cr545l/offidia</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>A complete note-taking app in a single HTML file. No server, no install, no account, no subscription</td>
+<td align="right"><b>291</b><br><sub>+38/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cr545l__offidia.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/nyosegawa/irodori-cpu"><b>nyosegawa/irodori-cpu</b></a><br><code>C++</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse</td>
+<td align="right"><b>278</b><br><sub>+31/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/nyosegawa__irodori-cpu.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/portable-markdown/spec"><b>portable-markdown/spec</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
+<td>The specification of Portable Markdown (PMD), a document format in one text file</td>
+<td align="right"><b>278</b><br><sub>+11/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/portable-markdown__spec.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/museaigen/awesome-muse-prompts"><b>museaigen/awesome-muse-prompts</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
+<td>Curated Muse Image &amp; Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.</td>
+<td align="right"><b>278</b><br><sub>+17/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/museaigen__awesome-muse-prompts.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/nogueiraaaabb/aura"><b>nogueiraaaabb/aura</b></a><br><code>HLSL</code> · GPL-3.0<br><sub>Source files found</sub></td>
+<td>AURA - fork of larp for NVIDIA GTX 16 / DXR 1.0 | Fork do larp para NVIDIA GTX 16 / DXR 1.0</td>
+<td align="right"><b>268</b><br><sub>+15/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/nogueiraaaabb__aura.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/earthtojake/swingverse"><b>earthtojake/swingverse</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock.</td>
+<td align="right"><b>267</b><br><sub>+38/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/earthtojake__swingverse.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/Steelman-Labs/dexter"><b>Steelman-Labs/dexter</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>Steelman Labs Dexter-1: a visual-language-action model for computer use</td>
+<td align="right"><b>263</b><br><sub>+18/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Steelman-Labs__dexter.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/cth9191/cpp-motion-guide"><b>cth9191/cpp-motion-guide</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
+<td>Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT promp…</td>
+<td align="right"><b>259</b><br><sub>+34/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cth9191__cpp-motion-guide.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/Daoqingjun/SheepSkip"><b>Daoqingjun/SheepSkip</b></a><br><code>Kotlin</code> · GPL-3.0<br><sub>Source files found</sub></td>
+<td>羊跳跳是一款借助无障碍服务实现模拟点击的自动化工具，帮助用户点击界面上的指定按钮，减少重复操作，节省用户的时间。兴趣使然，永久开源，免费使用。</td>
+<td align="right"><b>252</b><br><sub>+11/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Daoqingjun__SheepSkip.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, o…</td>
+<td align="right"><b>1671</b><br><sub>+900/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/saadkamal__opensky.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/felixpy/tailfin"><b>felixpy/tailfin</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.</td>
+<td align="right"><b>234</b><br><sub>+26/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/felixpy__tailfin.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
 <td align="right">28</td>
-<td><a href="https://github.com/z1k1z/school-widget"><b>z1k1z/school-widget</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>lotjason — расписание уроков на iPhone. Виджет для Scriptable: кабинет, таймер до звонка и следующий урок. Установка и инструкция — в README.</td>
-<td align="right"><b>340</b><br><sub>+59/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/z1k1z__school-widget.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/ucwxb/Real2Sim-Anything"><b>ucwxb/Real2Sim-Anything</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>Video-to-OpenUSD asset reconstruction, API-guided scene refinement and model rollouts on Newton Harbor tasks.</td>
+<td align="right"><b>233</b><br><sub>+33/day · 2d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ucwxb__Real2Sim-Anything.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/iliaoke/AntiGravity-Unlocked"><b>iliaoke/AntiGravity-Unlocked</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>跨平台 Google Antigravity 全客户端地区限制解锁工具，支持 Windows 11、macOS 与 Linux / WSL2（覆盖桌面端独立副本、agy CLI、VSCode 扩展与 Remote SSH）。</td>
-<td align="right"><b>294</b><br><sub>+96/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/iliaoke__AntiGravity-Unlocked.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir…</td>
+<td align="right"><b>889</b><br><sub>+76/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cayden970207__nb3-pixel-character-craft.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/sahenjp/RustXNG"><b>sahenjp/RustXNG</b></a><br><code>Rust</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.</td>
-<td align="right"><b>289</b><br><sub>+55/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sahenjp__RustXNG.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/seek0999v2/Polaris"><b>seek0999v2/Polaris</b></a><br><code>JavaScript</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game…</td>
+<td align="right"><b>864</b><br><sub>+48/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/seek0999v2__Polaris.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 </tbody></table>
 
@@ -441,211 +441,211 @@ Rising apps and GitHub repositories, rebuilt every day. Tables and star charts b
 <td align="right">1</td>
 <td><a href="https://github.com/wrong-nebula/sculta"><b>wrong-nebula/sculta</b></a><br><code>Rust</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</td>
-<td align="right"><b>28.1k</b><br><sub>+2368/day · 1d</sub></td>
+<td align="right"><b>29.3k</b><br><sub>+1208/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/wrong-nebula__sculta.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a …</td>
-<td align="right"><b>12.2k</b><br><sub>+542/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/microsoft__FreeHand.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</td>
+<td align="right"><b>13.9k</b><br><sub>+8180/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/walidboulanouar__freefall.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/skuza-oss/vodka"><b>skuza-oss/vodka</b></a><br><code>HLSL</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9</td>
-<td align="right"><b>11.3k</b><br><sub>+1841/day · 1d</sub></td>
+<td align="right"><b>12.0k</b><br><sub>+676/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/skuza-oss__vodka.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/gary23w/f-ck_data_brokers"><b>gary23w/f-ck_data_brokers</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
 <td>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</td>
-<td align="right"><b>9149</b><br><sub>+1814/day · 1d</sub></td>
+<td align="right"><b>9815</b><br><sub>+666/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/gary23w__f-ck_data_brokers.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/alesha-pro/llm.asm"><b>alesha-pro/llm.asm</b></a><br><code>Assembly</code> · MIT<br><sub>Source files found</sub></td>
-<td>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS…</td>
-<td align="right"><b>8527</b><br><sub>+506/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/alesha-pro__llm.asm.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Game-Anything: Play Games. Learn Anything</td>
-<td align="right"><b>7729</b><br><sub>+421/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HKUDS__Game-Anything.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/51bodila/all-uncensored-ai"><b>51bodila/all-uncensored-ai</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free,…</td>
-<td align="right"><b>6983</b><br><sub>+390/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/51bodila__all-uncensored-ai.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/LewisOrton/tailremote"><b>LewisOrton/tailremote</b></a><br><code>C</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.</td>
-<td align="right"><b>6942</b><br><sub>+2637/day · 1d</sub></td>
+<td align="right"><b>8424</b><br><sub>+1482/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/LewisOrton__tailremote.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Lemxy/WinRust"><b>Lemxy/WinRust</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</td>
-<td align="right"><b>5426</b><br><sub>+382/day · 1d</sub></td>
+<td align="right"><b>5649</b><br><sub>+223/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Lemxy__WinRust.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><a href="https://github.com/baidu/Unlimited-SVG"><b>baidu/Unlimited-SVG</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything</td>
-<td align="right"><b>5381</b><br><sub>+188/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/baidu__Unlimited-SVG.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/zheznanohana/nekodrop"><b>zheznanohana/nekodrop</b></a><br><code>C#</code> · GPL-2.0<br><sub>Source files found</sub></td>
+<td align="right">7</td>
+<td><a href="https://github.com/zheznanohana/nekodrop"><b>zheznanohana/nekodrop</b></a><br><code>Rust</code> · GPL-2.0<br><sub>Source files found</sub></td>
 <td>用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's buil…</td>
-<td align="right"><b>3893</b><br><sub>+184/day · 1d</sub></td>
+<td align="right"><b>4032</b><br><sub>+139/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/zheznanohana__nekodrop.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/anshpay/simbox"><b>anshpay/simbox</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate,…</td>
-<td align="right"><b>3460</b><br><sub>+154/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anshpay__simbox.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/sai2fast/zword"><b>sai2fast/zword</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</td>
-<td align="right"><b>3076</b><br><sub>+137/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sai2fast__zword.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/xikhar/pixelcore"><b>xikhar/pixelcore</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>An Agent Skill for making pixel art games and animations</td>
-<td align="right"><b>3036</b><br><sub>+101/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/xikhar__pixelcore.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">15</td>
+<td align="right">8</td>
 <td><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash"><b>ACE-Music/ACE-Music-V1-Flash</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder …</td>
-<td align="right"><b>2676</b><br><sub>+348/day · 1d</sub></td>
+<td align="right"><b>2841</b><br><sub>+165/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ACE-Music__ACE-Music-V1-Flash.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><a href="https://github.com/danielwh2/sprite-stacking"><b>danielwh2/sprite-stacking</b></a><br><code>HTML</code> · MIT<br><sub>Source files found</sub></td>
-<td>Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.</td>
-<td align="right"><b>2471</b><br><sub>+105/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/danielwh2__sprite-stacking.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">17</td>
+<td align="right">9</td>
 <td><a href="https://github.com/QwinkleTee/fastsh"><b>QwinkleTee/fastsh</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
 <td>Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe</td>
-<td align="right"><b>2331</b><br><sub>+142/day · 1d</sub></td>
+<td align="right"><b>2473</b><br><sub>+142/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/QwinkleTee__fastsh.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">10</td>
 <td><a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a><br><code>C++</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>Open an app. You're in iOS.</td>
-<td align="right"><b>13.9k</b><br><sub>+1139/day · 1d</sub></td>
+<td align="right"><b>14.5k</b><br><sub>+568/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/tiann__iDroid.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><a href="https://github.com/gokayfem/glsl-studies"><b>gokayfem/glsl-studies</b></a><br><code>GLSL</code> · MIT<br><sub>Source files found</sub></td>
-<td>1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study in…</td>
-<td align="right"><b>1965</b><br><sub>+118/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/gokayfem__glsl-studies.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">20</td>
+<td align="right">11</td>
 <td><a href="https://github.com/petergpt/cpp-3d-styles"><b>petergpt/cpp-3d-styles</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
 <td>Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.</td>
-<td align="right"><b>1942</b><br><sub>+359/day · 1d</sub></td>
+<td align="right"><b>2057</b><br><sub>+115/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/petergpt__cpp-3d-styles.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/anomalyco/tear"><b>anomalyco/tear</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Deterministic simulation and model-based testing. Verify your code.</td>
-<td align="right"><b>1887</b><br><sub>+109/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anomalyco__tear.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">22</td>
+<td align="right">12</td>
 <td><a href="https://github.com/erkamyaman/sleepytoken"><b>erkamyaman/sleepytoken</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
 <td>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</td>
-<td align="right"><b>1807</b><br><sub>+310/day · 1d</sub></td>
+<td align="right"><b>1930</b><br><sub>+123/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/erkamyaman__sleepytoken.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Aditya1404Sal/wasmdroid"><b>Aditya1404Sal/wasmdroid</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
 <td>📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install,…</td>
-<td align="right"><b>1723</b><br><sub>+115/day · 1d</sub></td>
+<td align="right"><b>1815</b><br><sub>+92/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Aditya1404Sal__wasmdroid.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><a href="https://github.com/facebookresearch/universal-brain"><b>facebookresearch/universal-brain</b></a><br><code>Jupyter Notebook</code> · MIT<br><sub>Source files found</sub></td>
-<td>Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS</td>
-<td align="right"><b>1672</b><br><sub>+78/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/facebookresearch__universal-brain.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">25</td>
+<td align="right">14</td>
 <td><a href="https://github.com/rokartur/rscode"><b>rokartur/rscode</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>Visual Studio Code, rebuilt in Rust</td>
-<td align="right"><b>10.7k</b><br><sub>+3168/day · 1d</sub></td>
+<td align="right"><b>11.4k</b><br><sub>+717/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/rokartur__rscode.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
+<td align="right">15</td>
+<td><a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Game-Anything: Play Games. Learn Anything</td>
+<td align="right"><b>7972</b><br><sub>+243/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HKUDS__Game-Anything.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/doorlessai/explainer-video"><b>doorlessai/explainer-video</b></a><br><code>HTML</code> · MIT<br><sub>Source files found</sub></td>
+<td>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code —…</td>
+<td align="right"><b>2337</b><br><sub>+623/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/doorlessai__explainer-video.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/sfumato-ai/tela"><b>sfumato-ai/tela</b></a><br><code>C++</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA &amp; decoder-free pi…</td>
+<td align="right"><b>2197</b><br><sub>+76/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sfumato-ai__tela.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, o…</td>
+<td align="right"><b>1671</b><br><sub>+900/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/saadkamal__opensky.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/warpdotdev/open-factory-spec"><b>warpdotdev/open-factory-spec</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
+<td>Open Factory Spec is an open, declarative specification for building software factories.</td>
+<td align="right"><b>1440</b><br><sub>+40/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/warpdotdev__open-factory-spec.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/mrnote-ai/MRNote"><b>mrnote-ai/MRNote</b></a><br><code>TypeScript</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Exc…</td>
+<td align="right"><b>3241</b><br><sub>+94/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/mrnote-ai__MRNote.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/ibelick/skills"><b>ibelick/skills</b></a><br><code>Markdown</code> · MIT<br><sub>Source files found</sub></td>
+<td>Making things with agents.</td>
+<td align="right"><b>3388</b><br><sub>+92/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ibelick__skills.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/anomalyco/tear"><b>anomalyco/tear</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Deterministic simulation and model-based testing. Verify your code.</td>
+<td align="right"><b>1934</b><br><sub>+47/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anomalyco__tear.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/nvdriver/nvdriver-windows"><b>nvdriver/nvdriver-windows</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop &amp; Gaming built on nvdriver</td>
+<td align="right"><b>1579</b><br><sub>+42/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/nvdriver__nvdriver-windows.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/RitOnchain/awesome-free-ai-apis"><b>RitOnchain/awesome-free-ai-apis</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</td>
+<td align="right"><b>3022</b><br><sub>+77/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/RitOnchain__awesome-free-ai-apis.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/anshpay/simbox"><b>anshpay/simbox</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate,…</td>
+<td align="right"><b>3535</b><br><sub>+75/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anshpay__simbox.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
 <td align="right">26</td>
-<td><a href="https://github.com/sunbird-tools/sunbird"><b>sunbird-tools/sunbird</b></a><br><code>Rust</code> · EUPL-1.2<br><sub>Source files found</sub></td>
-<td>Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)</td>
-<td align="right"><b>1553</b><br><sub>+59/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/sunbird-tools__sunbird.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a …</td>
+<td align="right"><b>12.5k</b><br><sub>+241/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/microsoft__FreeHand.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><b>DeadInternetStudios/100x-engineer-skill</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code</td>
-<td align="right"><b>7318</b><br><sub>+321/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/DeadInternetStudios__100x-engineer-skill.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/wesmar/wsa-next"><b>wesmar/wsa-next</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
+<td>WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, U…</td>
+<td align="right"><b>2145</b><br><sub>+51/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/wesmar__wsa-next.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/pierridotite/mobile-agent-testers"><b>pierridotite/mobile-agent-testers</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report …</td>
-<td align="right"><b>4709</b><br><sub>+178/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/pierridotite__mobile-agent-testers.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/Misakago/langcore-live2d-studio"><b>Misakago/langcore-live2d-studio</b></a><br><code>TypeScript</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</td>
+<td align="right"><b>3509</b><br><sub>+80/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Misakago__langcore-live2d-studio.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/clipy-recorder/clipy"><b>clipy-recorder/clipy</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and…</td>
-<td align="right"><b>3962</b><br><sub>+253/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/clipy-recorder__clipy.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/DEEIX-AI/cpui"><b>DEEIX-AI/cpui</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>Native desktop apps in Rust, rendered on the CPU.</td>
+<td align="right"><b>2232</b><br><sub>+43/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/DEEIX-AI__cpui.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Misakago/langcore-live2d-studio"><b>Misakago/langcore-live2d-studio</b></a><br><code>TypeScript</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</td>
-<td align="right"><b>3429</b><br><sub>+162/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Misakago__langcore-live2d-studio.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/shengshu-ai/Vidu-S3"><b>shengshu-ai/Vidu-S3</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.</td>
+<td align="right"><b>1784</b><br><sub>+39/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/shengshu-ai__Vidu-S3.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 </tbody></table>
 
@@ -656,211 +656,211 @@ Rising apps and GitHub repositories, rebuilt every day. Tables and star charts b
 <td align="right">1</td>
 <td><a href="https://github.com/wrong-nebula/sculta"><b>wrong-nebula/sculta</b></a><br><code>Rust</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</td>
-<td align="right"><b>28.1k</b><br><sub>+2368/day · 1d</sub></td>
+<td align="right"><b>29.3k</b><br><sub>+1208/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/wrong-nebula__sculta.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a …</td>
-<td align="right"><b>12.2k</b><br><sub>+542/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/microsoft__FreeHand.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/walidboulanouar/freefall"><b>walidboulanouar/freefall</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</td>
+<td align="right"><b>13.9k</b><br><sub>+8180/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/walidboulanouar__freefall.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/ccch1mneyyy/dsh-Go"><b>ccch1mneyyy/dsh-Go</b></a><br><code>Dart</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</td>
-<td align="right"><b>56.6k</b><br><sub>+2859/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ccch1mneyyy__dsh-Go.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/skuza-oss/vodka"><b>skuza-oss/vodka</b></a><br><code>HLSL</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9</td>
-<td align="right"><b>11.3k</b><br><sub>+1841/day · 1d</sub></td>
+<td align="right"><b>12.0k</b><br><sub>+676/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/skuza-oss__vodka.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/gary23w/f-ck_data_brokers"><b>gary23w/f-ck_data_brokers</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
 <td>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</td>
-<td align="right"><b>9149</b><br><sub>+1814/day · 1d</sub></td>
+<td align="right"><b>9815</b><br><sub>+666/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/gary23w__f-ck_data_brokers.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
+<td align="right">5</td>
+<td><a href="https://github.com/LewisOrton/tailremote"><b>LewisOrton/tailremote</b></a><br><code>C</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.</td>
+<td align="right"><b>8424</b><br><sub>+1482/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/LewisOrton__tailremote.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
 <td align="right">6</td>
-<td><a href="https://github.com/alesha-pro/llm.asm"><b>alesha-pro/llm.asm</b></a><br><code>Assembly</code> · MIT<br><sub>Source files found</sub></td>
-<td>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS…</td>
-<td align="right"><b>8527</b><br><sub>+506/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/alesha-pro__llm.asm.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Game-Anything: Play Games. Learn Anything</td>
-<td align="right"><b>7729</b><br><sub>+421/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HKUDS__Game-Anything.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/Koimsurai/Arke"><b>Koimsurai/Arke</b></a><br><code>Rust</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</td>
-<td align="right"><b>15.1k</b><br><sub>+1381/day · 1d</sub></td>
+<td align="right"><b>15.9k</b><br><sub>+819/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Koimsurai__Arke.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Eynnzerr/TelemetryCleaner"><b>Eynnzerr/TelemetryCleaner</b></a><br><code>Kotlin</code> · MIT<br><sub>Source files found</sub></td>
-<td>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</td>
-<td align="right"><b>9719</b><br><sub>+510/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Eynnzerr__TelemetryCleaner.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">10</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Ray-lea/Argus"><b>Ray-lea/Argus</b></a><br><code>Rust</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</td>
-<td align="right"><b>21.2k</b><br><sub>+1621/day · 1d</sub></td>
+<td align="right"><b>22.4k</b><br><sub>+1242/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Ray-lea__Argus.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">11</td>
-<td><a href="https://github.com/kingcharleslzy-ai/dsh-purge"><b>kingcharleslzy-ai/dsh-purge</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</td>
-<td align="right"><b>18.7k</b><br><sub>+692/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/kingcharleslzy-ai__dsh-purge.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">12</td>
+<td align="right">8</td>
 <td><a href="https://github.com/twobirdsfly/Hentai-Park"><b>twobirdsfly/Hentai-Park</b></a><br><code>TypeScript</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resource…</td>
-<td align="right"><b>17.2k</b><br><sub>+2545/day · 1d</sub></td>
+<td align="right"><b>18.4k</b><br><sub>+1129/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/twobirdsfly__Hentai-Park.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">9</td>
 <td><a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a><br><code>C++</code> · GPL-3.0<br><sub>Source files found</sub></td>
 <td>Open an app. You're in iOS.</td>
-<td align="right"><b>13.9k</b><br><sub>+1139/day · 1d</sub></td>
+<td align="right"><b>14.5k</b><br><sub>+568/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/tiann__iDroid.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">10</td>
 <td><a href="https://github.com/rokartur/rscode"><b>rokartur/rscode</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>Visual Studio Code, rebuilt in Rust</td>
-<td align="right"><b>10.7k</b><br><sub>+3168/day · 1d</sub></td>
+<td align="right"><b>11.4k</b><br><sub>+717/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/rokartur__rscode.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">11</td>
+<td><a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Game-Anything: Play Games. Learn Anything</td>
+<td align="right"><b>7972</b><br><sub>+243/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HKUDS__Game-Anything.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/gelenmedya/rustyfiles"><b>gelenmedya/rustyfiles</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
 <td>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and F…</td>
-<td align="right"><b>11.6k</b><br><sub>+1523/day · 1d</sub></td>
+<td align="right"><b>12.6k</b><br><sub>+1009/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/gelenmedya__rustyfiles.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><a href="https://github.com/BaaRai/ARTEX"><b>BaaRai/ARTEX</b></a><br><code>Go</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG…</td>
-<td align="right"><b>42.7k</b><br><sub>+1467/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/BaaRai__ARTEX.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">13</td>
+<td><a href="https://github.com/ccch1mneyyy/dsh-Go"><b>ccch1mneyyy/dsh-Go</b></a><br><code>Dart</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</td>
+<td align="right"><b>58.3k</b><br><sub>+1693/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ccch1mneyyy__dsh-Go.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system…</td>
-<td align="right"><b>16.9k</b><br><sub>+492/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ersinkoc__phonebox.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">14</td>
+<td><a href="https://github.com/VUILabsAI/Luna-Translator"><b>VUILabsAI/Luna-Translator</b></a><br><code>TypeScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>The world's fastest real-time speech-to-speech simultaneous interpreting product &amp; open-source solution — fastest, most accurate, most scenario-ready…</td>
+<td align="right"><b>8401</b><br><sub>+401/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/VUILabsAI__Luna-Translator.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">15</td>
 <td><a href="https://github.com/horizon-rust/horizon"><b>horizon-rust/horizon</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
 <td>Minecraft 26.3 rewritten in Rust.</td>
-<td align="right"><b>13.9k</b><br><sub>+1295/day · 1d</sub></td>
+<td align="right"><b>14.5k</b><br><sub>+649/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/horizon-rust__horizon.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><code>Rust</code> · GPL-3.0<br><sub>Source files found</sub></td>
-<td>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux</td>
-<td align="right"><b>24.8k</b><br><sub>+503/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anefzaoui__misterdownloadmanager.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">16</td>
+<td><a href="https://github.com/Eynnzerr/TelemetryCleaner"><b>Eynnzerr/TelemetryCleaner</b></a><br><code>Kotlin</code> · MIT<br><sub>Source files found</sub></td>
+<td>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</td>
+<td align="right"><b>9973</b><br><sub>+254/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Eynnzerr__TelemetryCleaner.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Hut-hzf/ung220z-tool"><b>Hut-hzf/ung220z-tool</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。</td>
-<td align="right"><b>8487</b><br><sub>+143/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Hut-hzf__ung220z-tool.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">17</td>
+<td><a href="https://github.com/microsoft/FreeHand"><b>microsoft/FreeHand</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a …</td>
+<td align="right"><b>12.5k</b><br><sub>+241/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/microsoft__FreeHand.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/google-gemini/demolab"><b>google-gemini/demolab</b></a><br><code>JavaScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>Skills, prompts, and scripts used to build and reproduce Gemini model demos</td>
-<td align="right"><b>7882</b><br><sub>+151/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/google-gemini__demolab.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/RoutineMiku/apkstart"><b>RoutineMiku/apkstart</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时</td>
-<td align="right"><b>12.6k</b><br><sub>+214/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/RoutineMiku__apkstart.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
-<td>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl…</td>
-<td align="right"><b>64.2k</b><br><sub>+875/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Niko1221__Strata.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/heydamir/unslop"><b>heydamir/unslop</b></a><br><code>JavaScript</code> · CC-BY-4.0<br><sub>Source files found</sub></td>
-<td>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</td>
-<td align="right"><b>30.5k</b><br><sub>+386/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/heydamir__unslop.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">25</td>
+<td align="right">18</td>
 <td><a href="https://github.com/nvdriver/nvdriver"><b>nvdriver/nvdriver</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
 <td>Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility</td>
-<td align="right"><b>8801</b><br><sub>+103/day · 1d</sub></td>
+<td align="right"><b>8973</b><br><sub>+172/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/nvdriver__nvdriver.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><a href="https://github.com/JuneYaooo/rea-video"><b>JuneYaooo/rea-video</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍…</td>
-<td align="right"><b>19.4k</b><br><sub>+294/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/JuneYaooo__rea-video.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">19</td>
+<td><a href="https://github.com/kingcharleslzy-ai/dsh-purge"><b>kingcharleslzy-ai/dsh-purge</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</td>
+<td align="right"><b>19.0k</b><br><sub>+338/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/kingcharleslzy-ai__dsh-purge.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">20</td>
+<td><a href="https://github.com/alesha-pro/llm.asm"><b>alesha-pro/llm.asm</b></a><br><code>Assembly</code> · MIT<br><sub>Source files found</sub></td>
+<td>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS…</td>
+<td align="right"><b>8660</b><br><sub>+133/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/alesha-pro__llm.asm.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/BaaRai/ARTEX"><b>BaaRai/ARTEX</b></a><br><code>Go</code> · AGPL-3.0<br><sub>Source files found</sub></td>
+<td>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG…</td>
+<td align="right"><b>43.5k</b><br><sub>+797/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/BaaRai__ARTEX.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/ersinkoc/phonebox"><b>ersinkoc/phonebox</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system…</td>
+<td align="right"><b>17.1k</b><br><sub>+233/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ersinkoc__phonebox.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/RoutineMiku/apkstart"><b>RoutineMiku/apkstart</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时</td>
+<td align="right"><b>12.7k</b><br><sub>+134/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/RoutineMiku__apkstart.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/l0ng-ai/openidea"><b>l0ng-ai/openidea</b></a><br><code>TypeScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugge…</td>
+<td align="right"><b>15.1k</b><br><sub>+172/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/l0ng-ai__openidea.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
+<td>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl…</td>
+<td align="right"><b>64.6k</b><br><sub>+459/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Niko1221__Strata.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/LNPANDY/NX2Apple"><b>LNPANDY/NX2Apple</b></a><br><code>Swift</code> · MIT<br><sub>Source files found</sub></td>
 <td>Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.</td>
-<td align="right"><b>10.3k</b><br><sub>+141/day · 1d</sub></td>
+<td align="right"><b>10.4k</b><br><sub>+85/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/LNPANDY__NX2Apple.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
+<td align="right">27</td>
+<td><a href="https://github.com/heydamir/unslop"><b>heydamir/unslop</b></a><br><code>JavaScript</code> · CC-BY-4.0<br><sub>Source files found</sub></td>
+<td>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</td>
+<td align="right"><b>30.7k</b><br><sub>+185/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/heydamir__unslop.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
 <td align="right">28</td>
-<td><a href="https://github.com/erkamyaman/rust-anything"><b>erkamyaman/rust-anything</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
-<td>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, P…</td>
-<td align="right"><b>16.9k</b><br><sub>+212/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/erkamyaman__rust-anything.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/Hut-hzf/ung220z-tool"><b>Hut-hzf/ung220z-tool</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。</td>
+<td align="right"><b>8537</b><br><sub>+50/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Hut-hzf__ung220z-tool.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/thtbee/nectarlink"><b>thtbee/nectarlink</b></a><br><code>Rust</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.</td>
-<td align="right"><b>9897</b><br><sub>+160/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/thtbee__nectarlink.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/storytold/pdfcraft"><b>storytold/pdfcraft</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust</td>
+<td align="right"><b>23.6k</b><br><sub>+178/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/storytold__pdfcraft.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/patch-gg/pixelfx"><b>patch-gg/pixelfx</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.</td>
-<td align="right"><b>12.9k</b><br><sub>+151/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/patch-gg__pixelfx.svg" width="120" height="36" alt="star trend"></td>
+<td><a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</td>
+<td align="right"><b>18.1k</b><br><sub>+111/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/libracoder__kiri.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 </tbody></table>
 
@@ -871,211 +871,211 @@ Rising apps and GitHub repositories, rebuilt every day. Tables and star charts b
 <td align="right">1</td>
 <td><a href="https://github.com/ccch1mneyyy/dsh-Go"><b>ccch1mneyyy/dsh-Go</b></a><br><code>Dart</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</td>
-<td align="right"><b>56.6k</b><br><sub>+2859/day · 1d</sub></td>
+<td align="right"><b>58.3k</b><br><sub>+1693/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/ccch1mneyyy__dsh-Go.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/BaaRai/ARTEX"><b>BaaRai/ARTEX</b></a><br><code>Go</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG…</td>
-<td align="right"><b>42.7k</b><br><sub>+1467/day · 1d</sub></td>
+<td align="right"><b>43.5k</b><br><sub>+797/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/BaaRai__ARTEX.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/heygen-com/hyperframes"><b>heygen-com/hyperframes</b></a><br><code>TypeScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render…</td>
-<td align="right"><b>106.5k</b><br><sub>+3006/day · 1d</sub></td>
+<td align="right"><b>107.9k</b><br><sub>+1376/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/heygen-com__hyperframes.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/mksglu/context-mode"><b>mksglu/context-mode</b></a><br><code>JavaScript</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work…</td>
-<td align="right"><b>41.1k</b><br><sub>+1006/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/mksglu__context-mode.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
 <td>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</td>
-<td align="right"><b>185.8k</b><br><sub>+3364/day · 1d</sub></td>
+<td align="right"><b>187.9k</b><br><sub>+2124/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/stablyai__orca.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><code>C++</code> · MIT<br><sub>Source files found</sub></td>
 <td>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl…</td>
-<td align="right"><b>64.2k</b><br><sub>+875/day · 1d</sub></td>
+<td align="right"><b>64.6k</b><br><sub>+459/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Niko1221__Strata.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/pingdotgg/t3code"><b>pingdotgg/t3code</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
 <td>The best way to control Claude Code, Codex and more from any computer or phone</td>
-<td align="right"><b>101.8k</b><br><sub>+1455/day · 1d</sub></td>
+<td align="right"><b>102.5k</b><br><sub>+707/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/pingdotgg__t3code.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><a href="https://github.com/AlexsJones/llmfit"><b>AlexsJones/llmfit</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
-<td>Hundreds of models &amp; providers. One command to find what runs on your hardware.</td>
-<td align="right"><b>41.1k</b><br><sub>+494/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/AlexsJones__llmfit.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">7</td>
+<td><a href="https://github.com/KnifeLemon/Filee"><b>KnifeLemon/Filee</b></a><br><code>C#</code> · MIT<br><sub>Source files found</sub></td>
+<td>Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books…</td>
+<td align="right"><b>36.9k</b><br><sub>+330/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/KnifeLemon__Filee.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/storytold/craft-anything"><b>storytold/craft-anything</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
 <td>Craft Anything: understand how any software works, and craft your own.</td>
-<td align="right"><b>53.0k</b><br><sub>+363/day · 1d</sub></td>
+<td align="right"><b>53.2k</b><br><sub>+217/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/storytold__craft-anything.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><a href="https://github.com/OpenMontageInc/OpenMontage"><b>OpenMontageInc/OpenMontage</b></a><br><code>Python</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, …</td>
-<td align="right"><b>88.6k</b><br><sub>+997/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/OpenMontageInc__OpenMontage.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">9</td>
+<td><a href="https://github.com/mksglu/context-mode"><b>mksglu/context-mode</b></a><br><code>JavaScript</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Work…</td>
+<td align="right"><b>41.6k</b><br><sub>+514/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/mksglu__context-mode.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/yetone/magpie"><b>yetone/magpie</b></a><br><code>Go</code> · MIT<br><sub>Source files found</sub></td>
 <td>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude D…</td>
-<td align="right"><b>49.1k</b><br><sub>+413/day · 1d</sub></td>
+<td align="right"><b>49.4k</b><br><sub>+315/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/yetone__magpie.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><a href="https://github.com/blader/humanizer"><b>blader/humanizer</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>Agent skill that removes signs of AI-generated writing from text</td>
-<td align="right"><b>81.1k</b><br><sub>+456/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/blader__humanizer.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endp…</td>
-<td align="right"><b>65.9k</b><br><sub>+361/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/tashfeenahmed__freellmapi.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/cloudflare/security-audit-skill"><b>cloudflare/security-audit-skill</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</td>
-<td align="right"><b>88.0k</b><br><sub>+418/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cloudflare__security-audit-skill.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</td>
-<td align="right"><b>73.9k</b><br><sub>+388/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HKUDS__CLI-Anything.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Alishahryar1/free-claude-code"><b>Alishahryar1/free-claude-code</b></a><br><code>Python</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or p…</td>
-<td align="right"><b>80.4k</b><br><sub>+616/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Alishahryar1__free-claude-code.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</td>
-<td align="right"><b>213.9k</b><br><sub>+849/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/DietrichGebert__ponytail.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Nutlope/hallmark"><b>Nutlope/hallmark</b></a><br><code>CSS</code> · MIT<br><sub>Source files found</sub></td>
-<td>Anti-AI-slop design skill for Claude Code, Cursor, and Codex.</td>
-<td align="right"><b>70.6k</b><br><sub>+326/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Nutlope__hallmark.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/JustVugg/colibri"><b>JustVugg/colibri</b></a><br><code>C</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Writt…</td>
-<td align="right"><b>56.6k</b><br><sub>+249/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/JustVugg__colibri.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/elementalsouls/Claude-BugHunter"><b>elementalsouls/Claude-BugHunter</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
-<td>A Claude Code skill bundle for bug hunting and external red-team work - 86 skills, 16 slash commands, 681 disclosed-report patterns curated across 24…</td>
-<td align="right"><b>38.7k</b><br><sub>+307/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/elementalsouls__Claude-BugHunter.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/tt-a1i/archify"><b>tt-a1i/archify</b></a><br><code>JavaScript</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthr…</td>
-<td align="right"><b>110.9k</b><br><sub>+727/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/tt-a1i__archify.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/THU-MAIC/OpenMAIC"><b>THU-MAIC/OpenMAIC</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click</td>
-<td align="right"><b>47.5k</b><br><sub>+208/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/THU-MAIC__OpenMAIC.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br><code>Shell</code> · MIT<br><sub>Source files found</sub></td>
-<td>Skills for Real Engineers. Straight from my .agents directory.</td>
-<td align="right"><b>348.2k</b><br><sub>+1130/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/mattpocock__skills.svg" width="120" height="36" alt="star trend"></td>
-</tr>
-<tr>
-<td align="right">24</td>
+<td align="right">11</td>
 <td><a href="https://github.com/VoltAgent/awesome-design-md"><b>VoltAgent/awesome-design-md</b></a><br><code>—</code> · MIT<br><sub>Content / skills only</sub></td>
 <td>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</td>
-<td align="right"><b>140.9k</b><br><sub>+431/day · 1d</sub></td>
+<td align="right"><b>141.3k</b><br><sub>+381/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/VoltAgent__awesome-design-md.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><a href="https://github.com/Leonxlnx/taste-skill"><b>Leonxlnx/taste-skill</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
-<td>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</td>
-<td align="right"><b>129.6k</b><br><sub>+407/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Leonxlnx__taste-skill.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">12</td>
+<td><a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</td>
+<td align="right"><b>214.4k</b><br><sub>+513/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/DietrichGebert__ponytail.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><a href="https://github.com/h4ckf0r0day/obscura"><b>h4ckf0r0day/obscura</b></a><br><code>Rust</code> · Apache-2.0<br><sub>Source files found</sub></td>
-<td>The headless browser for AI agents and web scraping</td>
-<td align="right"><b>41.5k</b><br><sub>+178/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/h4ckf0r0day__obscura.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">13</td>
+<td><a href="https://github.com/cloudflare/security-audit-skill"><b>cloudflare/security-audit-skill</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</td>
+<td align="right"><b>88.2k</b><br><sub>+222/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cloudflare__security-audit-skill.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><a href="https://github.com/debpalash/VoiceStudio"><b>debpalash/VoiceStudio</b></a><br><code>Python</code> · AGPL-3.0<br><sub>Source files found</sub></td>
-<td>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook…</td>
-<td align="right"><b>128.4k</b><br><sub>+740/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/debpalash__VoiceStudio.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">14</td>
+<td><a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br><code>Shell</code> · MIT<br><sub>Source files found</sub></td>
+<td>Skills for Real Engineers. Straight from my .agents directory.</td>
+<td align="right"><b>349.1k</b><br><sub>+918/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/mattpocock__skills.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><a href="https://github.com/Ebony-Vinyl/dsh-our-free-model"><b>Ebony-Vinyl/dsh-our-free-model</b></a><br><code>JavaScript</code> · NOASSERTION<br><sub>Source files found</sub></td>
-<td>在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-u…</td>
-<td align="right"><b>98.7k</b><br><sub>+410/day · 1d</sub></td>
-<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Ebony-Vinyl__dsh-our-free-model.svg" width="120" height="36" alt="star trend"></td>
+<td align="right">15</td>
+<td><a href="https://github.com/JustVugg/colibri"><b>JustVugg/colibri</b></a><br><code>C</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Writt…</td>
+<td align="right"><b>56.7k</b><br><sub>+152/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/JustVugg__colibri.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">16</td>
+<td><a href="https://github.com/blader/humanizer"><b>blader/humanizer</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Agent skill that removes signs of AI-generated writing from text</td>
+<td align="right"><b>81.3k</b><br><sub>+213/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/blader__humanizer.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endp…</td>
+<td align="right"><b>66.0k</b><br><sub>+178/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/tashfeenahmed__freellmapi.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</td>
+<td align="right"><b>74.1k</b><br><sub>+183/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/HKUDS__CLI-Anything.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/Nutlope/hallmark"><b>Nutlope/hallmark</b></a><br><code>CSS</code> · MIT<br><sub>Source files found</sub></td>
+<td>Anti-AI-slop design skill for Claude Code, Cursor, and Codex.</td>
+<td align="right"><b>70.7k</b><br><sub>+161/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Nutlope__hallmark.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/deepseek-ai/deepseek-harness"><b>deepseek-ai/deepseek-harness</b></a><br><code>TypeScript</code> · MIT<br><sub>Source files found</sub></td>
 <td>DeepSeek Harness: Everything is a Plugin.</td>
-<td align="right"><b>295.6k</b><br><sub>+599/day · 1d</sub></td>
+<td align="right"><b>295.9k</b><br><sub>+338/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/deepseek-ai__deepseek-harness.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">21</td>
+<td><a href="https://github.com/addyosmani/agent-skills"><b>addyosmani/agent-skills</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Production-grade engineering skills for AI coding agents.</td>
+<td align="right"><b>125.2k</b><br><sub>+223/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/addyosmani__agent-skills.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/AlexsJones/llmfit"><b>AlexsJones/llmfit</b></a><br><code>Rust</code> · MIT<br><sub>Source files found</sub></td>
+<td>Hundreds of models &amp; providers. One command to find what runs on your hardware.</td>
+<td align="right"><b>41.3k</b><br><sub>+126/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/AlexsJones__llmfit.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/Panniantong/Agent-Reach"><b>Panniantong/Agent-Reach</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</td>
+<td align="right"><b>121.2k</b><br><sub>+548/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Panniantong__Agent-Reach.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/anthropics/knowledge-work-plugins"><b>anthropics/knowledge-work-plugins</b></a><br><code>Python</code> · Apache-2.0<br><sub>Source files found</sub></td>
+<td>Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork</td>
+<td align="right"><b>38.3k</b><br><sub>+122/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/anthropics__knowledge-work-plugins.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/eternity4719/HowToLiveBetter"><b>eternity4719/HowToLiveBetter</b></a><br><code>HTML</code> · CC-BY-4.0<br><sub>Source files found</sub></td>
+<td>高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。</td>
+<td align="right"><b>79.4k</b><br><sub>+73/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/eternity4719__HowToLiveBetter.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Leonxlnx/taste-skill"><b>Leonxlnx/taste-skill</b></a><br><code>JavaScript</code> · MIT<br><sub>Source files found</sub></td>
+<td>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</td>
+<td align="right"><b>129.8k</b><br><sub>+214/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Leonxlnx__taste-skill.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/koala73/worldmonitor"><b>koala73/worldmonitor</b></a><br><code>TypeScript</code> · AGPL-3.0<br><sub>Source files found</sub></td>
 <td>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and count…</td>
-<td align="right"><b>95.0k</b><br><sub>+272/day · 1d</sub></td>
+<td align="right"><b>95.1k</b><br><sub>+162/day · 1d</sub></td>
 <td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/koala73__worldmonitor.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/cathrynlavery/diagram-design"><b>cathrynlavery/diagram-design</b></a><br><code>HTML</code> · MIT<br><sub>Source files found</sub></td>
+<td>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. N…</td>
+<td align="right"><b>82.4k</b><br><sub>+138/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/cathrynlavery__diagram-design.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter"><b>elementalsouls/Claude-BugHunter</b></a><br><code>Python</code> · MIT<br><sub>Source files found</sub></td>
+<td>A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24…</td>
+<td align="right"><b>38.9k</b><br><sub>+210/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/elementalsouls__Claude-BugHunter.svg" width="120" height="36" alt="star trend"></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Ebony-Vinyl/dsh-our-free-model"><b>Ebony-Vinyl/dsh-our-free-model</b></a><br><code>JavaScript</code> · NOASSERTION<br><sub>Source files found</sub></td>
+<td>在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-u…</td>
+<td align="right"><b>98.9k</b><br><sub>+254/day · 1d</sub></td>
+<td><img src="https://w-m-r.github.io/rankings-hub/charts/spark/Ebony-Vinyl__dsh-our-free-model.svg" width="120" height="36" alt="star trend"></td>
 </tr>
 </tbody></table>
 
@@ -1083,76 +1083,81 @@ Rising apps and GitHub repositories, rebuilt every day. Tables and star charts b
 
 | # | app | developer | rating | ratings | age | chart |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [SonicNest-Music Player](https://apps.apple.com/us/app/sonicnest-music-player/id6746545958?uo=4) | Shenzhen Lewan Technology Co.… | 4.7 | 3299 | 561d | #20 |
-| 2 | [Headway Therapy & Psychiatry](https://apps.apple.com/us/app/headway-therapy-psychiatry/id6783091001?uo=4) | Therapymatch, Inc. | 4.8 | 414 | 83d | #34 |
-| 3 | [Rula: Patient App](https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=4) | Path CCM, Inc. | 4.3 | 11 | 14d | #27 |
-| 4 | [Tunecho Music-Play Offline](https://apps.apple.com/us/app/tunecho-music-play-offline/id6670604854?uo=4) | Shenzhen Diweixin Technology … | 4.3 | 588 | 826d | #25 |
-| 5 | [New EōS Fitness](https://apps.apple.com/us/app/new-e%C5%8Ds-fitness/id6759914925?uo=4) | Fitness Alliance LLC | 1.8 | 969 | 226d | #18 |
-| 6 | [Framed - Take Aesthetic Photos](https://apps.apple.com/us/app/framed-take-aesthetic-photos/id6761207600?uo=4) | Aaron Langley | 4.6 | 302 | 257d | #27 |
-| 7 | [UK ETA](https://apps.apple.com/us/app/uk-eta/id6444912481?uo=4) | Home Office | 3.2 | 1638 | 1149d | #37 |
-| 8 | [JLab](https://apps.apple.com/us/app/jlab/id6449068333?uo=4) | PEAG, LLC | 3.0 | 73 | 1307d | #39 |
-| 9 | [StudentVUE (New)](https://apps.apple.com/us/app/studentvue-new/id6618112702?uo=4) | Edupoint | 2.3 | 91 | 471d | #43 |
-| 10 | [Speak City: Language Game](https://apps.apple.com/us/app/speak-city-language-game/id6806852882?uo=4) | Mer-Tel Elektronik Iletisim H… | 4.7 | 792 | 96d | #24 |
-| 11 | [Tailscale](https://apps.apple.com/us/app/tailscale/id1470499037?uo=4) | Tailscale Inc. | 4.4 | 831 | 2678d | #32 |
-| 12 | [AR Ruler Measuring Tape：Metrix](https://apps.apple.com/us/app/ar-ruler-measuring-tape-metrix/id6739498078?uo=4) | MobileTech OU | 4.3 | 1516 | 687d | #27 |
-| 13 | [Nymph: Open-Minded Dating App](https://apps.apple.com/us/app/nymph-open-minded-dating-app/id6475792735?uo=4) | Nymph GmbH | 4.3 | 1860 | 932d | #46 |
-| 14 | [Latent: Focus Timelapse](https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658?uo=4) | Weaive, Inc. | 4.9 | 3135 | 75d | #8 |
-| 15 | [Demus: Easy Music Streaming](https://apps.apple.com/us/app/demus-easy-music-streaming/id6474685600?uo=4) | Simon Zvara | 4.6 | 181 | 1050d | #31 |
+| 1 | [Sharespot: Social Journal](https://apps.apple.com/us/app/sharespot-social-journal/id6760799374?uo=4) | Romeo Hazel | 4.8 | 2812 | 213d | #52 |
+| 2 | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Monkey Taps | 1.8 | 5 | 7d | #23 |
+| 3 | [StudentVUE (New)](https://apps.apple.com/us/app/studentvue-new/id6618112702?uo=4) | Edupoint | 2.3 | 97 | 472d | #29 |
+| 4 | [Steppa - Step Challenges](https://apps.apple.com/us/app/steppa-step-challenges/id6755126064?uo=4) | Steppa, LLC | 4.6 | 2233 | 373d | #15 |
+| 5 | [KICK - Go Live](https://apps.apple.com/us/app/kick-go-live/id6743709514?uo=4) | Kick Streaming Pty Ltd | 4.7 | 2622 | 366d | #39 |
+| 6 | [TV Remote Control · Universal](https://apps.apple.com/us/app/tv-remote-control-universal/id6757016336?uo=4) | TrustOneApps L.L.C-FZ | 4.3 | 2377 | 335d | #22 |
+| 7 | [iFIT: Personal Trainer Tailor](https://apps.apple.com/us/app/ifit-personal-trainer-tailor/id6756594504?uo=4) | ICON Health & Fitness, Inc. | 4.7 | 1885 | 308d | #21 |
+| 8 | [TranslateAll: Live Translator](https://apps.apple.com/us/app/translateall-live-translator/id6768545062?uo=4) | Aurora Borealis Culture Media… | 4.5 | 1539 | 216d | #41 |
+| 9 | [Ad It Up](https://apps.apple.com/us/app/ad-it-up/id6737984094?uo=4) | Play2Pay Inc. | 4.7 | 3662 | 765d | #22 |
+| 10 | [Tunecho Music-Play Offline](https://apps.apple.com/us/app/tunecho-music-play-offline/id6670604854?uo=4) | Shenzhen Diweixin Technology … | 4.3 | 590 | 827d | #21 |
+| 11 | [Rula: Patient App](https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=4) | Path CCM, Inc. | 4.2 | 12 | 15d | #23 |
+| 12 | [Homebody: Better Renting](https://apps.apple.com/us/app/homebody-better-renting/id6451412538?uo=4) | Entrata, Inc. | 4.2 | 711 | 1164d | #30 |
+| 13 | [Speak City: Language Game](https://apps.apple.com/us/app/speak-city-language-game/id6806852882?uo=4) | Mer-Tel Elektronik Iletisim H… | 4.7 | 855 | 97d | #21 |
+| 14 | [SonicNest-Music Player](https://apps.apple.com/us/app/sonicnest-music-player/id6746545958?uo=4) | Shenzhen Lewan Technology Co.… | 4.7 | 3303 | 562d | #17 |
+| 15 | [Framed - Take Aesthetic Photos](https://apps.apple.com/us/app/framed-take-aesthetic-photos/id6761207600?uo=4) | Aaron Langley | 4.6 | 346 | 258d | #25 |
 
 ### iOS · Just launched (US)
 
 | # | app | developer | rating | ratings | age | chart |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [AaronFilm](https://apps.apple.com/us/app/aaronfilm/id6834455803?uo=4) | Aanalog, LLC | — | 0 | 2d | #24 |
-| 2 | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Monkey Taps | — | 0 | 6d | #44 |
-| 3 | [StopMind](https://apps.apple.com/us/app/stopmind/id6837857981?uo=4) | Oscar Mora | 5.0 | 5 | 12d | — |
-| 4 | [U LUX](https://apps.apple.com/us/app/u-lux/id6816648813?uo=4) | Grant Bustillos | 5.0 | 6 | 12d | — |
-| 5 | [Rula: Patient App](https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=4) | Path CCM, Inc. | 4.3 | 11 | 14d | #27 |
-| 6 | [Headway Therapy & Psychiatry](https://apps.apple.com/us/app/headway-therapy-psychiatry/id6783091001?uo=4) | Therapymatch, Inc. | 4.8 | 414 | 83d | #34 |
-| 7 | [Latent: Focus Timelapse](https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658?uo=4) | Weaive, Inc. | 4.9 | 3135 | 75d | #8 |
-| 8 | [The Loaded Tea Shop](https://apps.apple.com/us/app/the-loaded-tea-shop/id6836548899?uo=4) | Champs Tea Shop Inc | 5.0 | 2130 | 20d | #45 |
-| 9 | [Undo: Get Cash, Pay Later](https://apps.apple.com/us/app/undo-get-cash-pay-later/id6761390014?uo=4) | Kikoff Inc. | 4.7 | 132 | 28d | #44 |
-| 10 | [superbot.gg: AI Chat & Agent](https://apps.apple.com/us/app/superbot-gg-ai-chat-agent/id6812126412?uo=4) | EZO Labs Inc. | 4.5 | 381 | 35d | #41 |
-| 11 | [Keyla: AI Translator Keyboard](https://apps.apple.com/us/app/keyla-ai-translator-keyboard/id6790119094?uo=4) | NINEG UYGULAMA GELISTIRME VE … | 4.4 | 300 | 87d | #13 |
-| 12 | [NaviMax Maps](https://apps.apple.com/us/app/navimax-maps/id6815315012?uo=4) | MAHESHKUMAR MORE | 1.0 | 1 | 78d | #50 |
+| 1 | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Monkey Taps | 1.8 | 5 | 7d | #23 |
+| 2 | [Pixieset – Client Gallery](https://apps.apple.com/us/app/pixieset-client-gallery/id6740549974?uo=4) | Pixieset Media Inc. | 5.0 | 1 | 2d | #16 |
+| 3 | [PodTunes](https://apps.apple.com/us/app/podtunes/id6840256769?uo=4) | Larry Le Chen | 5.0 | 31 | 7d | #36 |
+| 4 | [Monkey: Talk with Friends](https://apps.apple.com/us/app/monkey-talk-with-friends/id6844247263?uo=4) | GILES ASQUITH | 4.0 | 40 | 7d | #41 |
+| 5 | [DFAS myPay](https://apps.apple.com/us/app/dfas-mypay/id6800382207?uo=4) | Defense Finance & Accounting … | 5.0 | 14 | 11d | #5 |
+| 6 | [StopMind](https://apps.apple.com/us/app/stopmind/id6837857981?uo=4) | Oscar Mora | 5.0 | 5 | 13d | — |
+| 7 | [U LUX](https://apps.apple.com/us/app/u-lux/id6816648813?uo=4) | Grant Bustillos | 5.0 | 6 | 13d | — |
+| 8 | [Rula: Patient App](https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=4) | Path CCM, Inc. | 4.2 | 12 | 15d | #23 |
+| 9 | [AaronFilm](https://apps.apple.com/us/app/aaronfilm/id6834455803?uo=4) | Aanalog, LLC | 5.0 | 7 | 3d | #28 |
+| 10 | [Undo: Get Cash, Pay Later](https://apps.apple.com/us/app/undo-get-cash-pay-later/id6761390014?uo=4) | Kikoff Inc. | 4.6 | 138 | 29d | #43 |
+| 11 | [The Loaded Tea Shop](https://apps.apple.com/us/app/the-loaded-tea-shop/id6836548899?uo=4) | Champs Tea Shop Inc | 5.0 | 2293 | 21d | #47 |
+| 12 | [Latent: Focus Timelapse](https://apps.apple.com/us/app/latent-focus-timelapse/id6788947658?uo=4) | Weaive, Inc. | 4.9 | 4037 | 76d | #9 |
+| 13 | [superbot.gg: AI Chat & Agent](https://apps.apple.com/us/app/superbot-gg-ai-chat-agent/id6812126412?uo=4) | EZO Labs Inc. | 4.6 | 471 | 36d | #42 |
+| 14 | [Headway Therapy & Psychiatry](https://apps.apple.com/us/app/headway-therapy-psychiatry/id6783091001?uo=4) | Therapymatch, Inc. | 4.9 | 440 | 84d | #38 |
+| 15 | [Keyla: AI Translator Keyboard](https://apps.apple.com/us/app/keyla-ai-translator-keyboard/id6790119094?uo=4) | NINEG UYGULAMA GELISTIRME VE … | 4.3 | 325 | 88d | #16 |
 
 ### iOS · Hidden gems (US)
 
 | # | app | developer | rating | ratings | age | chart |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [U LUX](https://apps.apple.com/us/app/u-lux/id6816648813?uo=4) | Grant Bustillos | 5.0 | 6 | 12d | — |
-| 2 | [StopMind](https://apps.apple.com/us/app/stopmind/id6837857981?uo=4) | Oscar Mora | 5.0 | 5 | 12d | — |
-| 3 | [The Loaded Tea Shop](https://apps.apple.com/us/app/the-loaded-tea-shop/id6836548899?uo=4) | Champs Tea Shop Inc | 5.0 | 2130 | 20d | #45 |
-| 4 | [Sharespot: Social Journal](https://apps.apple.com/us/app/sharespot-social-journal/id6760799374?uo=4) | Romeo Hazel | 4.8 | 2353 | 212d | #74 |
-| 5 | [Undo: Get Cash, Pay Later](https://apps.apple.com/us/app/undo-get-cash-pay-later/id6761390014?uo=4) | Kikoff Inc. | 4.7 | 132 | 28d | #44 |
-| 6 | [Rocco - Fast Cash Advance](https://apps.apple.com/us/app/rocco-fast-cash-advance/id6764022479?uo=4) | Rocco Finance, Inc. | 4.7 | 3111 | 126d | #42 |
-| 7 | [IQ Evolve - Brain Training](https://apps.apple.com/us/app/iq-evolve-brain-training/id6761459934?uo=4) | 澳 董 | 4.6 | 4745 | 257d | #21 |
-| 8 | [superbot.gg: AI Chat & Agent](https://apps.apple.com/us/app/superbot-gg-ai-chat-agent/id6812126412?uo=4) | EZO Labs Inc. | 4.5 | 381 | 35d | #41 |
+| 1 | [AaronFilm](https://apps.apple.com/us/app/aaronfilm/id6834455803?uo=4) | Aanalog, LLC | 5.0 | 7 | 3d | #28 |
+| 2 | [U LUX](https://apps.apple.com/us/app/u-lux/id6816648813?uo=4) | Grant Bustillos | 5.0 | 6 | 13d | — |
+| 3 | [StopMind](https://apps.apple.com/us/app/stopmind/id6837857981?uo=4) | Oscar Mora | 5.0 | 5 | 13d | — |
+| 4 | [The Loaded Tea Shop](https://apps.apple.com/us/app/the-loaded-tea-shop/id6836548899?uo=4) | Champs Tea Shop Inc | 5.0 | 2293 | 21d | #47 |
+| 5 | [Headway Therapy & Psychiatry](https://apps.apple.com/us/app/headway-therapy-psychiatry/id6783091001?uo=4) | Therapymatch, Inc. | 4.9 | 440 | 84d | #38 |
+| 6 | [Rocco - Fast Cash Advance](https://apps.apple.com/us/app/rocco-fast-cash-advance/id6764022479?uo=4) | Rocco Finance, Inc. | 4.7 | 3156 | 127d | #44 |
+| 7 | [IQ Evolve - Brain Training](https://apps.apple.com/us/app/iq-evolve-brain-training/id6761459934?uo=4) | 澳 董 | 4.6 | 4791 | 258d | #25 |
+| 8 | [superbot.gg: AI Chat & Agent](https://apps.apple.com/us/app/superbot-gg-ai-chat-agent/id6812126412?uo=4) | EZO Labs Inc. | 4.6 | 471 | 36d | #42 |
 
 ### Android · Rising now (US)
 
 | # | app | developer | rating | ratings | age | chart |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Trump Accounts: Official App](https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle) | Department of the Treasury | 4.8 | 13.3k | 202d | #11 |
-| 2 | [Playout: Earn Money](https://play.google.com/store/apps/details?id=io.playout) | Loyalty Gaming | 4.5 | 235.1k | 111d | #12 |
-| 3 | [CoinScope: AI Identifier](https://play.google.com/store/apps/details?id=com.identify.track.coinscope) | speakapps.net | 3.9 | 203 | 57d | #19 |
-| 4 | [Unlocked: Get Paid](https://play.google.com/store/apps/details?id=io.unlo) | The Spotlight - Online Make M… | 4.5 | 23.2k | 28d | #35 |
+| 1 | [Video Meeting](https://play.google.com/store/apps/details?id=com.videomeeting.worldwide) | Text Message - SMS Messenger | 4.4 | 431 | 579d | #63 |
+| 2 | [Koupon: Real Deals & Codes](https://play.google.com/store/apps/details?id=com.kouponai) | Koupon | 4.8 | 25.0k | 1075d | #67 |
+| 3 | [Drama Short: Love Reels](https://play.google.com/store/apps/details?id=com.drama.short.lovereels) | Lanie | 4.4 | 2910 | 19d | #61 |
+| 4 | [Unlocked: Get Paid](https://play.google.com/store/apps/details?id=io.unlo) | The Spotlight - Online Make M… | 4.5 | 24.2k | 29d | #32 |
+| 5 | [Trump Accounts: Official App](https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle) | Department of the Treasury | 4.8 | 13.5k | 203d | #10 |
+| 6 | [Playout: Earn Money](https://play.google.com/store/apps/details?id=io.playout) | Loyalty Gaming | 4.5 | 236.9k | 112d | #11 |
 
 ### Android · Just launched (US)
 
 | # | app | developer | rating | ratings | age | chart |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Drama Short: Love Reels](https://play.google.com/store/apps/details?id=com.drama.short.lovereels) | Lanie | 4.4 | 2750 | 18d | #68 |
-| 2 | [Claude Duet](https://play.google.com/store/apps/details?id=com.anthropic.aibo) | Anthropic PBC | 3.2 | 343 | 13d | #32 |
-| 3 | [Unlocked: Get Paid](https://play.google.com/store/apps/details?id=io.unlo) | The Spotlight - Online Make M… | 4.5 | 23.2k | 28d | #35 |
-| 4 | [CoinScope: AI Identifier](https://play.google.com/store/apps/details?id=com.identify.track.coinscope) | speakapps.net | 3.9 | 203 | 57d | #19 |
-| 5 | [Hand Tracking: Magic Effects](https://play.google.com/store/apps/details?id=com.camera.filter.finger.handtracking) | Doly Studio | 3.7 | 3177 | 71d | #74 |
+| 1 | [Drama Short: Love Reels](https://play.google.com/store/apps/details?id=com.drama.short.lovereels) | Lanie | 4.4 | 2910 | 19d | #61 |
+| 2 | [Unlocked: Get Paid](https://play.google.com/store/apps/details?id=io.unlo) | The Spotlight - Online Make M… | 4.5 | 24.2k | 29d | #32 |
+| 3 | [Claude Duet](https://play.google.com/store/apps/details?id=com.anthropic.aibo) | Anthropic PBC | 3.9 | 482 | 14d | #36 |
+| 4 | [CoinScope: AI Identifier](https://play.google.com/store/apps/details?id=com.identify.track.coinscope) | speakapps.net | 3.9 | 206 | 58d | #19 |
+| 5 | [Hand Tracking: Magic Effects](https://play.google.com/store/apps/details?id=com.camera.filter.finger.handtracking) | Doly Studio | 3.7 | 3236 | 72d | #93 |
 
 ### Android · Hidden gems (US)
 
 | # | app | developer | rating | ratings | age | chart |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Health100](https://play.google.com/store/apps/details?id=com.health100.launchers) | Health100 | 4.5 | 1523 | 173d | #23 |
+| 1 | [Health100](https://play.google.com/store/apps/details?id=com.health100.launchers) | Health100 | 4.5 | 1586 | 174d | #23 |
 
 ## Global risers
 
@@ -1160,21 +1165,21 @@ Apps climbing in three or more storefronts at once.
 
 | # | app | regions |
 | --- | --- | --- |
-| 1 | [Claude by Anthropic](https://apps.apple.com/la/app/claude-by-anthropic/id6473753684?uo=4) | 31 |
-| 2 | [BlinkDrama - HD Short Dramas](https://apps.apple.com/jm/app/blinkdrama-hd-short-dramas/id6768593043?uo=4) | 23 |
-| 3 | [Framed - Take Aesthetic Photos](https://apps.apple.com/sg/app/framed-take-aesthetic-photos/id6761207600?uo=4) | 23 |
-| 4 | [Telegram Messenger](https://apps.apple.com/sl/app/telegram-messenger/id686449807?uo=4) | 23 |
-| 5 | [DramaWave - Dramas & Reels](https://apps.apple.com/sv/app/dramawave-dramas-reels/id6670430706?uo=4) | 15 |
-| 6 | [FlickReels - AI Story & Drama](https://apps.apple.com/mg/app/flickreels-ai-story-drama/id6514312894?uo=4) | 15 |
-| 7 | [DramaBox - Stream Drama Shorts](https://apps.apple.com/mg/app/dramabox-stream-drama-shorts/id6445905219?uo=4) | 13 |
-| 8 | [Zoom Workplace](https://apps.apple.com/ag/app/zoom-workplace/id546505307?uo=4) | 10 |
-| 9 | [Discord – Talk, Play, Hang Out](https://apps.apple.com/bt/app/discord-talk-play-hang-out/id985746746?uo=4) | 9 |
-| 10 | [VibeShort: AI Drama Series](https://apps.apple.com/dm/app/vibeshort-ai-drama-series/id6758667154?uo=4) | 9 |
-| 11 | [MusiChic-Offline Music Player](https://apps.apple.com/sa/app/musichic-offline-music-player/id6751705626?uo=4) | 9 |
-| 12 | [Cleanup: Clean Storage Space](https://apps.apple.com/td/app/cleanup-clean-storage-space/id1510944943?uo=4) | 8 |
-| 13 | [ElevenLabs: AI Voice Generator](https://apps.apple.com/no/app/elevenlabs-ai-voice-generator/id6743162587?uo=4) | 8 |
-| 14 | [ism: 90s Camera & Vintage](https://apps.apple.com/cv/app/ism-90s-camera-vintage/id1580668065?uo=4) | 8 |
-| 15 | [FreeDrama: Watch Short Stories](https://apps.apple.com/bt/app/freedrama-watch-short-stories/id6768240254?uo=4) | 8 |
+| 1 | [Claude by Anthropic](https://apps.apple.com/mv/app/claude-by-anthropic/id6473753684?uo=4) | 27 |
+| 2 | [Telegram Messenger](https://apps.apple.com/tt/app/telegram-messenger/id686449807?uo=4) | 18 |
+| 3 | [FlickReels - AI Story & Drama](https://apps.apple.com/cg/app/flickreels-ai-story-drama/id6514312894?uo=4) | 17 |
+| 4 | [Genora AI – Chat Bot Assistant](https://apps.apple.com/za/app/genora-ai-chat-bot-assistant/id6741363138?uo=4) | 17 |
+| 5 | [BlinkDrama - HD Short Dramas](https://apps.apple.com/bw/app/blinkdrama-hd-short-dramas/id6768593043?uo=4) | 16 |
+| 6 | [MusiChic-Offline Music Player](https://apps.apple.com/za/app/musichic-offline-music-player/id6751705626?uo=4) | 13 |
+| 7 | [VLC media player](https://apps.apple.com/rw/app/vlc-media-player/id650377962?uo=4) | 11 |
+| 8 | [DramaWave - Dramas & Reels](https://apps.apple.com/hn/app/dramawave-dramas-reels/id6670430706?uo=4) | 10 |
+| 9 | [Tunecho Music-Play Offline](https://apps.apple.com/my/app/tunecho-music-play-offline/id6670604854?uo=4) | 10 |
+| 10 | [Playout: Earn Money](https://play.google.com/store/apps/details?id=io.playout) | 9 |
+| 11 | [Suno: Songs & Music Maker](https://apps.apple.com/ee/app/suno-songs-music-maker/id6480136315?uo=4) | 9 |
+| 12 | [ism: 90s Camera & Vintage](https://apps.apple.com/na/app/ism-90s-camera-vintage/id1580668065?uo=4) | 9 |
+| 13 | [SHEIN-Shopping Online](https://apps.apple.com/ai/app/shein-shopping-online/id878577184?uo=4) | 9 |
+| 14 | [Proton VPN: Fast & Secure](https://apps.apple.com/za/app/proton-vpn-fast-secure/id1437005085?uo=4) | 9 |
+| 15 | [Kick - Streaming en Vivo](https://apps.apple.com/hn/app/kick-streaming-en-vivo/id6446202561?uo=4) | 8 |
 
 ## Indie · Show HN
 
@@ -1182,26 +1187,26 @@ Things people built and posted themselves in the last 48 hours, ranked by points
 
 | # | project | points | Δ | comments | by |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pu…](https://github.com/cleett/amda) | 38 | — | 5 | cleett |
-| 2 | [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) | 30 | — | 7 | windsor |
-| 3 | [Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skyd…](https://github.com/lymvista/DeskDive) | 13 | — | 1 | lymvistan |
-| 4 | [Show HN: Pzip – efficient, searchable compression for network packets](https://github.com/DelftThreatIntelligenceLab/pzip) | 7 | — | 1 | djood |
-| 5 | [Show HN: Gremlins – Go mutation testing that a coding agent can run e…](https://gremlins.dev/0.9/usage/agents/) | 7 | — | 0 | k3rn31 |
-| 6 | [Show HN: CV Maker – a local-first job search app that works with Clau…](https://github.com/Tibab222/cvMaker) | 6 | — | 0 | Tibab |
-| 7 | [Show HN: CADground – open-source 3D agent harness for real world scans](https://github.com/flatlogic/cadground) | 6 | — | 0 | PhilipDaineko |
-| 8 | [Show HN: Ocelot – Compiled programming language for modelling program…](https://github.com/ocelotlang/ocelot) | 5 | — | 0 | tiggerlicious |
-| 9 | [Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor…](https://mailauth-api.getlancreations.workers.dev) | 5 | — | 0 | Jabuzzle |
-| 10 | [Show HN: Easle – Daily game, can you guess the artist from 1 colour?](https://easle.net/) | 5 | — | 0 | jamesshedden |
-| 11 | [Show HN: Tunerva – a 90s clock radio rebuilt as a web app](https://tunerva.app/) | 4 | — | 5 | Piedpiper18 |
-| 12 | [Show HN: Simulate Physical Sound in Browser](https://douglastarr.com/shaker/) | 4 | — | 3 | tarr11 |
-| 13 | [Show HN: NAK (nak://), the web rebuilt as sandboxed RISC-V apps over …](https://petros-papatheodorou.dev/writing/nak/introducing-nak/) | 4 | — | 3 | petrospapa21 |
-| 14 | [Show HN: WebSockets built into the Django request cycle without Chann…](https://github.com/tanrax/django-asgi-realtime) | 4 | — | 2 | andros |
-| 15 | [Show HN: Open AI video pricing index – 3,974 live rates across 100 pl…](https://aivideowatch.com) | 4 | — | 1 | aivideowatch |
-| 16 | [Show HN: Dropshelf – Open-source alternative to Claude Artifacts, for…](https://github.com/dropshelf/dropshelf) | 4 | — | 1 | arman08 |
-| 17 | [Show HN: Unreal Tournament 2004 in the Browser](https://github.com/K-Adam/UT2004) | 4 | — | 0 | k-adam |
-| 18 | [Show HN: NoteRecall – Local-first desktop notes with verbatim date-ci…](https://www.zhiyuanv.com/en/noterecall.html) | 4 | — | 0 | zhiyuanvision |
-| 19 | [Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain](https://fpgator.com) | 4 | — | 0 | mmaly |
-| 20 | [Show HN: Note, a free, open-source musical instrument for Mac](https://prvctice.com/) | 3 | — | 3 | prvctice |
+| 1 | [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pu…](https://github.com/cleett/amda) | 181 | +143 | 53 | cleett |
+| 2 | [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) | 125 | +95 | 58 | windsor |
+| 3 | [Show HN: Undertone – Offline encrypted messaging using near-ultrasoni…](https://sparkyniner.github.io/undertone/) | 84 | — | 16 | 1sairajbalaji |
+| 4 | [Show HN: I made a Gmail extension that finds out the person behind an…](https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd) | 33 | — | 0 | coding-maniac |
+| 5 | [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM …](https://github.com/yazinsai/localgpt) | 28 | — | 9 | yazinsai |
+| 6 | [Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV …](https://television.wiki/) | 15 | — | 11 | albtaiuti |
+| 7 | [Show HN: Ocelot – Compiled programming language for modelling program…](https://github.com/ocelotlang/ocelot) | 14 | +9 | 0 | tiggerlicious |
+| 8 | [Show HN: A music box for your 2026 GitHub graph](https://github.burd.in/u/buburdin) | 9 | — | 0 | burdin |
+| 9 | [Show HN: Authentic – Ambient, local, open AI text detection in the br…](https://github.com/mrgeorge/authentic) | 8 | +5 | 1 | mattneligeorge |
+| 10 | [Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor…](https://mailauth-api.getlancreations.workers.dev) | 8 | +3 | 0 | Jabuzzle |
+| 11 | [Show HN: 2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator](https://2027militarypaychart.com/) | 7 | — | 0 | fireflywedding |
+| 12 | [Show HN: A score-synced annotated listening guide for classical music](https://tamersalama.github.io/annotated-listening/antar/) | 7 | +4 | 0 | tamersalama |
+| 13 | [Show HN: Terno – a local email client for Mac, Windows and Linux](https://terno.app/) | 6 | — | 0 | luisiacc |
+| 14 | [Show HN: CV Maker – a local-first job search app that works with Clau…](https://github.com/Tibab222/cvMaker) | 6 | 0 | 0 | Tibab |
+| 15 | [Show HN: Simulate Physical Sound in Browser](https://douglastarr.com/shaker/) | 5 | +1 | 4 | tarr11 |
+| 16 | [Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-sh…](https://goldfish.getalby.com/) | 5 | — | 1 | roland_alby |
+| 17 | [Show HN: Tunerva – a 90s clock radio rebuilt as a web app](https://tunerva.app/) | 4 | 0 | 6 | Piedpiper18 |
+| 18 | [Show HN: CapLeak – Security Check for Lovable, Bolt, and Cursor Apps](https://capleak.vercel.app/) | 4 | +1 | 2 | capleak |
+| 19 | [Show HN: Gitunia – a keyboard-first terminal Git client with a real c…](https://github.com/Aleksanderis/Gitunia) | 4 | +1 | 2 | Aleksanderis |
+| 20 | [Show HN: PebbleOS running on an iPod Nano 7th gen](https://github.com/Shimku/OSoniPodNano) | 4 | +1 | 1 | shimku |
 
 ## Indie · Hugging Face Spaces
 
@@ -1209,26 +1214,26 @@ Trending demos and small AI apps, mostly built by individuals.
 
 | # | space | likes | Δ | sdk | updated |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [mteb/leaderboard](https://huggingface.co/spaces/mteb/leaderboard) | 7828 | 0 | docker | 2026-12-15 |
-| 2 | [nanotron/ultrascale-playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook) | 4189 | +1 | static | 2025-08-21 |
-| 3 | [zerogpu-aoti/wan2-2-fp8da-aoti-faster](https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster) | 4002 | +14 | gradio | 2026-08-25 |
-| 4 | [mrfakename/Z-Image-Turbo](https://huggingface.co/spaces/mrfakename/Z-Image-Turbo) | 3918 | +3 | gradio | 2026-10-15 |
-| 5 | [hexgrad/Kokoro-TTS](https://huggingface.co/spaces/hexgrad/Kokoro-TTS) | 3602 | +1 | gradio | 2025-04-09 |
-| 6 | [HuggingFaceTB/smol-training-playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 3448 | +5 | docker | 2026-07-28 |
-| 7 | [r3gm/wan2-2-fp8da-aoti-preview](https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview) | 3364 | +9 | gradio | 2026-08-21 |
-| 8 | [selfit-camera/Omni-Image-Editor](https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor) | 3053 | +7 | gradio | 2026-10-04 |
-| 9 | [DontPlanToEnd/UGI-Leaderboard](https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard) | 2332 | +4 | docker | 2026-12-14 |
-| 10 | [FrameAI4687/Omni-Video-Factory](https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory) | 1772 | +11 | gradio | 2026-03-06 |
-| 11 | [hf-audio/open_asr_leaderboard](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard) | 1627 | +3 | gradio | 2026-12-15 |
-| 12 | [k2-fsa/OmniVoice](https://huggingface.co/spaces/k2-fsa/OmniVoice) | 1516 | — | gradio | 2026-04-13 |
-| 13 | [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap) | 1365 | +30 | gradio | 2026-09-28 |
-| 14 | [multimodalart/jev-decision-index](https://huggingface.co/spaces/multimodalart/jev-decision-index) | 1028 | +3 | static | 2026-12-15 |
-| 15 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | 834 | +24 | docker | 2026-12-15 |
-| 16 | [pliny-the-prompter/obliteratus](https://huggingface.co/spaces/pliny-the-prompter/obliteratus) | 659 | +2 | gradio | 2026-03-16 |
-| 17 | [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image) | 645 | +11 | gradio | 2026-11-10 |
+| 1 | [mteb/leaderboard](https://huggingface.co/spaces/mteb/leaderboard) | 7830 | +2 | docker | 2026-12-16 |
+| 2 | [nanotron/ultrascale-playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook) | 4192 | +3 | static | 2025-08-21 |
+| 3 | [zerogpu-aoti/wan2-2-fp8da-aoti-faster](https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster) | 4012 | +10 | gradio | 2026-08-25 |
+| 4 | [hexgrad/Kokoro-TTS](https://huggingface.co/spaces/hexgrad/Kokoro-TTS) | 3602 | 0 | gradio | 2025-04-09 |
+| 5 | [HuggingFaceTB/smol-training-playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 3454 | +6 | docker | 2026-12-16 |
+| 6 | [r3gm/wan2-2-fp8da-aoti-preview](https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview) | 3366 | +2 | gradio | 2026-08-21 |
+| 7 | [selfit-camera/Omni-Image-Editor](https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor) | 3056 | +3 | gradio | 2026-10-04 |
+| 8 | [prithivMLmods/Qwen-Image-Edit-2511-LoRAs-Fast](https://huggingface.co/spaces/prithivMLmods/Qwen-Image-Edit-2511-LoRAs-Fast) | 2736 | — | gradio | 2026-12-01 |
+| 9 | [DontPlanToEnd/UGI-Leaderboard](https://huggingface.co/spaces/DontPlanToEnd/UGI-Leaderboard) | 2333 | +1 | docker | 2026-12-14 |
+| 10 | [FrameAI4687/Omni-Video-Factory](https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory) | 1777 | +5 | gradio | 2026-03-06 |
+| 11 | [hf-audio/open_asr_leaderboard](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard) | 1629 | +2 | gradio | 2026-12-15 |
+| 12 | [k2-fsa/OmniVoice](https://huggingface.co/spaces/k2-fsa/OmniVoice) | 1516 | 0 | gradio | 2026-04-13 |
+| 13 | [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap) | 1374 | +9 | gradio | 2026-09-28 |
+| 14 | [multimodalart/jev-decision-index](https://huggingface.co/spaces/multimodalart/jev-decision-index) | 1032 | +4 | static | 2026-12-15 |
+| 15 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | 845 | +11 | docker | 2026-12-16 |
+| 16 | [pliny-the-prompter/obliteratus](https://huggingface.co/spaces/pliny-the-prompter/obliteratus) | 660 | +1 | gradio | 2026-03-16 |
+| 17 | [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image) | 657 | +12 | gradio | 2026-11-10 |
 | 18 | [MiniMaxAI/MiniMax-H3-Turbo-Lora](https://huggingface.co/spaces/MiniMaxAI/MiniMax-H3-Turbo-Lora) | 536 | 0 | gradio | 2026-08-25 |
-| 19 | [AST-1320/Qwen-2511-Plus-Flux.2-klein](https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein) | 513 | +10 | gradio | 2026-12-04 |
-| 20 | [Lakonik/pi-H3](https://huggingface.co/spaces/Lakonik/pi-H3) | 490 | +31 | gradio | 2026-12-03 |
+| 19 | [AST-1320/Qwen-2511-Plus-Flux.2-klein](https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein) | 517 | +4 | gradio | 2026-12-04 |
+| 20 | [Lakonik/pi-H3](https://huggingface.co/spaces/Lakonik/pi-H3) | 511 | +21 | gradio | 2026-12-03 |
 
 ## Indie · F-Droid latest
 
@@ -1264,141 +1269,141 @@ Newest open source Android apps added to F-Droid.
 
 | # | post | score | Δ | comments |
 | --- | --- | --- | --- | --- |
-| 1 | [MNT Research: AI Policy](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) | 68 | — | 27 |
-| 2 | [Go Contributions in the LLM Era](https://lobste.rs/s/3dxee8/go_contributions_llm_era) | 105 | — | 30 |
-| 3 | [The Apparent End Of The Road For Oracle VirtualBox](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) | 85 | — | 27 |
-| 4 | [NeonTerm - A new terminal emulator for DOS, with support for Unic…](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) | 7 | — | 5 |
-| 5 | [building a query system](https://lobste.rs/s/yoxodf/building_query_system) | 18 | — | 0 |
-| 6 | [I Already Had OpenSSH](https://lobste.rs/s/ag8brs/i_already_had_openssh) | 28 | — | 2 |
-| 7 | [FreeBSD 15.2](https://lobste.rs/s/1djqez/freebsd_15_2) | 21 | — | 0 |
-| 8 | [No home](https://lobste.rs/s/ov9kqg/no_home) | 131 | +93 | 32 |
-| 9 | [Has TV firmware been optimised to illegitimately pass reviewer te…](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) | 20 | — | 3 |
-| 10 | [Haiku Activity & Contract Report, November 2026](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) | 45 | — | 2 |
-| 11 | [T+973 by p01](https://lobste.rs/s/dm2el7/t_973_by_p01) | 8 | — | 1 |
-| 12 | [PSA: Upcoming changes to default text format in Qt](https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format) | 10 | — | 1 |
-| 13 | [apfmt: A Pretty Expressive Rust formatter](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter) | 31 | — | 5 |
-| 14 | [Let's Code Like It's 1995](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) | 87 | +69 | 29 |
-| 15 | [Fast Software Rendered 3D Graphics in an Interpreted Language](https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics) | 10 | — | 0 |
+| 1 | [MNT Research: AI Policy](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) | 142 | +74 | 61 |
+| 2 | [Even old CPUs are fast. Stop assuming cryptography is expensive](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) | 14 | — | 6 |
+| 3 | [NeonTerm - A new terminal emulator for DOS, with support for Unic…](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) | 24 | +17 | 12 |
+| 4 | [The one ring](https://lobste.rs/s/yqtvak/one_ring) | 17 | — | 13 |
+| 5 | [The Apparent End Of The Road For Oracle VirtualBox](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) | 125 | +40 | 50 |
+| 6 | [Go Contributions in the LLM Era](https://lobste.rs/s/3dxee8/go_contributions_llm_era) | 130 | +25 | 34 |
+| 7 | [When OCaml can be "faster" than C in another virtual memory space](https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another) | 3 | — | 0 |
+| 8 | [Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai](https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle) | 2 | — | 0 |
+| 9 | [building a query system](https://lobste.rs/s/yoxodf/building_query_system) | 33 | +15 | 1 |
+| 10 | [Open Source, Inc: The World's Largest Company Doesn't Even Exist](https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company) | 11 | +10 | 1 |
+| 11 | [FreeBSD 15.2](https://lobste.rs/s/1djqez/freebsd_15_2) | 45 | +24 | 2 |
+| 12 | [I Already Had OpenSSH](https://lobste.rs/s/ag8brs/i_already_had_openssh) | 43 | +15 | 8 |
+| 13 | [Has TV firmware been optimised to illegitimately pass reviewer te…](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) | 31 | +11 | 9 |
+| 14 | [PSA: Upcoming changes to default text format in Qt](https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format) | 20 | +10 | 4 |
+| 15 | [Rewriting Paperback in Rust, mostly by hand](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) | 1 | — | 0 |
 
 ### Dev.to #showdev
 
 | # | article | reactions | Δ | comments |
 | --- | --- | --- | --- | --- |
-| 1 | [The DEV Gift Exchange](https://dev.to/javz/the-dev-gift-exchange-2ob8) | 66 | +29 | 28 |
-| 2 | [I'm 13 and I'm building my first C++ app 🥹](https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3) | 95 | +8 | 102 |
-| 3 | [Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Fa…](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30) | 55 | +4 | 13 |
-| 4 | [What if a zombie apocalypse started? (a 13-year-old's guide)](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) | 53 | +3 | 109 |
-| 5 | [Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥](https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d) | 44 | +21 | 12 |
-| 6 | [100% Green Tests, 0% Ready for Real Code](https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb) | 55 | +2 | 48 |
-| 7 | [I Got Tired of Mac Wallpapers, So I Turned My Desktop Into a Live…](https://dev.to/z1pi/i-got-tired-of-mac-wallpapers-so-i-turned-my-desktop-into-a-live-terminal-49do) | 7 | — | 2 |
+| 1 | [The DEV Gift Exchange](https://dev.to/javz/the-dev-gift-exchange-2ob8) | 68 | +2 | 31 |
+| 2 | [I'm 13 and I'm building my first C++ app 🥹](https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3) | 95 | 0 | 104 |
+| 3 | [Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Fa…](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30) | 55 | 0 | 13 |
+| 4 | [What if a zombie apocalypse started? (a 13-year-old's guide)](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) | 55 | +2 | 109 |
+| 5 | [Show DEV: Before AI Hallucinated, Software Just Broke Like This 💥](https://dev.to/necoz/show-dev-before-ai-hallucinated-software-just-broke-like-this-3p4d) | 45 | +1 | 12 |
+| 6 | [100% Green Tests, 0% Ready for Real Code](https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb) | 56 | +1 | 49 |
+| 7 | [I Got Tired of Mac Wallpapers, So I Turned My Desktop Into a Live…](https://dev.to/z1pi/i-got-tired-of-mac-wallpapers-so-i-turned-my-desktop-into-a-live-terminal-49do) | 7 | 0 | 2 |
 | 8 | [ASNIPP v2 Development Update #1: The Snipping Tool Alternative Wi…](https://dev.to/akhourianmolkumar/asnipp-v2-development-update-1-the-snipping-tool-alternative-with-a-memory-22p) | 44 | 0 | 33 |
-| 9 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | 25 | +1 | 3 |
+| 9 | [The Table Found 1 Bad Row. The Graph Found 4.](https://dev.to/dannwaneri/the-table-found-1-bad-row-the-graph-found-4-3epp) | 25 | 0 | 3 |
 | 10 | [Audi Alteram Partem: What Readers Asked Cernis to Do Next](https://dev.to/kenwalger/audi-alteram-partem-what-readers-asked-cernis-to-do-next-4ogi) | 18 | 0 | 3 |
 | 11 | [I built Spotify Wrapped for Ghost blogs (and then had to rename i…](https://dev.to/eayurt/i-built-spotify-wrapped-for-ghost-blogs-and-then-had-to-rename-it-55jj) | 1 | 0 | 0 |
 | 12 | [I Loved Colima. I Hated My 5 Terminal Tabs. So I Built a Free Mac…](https://dev.to/startupcafe/i-loved-colima-i-hated-my-5-terminal-tabs-so-i-built-a-free-mac-app-for-it-fkg) | 38 | 0 | 4 |
-| 13 | [How frame generation works, from building one for my Steam Deck](https://dev.to/maksim_romanov/i-wanted-to-understand-frame-generation-so-i-built-one-for-my-steam-deck-4lcg) | 39 | — | 6 |
-| 14 | [4,000 commits for a weather app? Where the work actually went, co…](https://dev.to/rafalpienkowski/4000-commits-for-a-weather-app-where-the-work-actually-went-compared-with-7-open-source-apps-55bf) | 13 | — | 23 |
-| 15 | [My AI agents work like a 2015 dev team, and that's the point](https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2) | 4 | +3 | 4 |
+| 13 | [How frame generation works, from building one for my Steam Deck](https://dev.to/maksim_romanov/i-wanted-to-understand-frame-generation-so-i-built-one-for-my-steam-deck-4lcg) | 44 | +5 | 6 |
+| 14 | [4,000 commits for a weather app? Where the work actually went, co…](https://dev.to/rafalpienkowski/4000-commits-for-a-weather-app-where-the-work-actually-went-compared-with-7-open-source-apps-55bf) | 15 | +2 | 30 |
+| 15 | [My AI agents work like a 2015 dev team, and that's the point](https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2) | 4 | 0 | 4 |
 
 ### Obsidian plugins · recently updated
 
 | # | plugin | downloads | updated |
 | --- | --- | --- | --- |
-| 1 | [TaskTime](https://github.com/ajay126z/task-time) | 17 | 2026-12-14 |
-| 2 | [Nautilus Spiral](https://github.com/matsurimw/nautilus-spiral) | 1940 | 2026-12-14 |
-| 3 | [Quick Drop](https://github.com/matthew-pot/obsidian-quick-drop) | 67 | 2026-12-14 |
-| 4 | [ATOZ Lite](https://github.com/supatipanno5611/atoz-lite) | 15 | 2026-12-14 |
-| 5 | [Agent Deck](https://github.com/matsurimw/obsidian-agent-deck) | 2440 | 2026-12-14 |
-| 6 | [PrismTeX](https://github.com/qxiaolingshang/prism-tex) | 19 | 2026-12-14 |
-| 7 | [Neurodian](https://github.com/matthew-pot/neurodian) | 763 | 2026-12-14 |
-| 8 | [Category Task Capture](https://github.com/budmonde/obsidian-category-task-capture) | 5 | 2026-12-14 |
-| 9 | [Anvil-Layouts](https://github.com/aventhar/anvil-layouts) | 29 | 2026-12-14 |
-| 10 | [ATProto Spaces Sync](https://github.com/nozamdavid/obsidian-atproto-space-sync) | 23 | 2026-12-14 |
-| 11 | [Related Carousel](https://github.com/matthew-pot/obsidian-related-carousel) | 96 | 2026-12-14 |
-| 12 | [Jira Link Embedder](https://github.com/kylelamse/obsidian-jira-link-embedder) | 8 | 2026-12-14 |
-| 13 | [Toastmaster](https://github.com/tikitock/toastmaster) | 2033 | 2026-12-14 |
-| 14 | [Zoom MyNotes Sync](https://github.com/script-repo/Zoom-MyNotes-Obsidian-plugin) | 321 | 2026-12-14 |
-| 15 | [Vault File Refresh](https://github.com/tikitock/obsidian-vault-file-refresh) | 5458 | 2026-12-14 |
+| 1 | [VOID Nexus](https://github.com/gianlucarrivo/void-nexus) | 111 | 2026-12-16 |
+| 2 | [Lucent Glass Studio](https://github.com/4-humans/lucent-glass-studio) | 69 | 2026-12-15 |
+| 3 | [YouTube for You](https://github.com/barkernotbob/obsidian-ytfree) | 111 | 2026-12-15 |
+| 4 | [What Changed](https://github.com/daniel-khalifa/what-changed) | 3 | 2026-12-15 |
+| 5 | [Anvil-Layouts](https://github.com/aventhar/anvil-layouts) | 57 | 2026-12-15 |
+| 6 | [Callout Links](https://github.com/koltensaccount/obsidian-callout-links) | 546 | 2026-12-15 |
+| 7 | [Anvil-Tools](https://github.com/aventhar/anvil-tools) | 30 | 2026-12-15 |
+| 8 | [Longform](https://github.com/kevboh/longform) | 202.6k | 2026-12-15 |
+| 9 | [Tasklines](https://github.com/casazium/tasklines) | 827 | 2026-12-15 |
+| 10 | [Combat+ for Atlas VTT](https://github.com/dewwwwwws-stack/atlas-spell-effects) | 1332 | 2026-12-15 |
+| 11 | [Nostrlish](https://github.com/threenine/obstrlish) | 50 | 2026-12-15 |
+| 12 | [Folio Canvas](https://github.com/croliondl/Folio-Canvas) | 46 | 2026-12-15 |
+| 13 | [Vault Caretaker](https://github.com/mnaoumov/obsidian-vault-caretaker) | 1281 | 2026-12-15 |
+| 14 | [Taxonomy Note-Taker](https://github.com/asstrole/obsidian-taxonomy-notetaker) | 43 | 2026-12-15 |
+| 15 | [Taxonomy PDF Triage](https://github.com/asstrole/obsidian-taxonomy-triage) | 38 | 2026-12-15 |
 
 ### Obsidian plugins · most downloaded
 
 | # | plugin | downloads | Δ |
 | --- | --- | --- | --- |
-| 1 | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | 9.4M | +14957 |
-| 2 | [Templater](https://github.com/silentvoid13/Templater) | 6.4M | +6017 |
-| 3 | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | 5.5M | +6722 |
-| 4 | [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) | 4.8M | +5024 |
-| 5 | [Copilot](https://github.com/logancyang/obsidian-copilot) | 4.5M | +35369 |
-| 6 | [Git](https://github.com/vinzent03/obsidian-git) | 3.6M | +5032 |
-| 7 | [Advanced Tables](https://github.com/tgrosinger/advanced-tables-obsidian) | 3.5M | +2712 |
-| 8 | [Calendar](https://github.com/liamcain/obsidian-calendar-plugin) | 3.4M | +2701 |
-| 9 | [TaskNotes](https://github.com/callumalpass/tasknotes) | 3.0M | +8854 |
-| 10 | [Claudian](https://github.com/yishentu/claudian) | 3.0M | +14162 |
-| 11 | [Style Settings](https://github.com/community-archive/obsidian-style-settings) | 2.9M | +2559 |
-| 12 | [Kanban](https://github.com/community-archive/obsidian-kanban) | 2.9M | +1937 |
-| 13 | [QuickAdd](https://github.com/chhoumann/quickadd) | 2.4M | +5746 |
-| 14 | [Remotely Save](https://github.com/remotely-save/remotely-save) | 2.4M | +2270 |
-| 15 | [Iconize](https://github.com/florianwoelki/obsidian-iconize) | 2.3M | +1278 |
+| 1 | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | 9.4M | +12676 |
+| 2 | [Templater](https://github.com/silentvoid13/Templater) | 6.4M | +5771 |
+| 3 | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | 5.5M | +6240 |
+| 4 | [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) | 4.8M | +4890 |
+| 5 | [Copilot](https://github.com/logancyang/obsidian-copilot) | 4.6M | +35073 |
+| 6 | [Git](https://github.com/vinzent03/obsidian-git) | 3.6M | +4742 |
+| 7 | [Advanced Tables](https://github.com/tgrosinger/advanced-tables-obsidian) | 3.5M | +2618 |
+| 8 | [Calendar](https://github.com/liamcain/obsidian-calendar-plugin) | 3.4M | +2608 |
+| 9 | [TaskNotes](https://github.com/callumalpass/tasknotes) | 3.0M | +7933 |
+| 10 | [Claudian](https://github.com/yishentu/claudian) | 3.0M | +8003 |
+| 11 | [Style Settings](https://github.com/community-archive/obsidian-style-settings) | 2.9M | +2607 |
+| 12 | [Kanban](https://github.com/community-archive/obsidian-kanban) | 2.9M | +1861 |
+| 13 | [QuickAdd](https://github.com/chhoumann/quickadd) | 2.5M | +4520 |
+| 14 | [Remotely Save](https://github.com/remotely-save/remotely-save) | 2.4M | +2149 |
+| 15 | [Iconize](https://github.com/florianwoelki/obsidian-iconize) | 2.3M | +1155 |
 
 ### Firefox extensions · newest
 
 | # | extension | daily users | created |
 | --- | --- | --- | --- |
-| 1 | [chaos arc](https://addons.mozilla.org/firefox/addon/chaos-arc/) | 0 | 2026-12-15 |
-| 2 | [Red Ladybug Print · Hoome](https://addons.mozilla.org/firefox/addon/red-ladybug-print-hoome/) | 0 | 2026-12-15 |
-| 3 | [Minecraft End Portal Animated](https://addons.mozilla.org/firefox/addon/end-portal/) | 0 | 2026-12-15 |
-| 4 | [Minecraft Nether Portal Animated](https://addons.mozilla.org/firefox/addon/minecraft-nether-portal/) | 0 | 2026-12-15 |
-| 5 | [Gold Star Trek Delta](https://addons.mozilla.org/firefox/addon/gold-star-trek-delta/) | 0 | 2026-12-15 |
-| 6 | [GrayRoom](https://addons.mozilla.org/firefox/addon/grayroom/) | 0 | 2026-12-15 |
-| 7 | [Pixel Miku Vertical tabs](https://addons.mozilla.org/firefox/addon/pixel-miku-vertical-tabs/) | 0 | 2026-12-15 |
-| 8 | [Green Dinosaur Footprints · Hoome](https://addons.mozilla.org/firefox/addon/dinosaur-footprints-hoome/) | 0 | 2026-12-15 |
-| 9 | [Green and Blue Peacock Feathers · Hoome](https://addons.mozilla.org/firefox/addon/peacock-feathers-hoome/) | 0 | 2026-12-15 |
-| 10 | [Gray Snow Leopard Print · Hoome](https://addons.mozilla.org/firefox/addon/snow-leopard-print-hoome/) | 0 | 2026-12-15 |
-| 11 | [Pink Dog Paw Prints · Hoome](https://addons.mozilla.org/firefox/addon/pink-dog-paw-prints-hoome/) | 0 | 2026-12-15 |
-| 12 | [Black and White Zebra Print · Hoome](https://addons.mozilla.org/firefox/addon/zebra-print-hoome/) | 0 | 2026-12-15 |
-| 13 | [oxtya-09](https://addons.mozilla.org/firefox/addon/oxtya-09/) | 0 | 2026-12-15 |
-| 14 | [Carcosatest](https://addons.mozilla.org/firefox/addon/carcosatest/) | 0 | 2026-12-15 |
-| 15 | [Sayori banner DDLC](https://addons.mozilla.org/firefox/addon/sayori-banner-ddlc/) | 0 | 2026-12-14 |
+| 1 | [Christmas Nativity by M♥Donna](https://addons.mozilla.org/firefox/addon/christmas-nativity-by-m-donna/) | 0 | 2026-12-15 |
+| 2 | [chaos arc v2](https://addons.mozilla.org/firefox/addon/chaos-arc-v2/) | 0 | 2026-12-15 |
+| 3 | [Calichita](https://addons.mozilla.org/firefox/addon/calichita/) | 0 | 2026-12-15 |
+| 4 | [Black & Gold Topographic Map · Hoome](https://addons.mozilla.org/firefox/addon/black-gold-topographic-hoome/) | 0 | 2026-12-15 |
+| 5 | [Gold Cheetah Print · Hoome](https://addons.mozilla.org/firefox/addon/gold-cheetah-print-hoome/) | 0 | 2026-12-15 |
+| 6 | [miku theme](https://addons.mozilla.org/firefox/addon/miku-theme6437/) | 0 | 2026-12-15 |
+| 7 | [chaos arc](https://addons.mozilla.org/firefox/addon/chaos-arc/) | 0 | 2026-12-15 |
+| 8 | [Midnight Blue Wolf Paw Prints · Hoome](https://addons.mozilla.org/firefox/addon/blue-wolf-paw-prints-hoome/) | 0 | 2026-12-15 |
+| 9 | [Red Ladybug Print · Hoome](https://addons.mozilla.org/firefox/addon/red-ladybug-print-hoome/) | 0 | 2026-12-15 |
+| 10 | [Minecraft End Portal Animated](https://addons.mozilla.org/firefox/addon/end-portal/) | 0 | 2026-12-15 |
+| 11 | [Minecraft Nether Portal Animated](https://addons.mozilla.org/firefox/addon/minecraft-nether-portal/) | 0 | 2026-12-15 |
+| 12 | [Gold Star Trek Delta](https://addons.mozilla.org/firefox/addon/gold-star-trek-delta/) | 0 | 2026-12-15 |
+| 13 | [GrayRoom](https://addons.mozilla.org/firefox/addon/grayroom/) | 0 | 2026-12-15 |
+| 14 | [Pixel Miku Vertical tabs](https://addons.mozilla.org/firefox/addon/pixel-miku-vertical-tabs/) | 0 | 2026-12-15 |
+| 15 | [Green Dinosaur Footprints · Hoome](https://addons.mozilla.org/firefox/addon/dinosaur-footprints-hoome/) | 0 | 2026-12-15 |
 
 ### Firefox extensions · most used
 
 | # | extension | daily users | Δ |
 | --- | --- | --- | --- |
-| 1 | [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) | 11.8M | -429 |
-| 2 | [Adblock Plus](https://addons.mozilla.org/firefox/addon/adblock-plus/) | 3.0M | -323 |
-| 3 | [Language: English (US)](https://addons.mozilla.org/firefox/addon/english-us-language-pack/) | 2.7M | +2425 |
-| 4 | [Language: English (CA)](https://addons.mozilla.org/firefox/addon/english-ca-language-pack/) | 2.7M | +509 |
-| 5 | [Language: English (GB)](https://addons.mozilla.org/firefox/addon/english-gb-language-pack/) | 2.2M | -864 |
-| 6 | [Privacy Badger](https://addons.mozilla.org/firefox/addon/privacy-badger17/) | 2.0M | -855 |
-| 7 | [AdGuard AdBlocker](https://addons.mozilla.org/firefox/addon/adguard-adblocker/) | 1.9M | +653 |
-| 8 | [Video Download Helper](https://addons.mozilla.org/firefox/addon/video-downloadhelper/) | 1.9M | +326 |
-| 9 | [AdBlock for Firefox](https://addons.mozilla.org/firefox/addon/adblock-for-firefox/) | 1.5M | +736 |
-| 10 | [Dark Reader](https://addons.mozilla.org/firefox/addon/darkreader/) | 1.4M | +172 |
-| 11 | [Language: Deutsch (German)](https://addons.mozilla.org/firefox/addon/deutsch-de-language-pack/) | 1.4M | +1436 |
-| 12 | [Easy Screenshot](https://addons.mozilla.org/firefox/addon/easyscreenshot/) | 1.3M | -316 |
-| 13 | [Language: Français (French)](https://addons.mozilla.org/firefox/addon/français-language-pack/) | 1.3M | -307 |
-| 14 | [DuckDuckGo Search & Tracker Protection](https://addons.mozilla.org/firefox/addon/duckduckgo-for-firefox/) | 1.1M | -423 |
-| 15 | [AdBlocker Ultimate](https://addons.mozilla.org/firefox/addon/adblocker-ultimate/) | 1.1M | -834 |
+| 1 | [uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/) | 11.8M | 0 |
+| 2 | [Adblock Plus](https://addons.mozilla.org/firefox/addon/adblock-plus/) | 3.0M | 0 |
+| 3 | [Language: English (US)](https://addons.mozilla.org/firefox/addon/english-us-language-pack/) | 2.7M | 0 |
+| 4 | [Language: English (CA)](https://addons.mozilla.org/firefox/addon/english-ca-language-pack/) | 2.7M | 0 |
+| 5 | [Language: English (GB)](https://addons.mozilla.org/firefox/addon/english-gb-language-pack/) | 2.2M | 0 |
+| 6 | [Privacy Badger](https://addons.mozilla.org/firefox/addon/privacy-badger17/) | 2.0M | 0 |
+| 7 | [AdGuard AdBlocker](https://addons.mozilla.org/firefox/addon/adguard-adblocker/) | 1.9M | 0 |
+| 8 | [Video Download Helper](https://addons.mozilla.org/firefox/addon/video-downloadhelper/) | 1.9M | 0 |
+| 9 | [AdBlock for Firefox](https://addons.mozilla.org/firefox/addon/adblock-for-firefox/) | 1.5M | 0 |
+| 10 | [Dark Reader](https://addons.mozilla.org/firefox/addon/darkreader/) | 1.4M | 0 |
+| 11 | [Language: Deutsch (German)](https://addons.mozilla.org/firefox/addon/deutsch-de-language-pack/) | 1.4M | 0 |
+| 12 | [Easy Screenshot](https://addons.mozilla.org/firefox/addon/easyscreenshot/) | 1.3M | 0 |
+| 13 | [Language: Français (French)](https://addons.mozilla.org/firefox/addon/français-language-pack/) | 1.3M | 0 |
+| 14 | [DuckDuckGo Search & Tracker Protection](https://addons.mozilla.org/firefox/addon/duckduckgo-for-firefox/) | 1.1M | 0 |
+| 15 | [AdBlocker Ultimate](https://addons.mozilla.org/firefox/addon/adblocker-ultimate/) | 1.1M | 0 |
 
 ### Hugging Face models · trending
 
 | # | model | likes | Δ | downloads | task |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 2791 | +1332 | 22.0k | image-text-to-text |
-| 2 | [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | 3808 | +259 | 12.1M | image-text-to-text |
-| 3 | [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | 1185 | +127 | 7989 | image-to-image |
-| 4 | [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | 2251 | +123 | 4.8M | image-text-to-text |
-| 5 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | 3992 | +176 | 31.9M | image-text-to-text |
-| 6 | [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | 841 | +166 | 6745 | text-to-audio |
-| 7 | [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | 1570 | +89 | 14.8k | text-generation |
-| 8 | [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | 1012 | +152 | 384.3k | image-to-image |
-| 9 | [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) | 550 | +90 | 4050 | image-text-to-text |
-| 10 | [thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) | 424 | +91 | 5783 | image-text-to-text |
-| 11 | [SteelmanLabs/Dexter-1-0.8B](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B) | 467 | +184 | 1572 | robotics |
-| 12 | [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 1080 | +82 | 33.3k | automatic-speech-recognition |
-| 13 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 15.8k | +218 | 3.3M | image-to-video |
-| 14 | [Cloudflare/clef-2](https://huggingface.co/Cloudflare/clef-2) | 384 | +102 | 2170 | image-text-to-text |
-| 15 | [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | 1284 | +141 | 6.7M | image-text-to-text |
+| 1 | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 3084 | +293 | 44.5k | image-text-to-text |
+| 2 | [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | 1252 | +67 | 8624 | image-to-image |
+| 3 | [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | 3937 | +129 | 13.0M | image-text-to-text |
+| 4 | [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | 2321 | +70 | 5.0M | image-text-to-text |
+| 5 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | 4080 | +88 | 33.4M | image-text-to-text |
+| 6 | [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | 921 | +80 | 7849 | text-to-audio |
+| 7 | [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | 1081 | +69 | 409.8k | image-to-image |
+| 8 | [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | 1619 | +49 | 16.8k | text-generation |
+| 9 | [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) | 597 | +47 | 4901 | image-text-to-text |
+| 10 | [SteelmanLabs/Dexter-1-0.8B](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B) | 527 | +60 | 2962 | robotics |
+| 11 | [thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) | 470 | +46 | 7124 | image-text-to-text |
+| 12 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 15.9k | +99 | 3.3M | image-to-video |
+| 13 | [Cloudflare/clef-2](https://huggingface.co/Cloudflare/clef-2) | 430 | +46 | 2855 | image-text-to-text |
+| 14 | [BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) | 564 | +29 | 6670 | text-generation |
+| 15 | [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | 1354 | +70 | 7.3M | image-text-to-text |
 
 ### Launch HN
 
@@ -1407,7 +1412,7 @@ Newest open source Android apps added to F-Droid.
 | 1 | [Launch HN: Onlook (YC W25) – An open-source developer tool for design…](https://github.com/onlook-dev/onlook/) | 125 | 88 |
 | 2 | [Launch HN: Versine (YC F26) – MCP to send and receive money](https://news.ycombinator.com/item?id=50634426) | 112 | 116 |
 | 3 | [Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume re…](https://news.ycombinator.com/item?id=50536468) | 89 | 54 |
-| 4 | [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent…](https://news.ycombinator.com/item?id=50891739) | 81 | 45 |
+| 4 | [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent…](https://news.ycombinator.com/item?id=50891739) | 83 | 45 |
 | 5 | [Launch HN: Maritime (YC F26) – A managed cloud for production AI agen…](https://news.ycombinator.com/item?id=50549188) | 60 | 71 |
 | 6 | [Launch HN: Axonnic (YC F26) – Sleeves that track fingers and estimate…](https://news.ycombinator.com/item?id=50522776) | 56 | 30 |
 
@@ -1415,29 +1420,29 @@ Newest open source Android apps added to F-Droid.
 
 | # | crate | published | what it does |
 | --- | --- | --- | --- |
-| 1 | [roemer](https://github.com/ncnielsen/tensor) | 2026-12-15 | Roemer: open-source numerical relativity in Rust (black holes, neutro… |
-| 2 | [arcgis-geocoder](https://github.com/ogital-net/arcgis-geocoder) | 2026-12-15 | Async Rust client for the ArcGIS World Geocoding Service |
-| 3 | [pynkie](https://github.com/dfadler/pynkie) | 2026-12-15 | Pynkie: a purely functional TypeScript variant inspired by Haskell. P… |
-| 4 | [tiraje](https://github.com/eliaschampi/tiraje) | 2026-12-15 | Declarative, deterministic PDF engine (Rust crate + JSON batch CLI): … |
-| 5 | [reforge-linkaddr](https://crates.io/crates/reforge-linkaddr) | 2026-12-15 | Parse and format FreeBSD link-layer address text with interface names… |
-| 6 | [musicdex](https://github.com/apanoush/musicdex) | 2026-12-15 | Filesystem-first music library importer and index |
-| 7 | [arbitre-rules](https://github.com/jdx/jactionlint) | 2026-12-15 | Placeholder for arbitre, the GitHub Actions linter that was called ja… |
-| 8 | [observed_tracing](https://github.com/microsoft/oxidizer/tree/main/crates/observed_tracing) | 2026-12-15 | Interoperability layer for observed and tracing |
-| 9 | [observed_delayed](https://github.com/microsoft/oxidizer/tree/main/crates/observed_delayed) | 2026-12-15 | Allows buffering startup telemetry until event processors are initial… |
-| 10 | [unscroll](https://github.com/jaredforth/unscroll) | 2026-12-15 | Block social media websites via the hosts file |
-| 11 | [reckon-cli](https://github.com/bobisme/reckon) | 2026-12-15 | Monthly token usage and unsubsidized USD cost across every AI coding … |
-| 12 | [reckon-readers](https://github.com/bobisme/reckon) | 2026-12-15 | Session-log readers (Claude Code, Codex, Gemini, Pi, OpenCode, OpenRo… |
-| 13 | [reckon-core](https://github.com/bobisme/reckon) | 2026-12-15 | Core types, pricing, cost math and cache for reckon: unsubsidized tok… |
-| 14 | [bald-wasm-replace-retire](https://github.com/kevinheavey/bald) | 2026-12-15 | External use not supported. This will break. |
-| 15 | [gronx](https://github.com/GabrielMatozo/gronx) | 2026-12-15 | A Rust port of gron: transforms JSON (from a file or stdin) into disc… |
+| 1 | [publet-cli](https://github.com/Sustenaut/publet) | 2026-12-16 | The `pub` command: local-first reading, composing, and proposing. |
+| 2 | [parallax-os-surfaces](https://github.com/xuckless/parallax) | 2026-12-16 | What Parallax's Live Activities and home-screen widgets share: surfac… |
+| 3 | [bald-elf-replace-populati…](https://github.com/kevinheavey/bald) | 2026-12-16 | Placeholder for a crate of the Bald linker. |
+| 4 | [remotebrowser](https://github.com/remotebrowser/sdk-rust) | 2026-12-16 | Rust client for the Remote Browser REST API |
+| 5 | [infrasonic-lactea](https://github.com/FionaPreroll/lactea) | 2026-12-16 | MilkDrop engine: preset + expressions + audio + shaders driving lacte… |
+| 6 | [ferrosonic-tui](https://github.com/jaidaken/ferrosonic) | 2026-12-16 | A terminal-based Subsonic music client with bit-perfect audio playback |
+| 7 | [mantelope_gpu](https://crates.io/crates/mantelope_gpu) | 2026-12-16 | Name reserved for the Mantelope 2D game engine. This release holds no… |
+| 8 | [airsik](https://gitlab.com/hb9fxx/airsik) | 2026-12-16 | Reads and changes the settings of SiK telemetry radios: 3DR, Holybro … |
+| 9 | [fantastic-team](https://crates.io/crates/fantastic-team) | 2026-12-16 | fantastic team — reserved |
+| 10 | [hookwall](https://github.com/joey-zhou/hookwall) | 2026-12-16 | A <5MB, zero-dependency Rust real-time security firewall for AI codin… |
+| 11 | [terraphim_tools](https://github.com/terraphim/terraphim-ai) | 2026-12-16 | One tool registry (ToolSpec, Tool, ToolRegistry) shared by Terraphim'… |
+| 12 | [speculor-plugin](https://speculor.app) | 2026-12-16 | Writing a Speculor plugin in Rust: what it declares, its instance, an… |
+| 13 | [reforge-llvm-path](https://crates.io/crates/reforge-llvm-path) | 2026-12-16 | Normalize and remap source paths as LLVM does, with explicit POSIX an… |
+| 14 | [rustorb-ifr](https://github.com/rustorb/rustorb) | 2026-12-16 | Read-only CORBA Interface Repository for rustorb |
+| 15 | [spatie-laravel-mobile-pass](https://github.com/spatie/laravel-mobile-pass-rust) | 2026-12-16 | Generate mobile passes for iOS and Android |
 
 ### GitHub · topic:indie
 
 | # | repo | stars | Δ | about |
 | --- | --- | --- | --- | --- |
-| 1 | [b8mi/bingo-blitz](https://github.com/b8mi/bingo-blitz) | 107 | 0 | A colorful Tkinter BINGO game with random cards, number cal… |
-| 2 | [pedro-grigoriev1705/sidefx-houdini-indi…](https://github.com/pedro-grigoriev1705/sidefx-houdini-indie-20-5) | 88 | +77 | Houdini Indie; procedural 3D animation and VFX tool for Win… |
-| 3 | [mob3net/mob3](https://github.com/mob3net/mob3) | 64 | +1 | MOB3 is a terminal web browser built for Vim enthusiasts an… |
+| 1 | [pedro-grigoriev1705/sidefx-houdini-indi…](https://github.com/pedro-grigoriev1705/sidefx-houdini-indie-20-5) | 137 | +49 | Houdini Indie; procedural 3D animation and VFX tool for Win… |
+| 2 | [b8mi/bingo-blitz](https://github.com/b8mi/bingo-blitz) | 107 | 0 | A colorful Tkinter BINGO game with random cards, number cal… |
+| 3 | [mob3net/mob3](https://github.com/mob3net/mob3) | 64 | 0 | MOB3 is a terminal web browser built for Vim enthusiasts an… |
 | 4 | [Suvitruf/steam-tags-analyzer](https://github.com/Suvitruf/steam-tags-analyzer) | 57 | 0 | Steam tag recommendations and market analytics for indie ga… |
 | 5 | [QuestjovViking/minecraft-resocket-comba…](https://github.com/QuestjovViking/minecraft-resocket-combat-hack-2026) | 30 | 0 | Boost your Minecraft PvP with KillAura, AutoClicker, veloci… |
 | 6 | [eddiejaoude/StackDash](https://github.com/eddiejaoude/StackDash) | 14 | 0 | Stop switching between dashboards. Track activity, revenue,… |
@@ -1449,21 +1454,21 @@ Newest open source Android apps added to F-Droid.
 
 | # | repo | stars | Δ | about |
 | --- | --- | --- | --- | --- |
-| 1 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6983 | +390 | Your own uncensored AI on your computer or phone. One comma… |
-| 2 | [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 6946 | +2630 | The fastest remote desktop. 0.5 MB native host (macOS · Win… |
-| 3 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1561 | +23 | A free, open-source virtual AI Key and AI Port for UniFi Pr… |
-| 4 | [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) | 1010 | +8 | HyScribe: Drop-in WordPress Rust replacement |
-| 5 | [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) | 985 | +12 | Tell Pi what you need: a local-first AI agent team works on… |
-| 6 | [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 805 | +36 | SEO and AI-visibility platform with an MCP server. Self-hos… |
-| 7 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 752 | +23 | MuseLink securely connects Muse to Windows, Linux & macOS v… |
-| 8 | [replit/datacat](https://github.com/replit/datacat) | 746 | +5 | Self-hosted observability: metrics, logs, traces, dashboard… |
+| 1 | [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 8428 | +1482 | The fastest remote desktop. 0.5 MB native host (macOS · Win… |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 7086 | +103 | Your own uncensored AI on your computer or phone. One comma… |
+| 3 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1570 | +9 | A free, open-source virtual AI Key and AI Port for UniFi Pr… |
+| 4 | [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) | 1013 | +3 | HyScribe: Drop-in WordPress Rust replacement |
+| 5 | [pibotspace/PiBot](https://github.com/pibotspace/PiBot) | 992 | — | Tell Pi what you need: a local-first AI agent team works on… |
+| 6 | [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 818 | +13 | SEO and AI-visibility platform with an MCP server. Self-hos… |
+| 7 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 761 | +9 | MuseLink securely connects Muse to Windows, Linux & macOS v… |
+| 8 | [replit/datacat](https://github.com/replit/datacat) | 747 | +1 | Self-hosted observability: metrics, logs, traces, dashboard… |
 | 9 | [ankurmans/vertov-screen-recorder](https://github.com/ankurmans/vertov-screen-recorder) | 584 | 0 | Open-source screen recorder and video messaging for Show-Fi… |
-| 10 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 569 | 0 | Agentic ASPM, the open source Snyk alternative. A full secu… |
-| 11 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | 547 | +6 | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendiment… |
-| 12 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) | 461 | 0 | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Ag… |
-| 13 | [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon) | 407 | +17 | A world geocoder in a single Rust binary. Nearly 10x smalle… |
-| 14 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 357 | +116 | Give your AI agent a real phone. Turn a spare Android into … |
-| 15 | [jasonc00person/fewchat](https://github.com/jasonc00person/fewchat) | 351 | +14 | Open-source, self-hosted Instagram DM automation: comment-t… |
+| 10 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 574 | +5 | Agentic ASPM, the open source Snyk alternative. A full secu… |
+| 11 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | 548 | +1 | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendiment… |
+| 12 | [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) | 498 | — | Turn your harness into a personal agent that remembers your… |
+| 13 | [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) | 463 | +119 | Account-free cross-platform remote desktop, terminal and AI… |
+| 14 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) | 461 | 0 | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Ag… |
+| 15 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | 428 | +71 | Give your AI agent a real phone. Turn a spare Android into … |
 
 ### Self-hosted catalog (awesome-selfhosted)
 
