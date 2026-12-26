@@ -1,0 +1,1370 @@
+{
+  "version": "2026-12-26T08:23Z",
+  "generatedAt": "2026-12-26T08:23:17.317Z",
+  "counts": {
+    "appleRegions": 82,
+    "googleRegions": 39,
+    "macRegions": 40,
+    "podcastRegions": 40,
+    "githubWindows": 5,
+    "globalRisers": 30,
+    "alternatives": 30,
+    "indie": 16,
+    "shards": 225
+  },
+  "budget": {
+    "rawBytes": 5701668
+  },
+  "shards": [
+    {
+      "path": "rising/apple/ae.json",
+      "count": 30,
+      "bytes": 77917,
+      "sha256": "057bbc99ba477679"
+    },
+    {
+      "path": "rising/apple/al.json",
+      "count": 22,
+      "bytes": 34563,
+      "sha256": "fb52515344ec158c"
+    },
+    {
+      "path": "rising/apple/ar.json",
+      "count": 30,
+      "bytes": 78303,
+      "sha256": "c86f36071b5d2781"
+    },
+    {
+      "path": "rising/apple/at.json",
+      "count": 4,
+      "bytes": 14145,
+      "sha256": "d378ba292828b5f9"
+    },
+    {
+      "path": "rising/apple/au.json",
+      "count": 30,
+      "bytes": 65284,
+      "sha256": "43eb193331312142"
+    },
+    {
+      "path": "rising/apple/bb.json",
+      "count": 15,
+      "bytes": 28539,
+      "sha256": "b9300f33cf476957"
+    },
+    {
+      "path": "rising/apple/bg.json",
+      "count": 12,
+      "bytes": 25920,
+      "sha256": "2d2bb7339aad88d7"
+    },
+    {
+      "path": "rising/apple/bm.json",
+      "count": 4,
+      "bytes": 21574,
+      "sha256": "9592c0f67500a178"
+    },
+    {
+      "path": "rising/apple/br.json",
+      "count": 30,
+      "bytes": 73991,
+      "sha256": "f1a279fd05ded069"
+    },
+    {
+      "path": "rising/apple/bs.json",
+      "count": 14,
+      "bytes": 32955,
+      "sha256": "41624f8d5d0367ec"
+    },
+    {
+      "path": "rising/apple/by.json",
+      "count": 11,
+      "bytes": 19040,
+      "sha256": "e6310b9cbf111811"
+    },
+    {
+      "path": "rising/apple/ca.json",
+      "count": 30,
+      "bytes": 56175,
+      "sha256": "374994e3b45f2166"
+    },
+    {
+      "path": "rising/apple/ch.json",
+      "count": 3,
+      "bytes": 11000,
+      "sha256": "34a0ac2f1a7f04df"
+    },
+    {
+      "path": "rising/apple/cl.json",
+      "count": 30,
+      "bytes": 69696,
+      "sha256": "7caed0c871bca3bb"
+    },
+    {
+      "path": "rising/apple/cn.json",
+      "count": 30,
+      "bytes": 64532,
+      "sha256": "89261b46721116b6"
+    },
+    {
+      "path": "rising/apple/co.json",
+      "count": 30,
+      "bytes": 70984,
+      "sha256": "8a5866bee46a7d88"
+    },
+    {
+      "path": "rising/apple/cr.json",
+      "count": 10,
+      "bytes": 21562,
+      "sha256": "6ed0a07d92098ac2"
+    },
+    {
+      "path": "rising/apple/cz.json",
+      "count": 2,
+      "bytes": 15306,
+      "sha256": "200f136c4ac1de87"
+    },
+    {
+      "path": "rising/apple/de.json",
+      "count": 30,
+      "bytes": 59773,
+      "sha256": "b380b0ac43b17b78"
+    },
+    {
+      "path": "rising/apple/dk.json",
+      "count": 30,
+      "bytes": 63677,
+      "sha256": "25775204b9ae55ba"
+    },
+    {
+      "path": "rising/apple/dz.json",
+      "count": 22,
+      "bytes": 23388,
+      "sha256": "2969fee4a86700cf"
+    },
+    {
+      "path": "rising/apple/eg.json",
+      "count": 30,
+      "bytes": 79561,
+      "sha256": "6249fc8583509ff9"
+    },
+    {
+      "path": "rising/apple/es.json",
+      "count": 30,
+      "bytes": 63864,
+      "sha256": "74efa1d75edc5f4b"
+    },
+    {
+      "path": "rising/apple/fi.json",
+      "count": 30,
+      "bytes": 70573,
+      "sha256": "7f193163d5db09af"
+    },
+    {
+      "path": "rising/apple/fj.json",
+      "count": 20,
+      "bytes": 29794,
+      "sha256": "502d94de074172ce"
+    },
+    {
+      "path": "rising/apple/fr.json",
+      "count": 30,
+      "bytes": 58353,
+      "sha256": "b5f54ca61d90e5e5"
+    },
+    {
+      "path": "rising/apple/gb.json",
+      "count": 30,
+      "bytes": 54337,
+      "sha256": "7f8c245c112ef3d5"
+    },
+    {
+      "path": "rising/apple/gd.json",
+      "count": 11,
+      "bytes": 23579,
+      "sha256": "6d27390c6c8c574b"
+    },
+    {
+      "path": "rising/apple/gm.json",
+      "count": 18,
+      "bytes": 31646,
+      "sha256": "1cb0e56cccc4052f"
+    },
+    {
+      "path": "rising/apple/gw.json",
+      "count": 20,
+      "bytes": 26908,
+      "sha256": "ab3ad0a948fd3fe9"
+    },
+    {
+      "path": "rising/apple/hk.json",
+      "count": 30,
+      "bytes": 79724,
+      "sha256": "963f4ada44151ce8"
+    },
+    {
+      "path": "rising/apple/hr.json",
+      "count": 7,
+      "bytes": 21546,
+      "sha256": "b3ad9cac87033757"
+    },
+    {
+      "path": "rising/apple/id.json",
+      "count": 30,
+      "bytes": 75550,
+      "sha256": "1feb575e029ba276"
+    },
+    {
+      "path": "rising/apple/il.json",
+      "count": 30,
+      "bytes": 79801,
+      "sha256": "4afe579993173125"
+    },
+    {
+      "path": "rising/apple/in.json",
+      "count": 30,
+      "bytes": 73474,
+      "sha256": "e1630a8dbe8a4900"
+    },
+    {
+      "path": "rising/apple/is.json",
+      "count": 8,
+      "bytes": 26383,
+      "sha256": "a654783e081cf8d4"
+    },
+    {
+      "path": "rising/apple/it.json",
+      "count": 30,
+      "bytes": 57159,
+      "sha256": "214917b8ea609518"
+    },
+    {
+      "path": "rising/apple/jp.json",
+      "count": 30,
+      "bytes": 53037,
+      "sha256": "30ef8b70178cfb1d"
+    },
+    {
+      "path": "rising/apple/ke.json",
+      "count": 11,
+      "bytes": 19579,
+      "sha256": "fa585675740b5b11"
+    },
+    {
+      "path": "rising/apple/kn.json",
+      "count": 10,
+      "bytes": 22946,
+      "sha256": "849fad25028223f3"
+    },
+    {
+      "path": "rising/apple/kr.json",
+      "count": 30,
+      "bytes": 77435,
+      "sha256": "51cbc40db4550e8c"
+    },
+    {
+      "path": "rising/apple/kz.json",
+      "count": 11,
+      "bytes": 12853,
+      "sha256": "2ddd629c32552e8e"
+    },
+    {
+      "path": "rising/apple/lc.json",
+      "count": 18,
+      "bytes": 27085,
+      "sha256": "8bfbcf6edf14344d"
+    },
+    {
+      "path": "rising/apple/lt.json",
+      "count": 11,
+      "bytes": 30650,
+      "sha256": "891aacf6907c5c7c"
+    },
+    {
+      "path": "rising/apple/ly.json",
+      "count": 21,
+      "bytes": 23186,
+      "sha256": "a337d2fb5d1d0847"
+    },
+    {
+      "path": "rising/apple/me.json",
+      "count": 22,
+      "bytes": 36578,
+      "sha256": "b05f4036147941e6"
+    },
+    {
+      "path": "rising/apple/ml.json",
+      "count": 15,
+      "bytes": 26290,
+      "sha256": "fbe3527cf9ece563"
+    },
+    {
+      "path": "rising/apple/mo.json",
+      "count": 23,
+      "bytes": 34745,
+      "sha256": "65b3628276761fec"
+    },
+    {
+      "path": "rising/apple/mt.json",
+      "count": 12,
+      "bytes": 25953,
+      "sha256": "cb9859c5b4d27d8f"
+    },
+    {
+      "path": "rising/apple/mw.json",
+      "count": 17,
+      "bytes": 32284,
+      "sha256": "85dcd7c3be45ddfc"
+    },
+    {
+      "path": "rising/apple/mx.json",
+      "count": 30,
+      "bytes": 59809,
+      "sha256": "a57e246eda016887"
+    },
+    {
+      "path": "rising/apple/my.json",
+      "count": 30,
+      "bytes": 78886,
+      "sha256": "dcc504bea7f81fab"
+    },
+    {
+      "path": "rising/apple/ne.json",
+      "count": 18,
+      "bytes": 28783,
+      "sha256": "a3308055a8bb1960"
+    },
+    {
+      "path": "rising/apple/ng.json",
+      "count": 30,
+      "bytes": 82161,
+      "sha256": "401158468e2b6b68"
+    },
+    {
+      "path": "rising/apple/nl.json",
+      "count": 30,
+      "bytes": 66630,
+      "sha256": "acd80bd7ff11e1bb"
+    },
+    {
+      "path": "rising/apple/no.json",
+      "count": 30,
+      "bytes": 66892,
+      "sha256": "99bf7b014d41d8dc"
+    },
+    {
+      "path": "rising/apple/nz.json",
+      "count": 30,
+      "bytes": 66708,
+      "sha256": "9503fdeb49dcaa80"
+    },
+    {
+      "path": "rising/apple/om.json",
+      "count": 13,
+      "bytes": 18873,
+      "sha256": "88cd74ea19678dd0"
+    },
+    {
+      "path": "rising/apple/pg.json",
+      "count": 20,
+      "bytes": 33722,
+      "sha256": "d42a7c8512d98d6e"
+    },
+    {
+      "path": "rising/apple/ph.json",
+      "count": 30,
+      "bytes": 76654,
+      "sha256": "d377b03b88261138"
+    },
+    {
+      "path": "rising/apple/pl.json",
+      "count": 30,
+      "bytes": 62703,
+      "sha256": "b5f0add894d9b8e8"
+    },
+    {
+      "path": "rising/apple/pw.json",
+      "count": 23,
+      "bytes": 39918,
+      "sha256": "eca62030aad4c876"
+    },
+    {
+      "path": "rising/apple/ro.json",
+      "count": 4,
+      "bytes": 13645,
+      "sha256": "1eb64eb2381e5457"
+    },
+    {
+      "path": "rising/apple/ru.json",
+      "count": 30,
+      "bytes": 89161,
+      "sha256": "1cea22b2849049ef"
+    },
+    {
+      "path": "rising/apple/sa.json",
+      "count": 30,
+      "bytes": 84977,
+      "sha256": "f907876655db2c12"
+    },
+    {
+      "path": "rising/apple/sb.json",
+      "count": 13,
+      "bytes": 26303,
+      "sha256": "e0442b3234d08ac0"
+    },
+    {
+      "path": "rising/apple/se.json",
+      "count": 30,
+      "bytes": 66710,
+      "sha256": "559e117810dabd02"
+    },
+    {
+      "path": "rising/apple/sg.json",
+      "count": 30,
+      "bytes": 79154,
+      "sha256": "b15c5030236e22fd"
+    },
+    {
+      "path": "rising/apple/sk.json",
+      "count": 9,
+      "bytes": 22166,
+      "sha256": "7d48bdee09877c95"
+    },
+    {
+      "path": "rising/apple/sr.json",
+      "count": 22,
+      "bytes": 32867,
+      "sha256": "6934496c23ab84f4"
+    },
+    {
+      "path": "rising/apple/tc.json",
+      "count": 16,
+      "bytes": 25383,
+      "sha256": "7ca77493dc4f2a8e"
+    },
+    {
+      "path": "rising/apple/th.json",
+      "count": 30,
+      "bytes": 83031,
+      "sha256": "1bf86c94e7e13210"
+    },
+    {
+      "path": "rising/apple/tm.json",
+      "count": 25,
+      "bytes": 39216,
+      "sha256": "8d36f95999515eef"
+    },
+    {
+      "path": "rising/apple/tr.json",
+      "count": 30,
+      "bytes": 76077,
+      "sha256": "57925a58f0b386c5"
+    },
+    {
+      "path": "rising/apple/tw.json",
+      "count": 30,
+      "bytes": 80583,
+      "sha256": "536be972fa15cf7c"
+    },
+    {
+      "path": "rising/apple/tz.json",
+      "count": 19,
+      "bytes": 23875,
+      "sha256": "7b87f3b783cef346"
+    },
+    {
+      "path": "rising/apple/us.json",
+      "count": 30,
+      "bytes": 39290,
+      "sha256": "d73bc82358251fa3"
+    },
+    {
+      "path": "rising/apple/uy.json",
+      "count": 18,
+      "bytes": 25737,
+      "sha256": "8a0eea39a2153a94"
+    },
+    {
+      "path": "rising/apple/ve.json",
+      "count": 14,
+      "bytes": 18600,
+      "sha256": "98d551043c66985f"
+    },
+    {
+      "path": "rising/apple/vn.json",
+      "count": 30,
+      "bytes": 71838,
+      "sha256": "7d3406dc36d97ec2"
+    },
+    {
+      "path": "rising/apple/za.json",
+      "count": 30,
+      "bytes": 62416,
+      "sha256": "a01f4abd3ea3f9f5"
+    },
+    {
+      "path": "rising/apple/zm.json",
+      "count": 16,
+      "bytes": 25218,
+      "sha256": "0277cc2e6003d542"
+    },
+    {
+      "path": "rising/google/ae.json",
+      "count": 11,
+      "bytes": 14473,
+      "sha256": "4c89bf442570a2e1"
+    },
+    {
+      "path": "rising/google/ar.json",
+      "count": 5,
+      "bytes": 9078,
+      "sha256": "c0b33bf767aaf21a"
+    },
+    {
+      "path": "rising/google/au.json",
+      "count": 2,
+      "bytes": 1578,
+      "sha256": "fc002dfe408d62af"
+    },
+    {
+      "path": "rising/google/br.json",
+      "count": 6,
+      "bytes": 9581,
+      "sha256": "ba6fc6f6273a76a7"
+    },
+    {
+      "path": "rising/google/ca.json",
+      "count": 3,
+      "bytes": 2835,
+      "sha256": "55da2ab23fb3ab95"
+    },
+    {
+      "path": "rising/google/cl.json",
+      "count": 6,
+      "bytes": 11062,
+      "sha256": "47eee95858d12cd8"
+    },
+    {
+      "path": "rising/google/co.json",
+      "count": 2,
+      "bytes": 8967,
+      "sha256": "ee343fa282cad87b"
+    },
+    {
+      "path": "rising/google/de.json",
+      "count": 3,
+      "bytes": 6691,
+      "sha256": "ad2f12a04c90e2af"
+    },
+    {
+      "path": "rising/google/dk.json",
+      "count": 6,
+      "bytes": 11048,
+      "sha256": "6efab94694d0cc0f"
+    },
+    {
+      "path": "rising/google/eg.json",
+      "count": 9,
+      "bytes": 10062,
+      "sha256": "d12e04341f94998b"
+    },
+    {
+      "path": "rising/google/es.json",
+      "count": 3,
+      "bytes": 6235,
+      "sha256": "12daef594cf491e8"
+    },
+    {
+      "path": "rising/google/fi.json",
+      "count": 8,
+      "bytes": 15354,
+      "sha256": "a7ee2424221c9aa0"
+    },
+    {
+      "path": "rising/google/fr.json",
+      "count": 0,
+      "bytes": 3459,
+      "sha256": "72e29bf4119a4372"
+    },
+    {
+      "path": "rising/google/gb.json",
+      "count": 0,
+      "bytes": 3110,
+      "sha256": "be072e7bcdd4c862"
+    },
+    {
+      "path": "rising/google/hk.json",
+      "count": 12,
+      "bytes": 17641,
+      "sha256": "1ea38d3f835431ac"
+    },
+    {
+      "path": "rising/google/id.json",
+      "count": 5,
+      "bytes": 7918,
+      "sha256": "e8c9098b93348ae6"
+    },
+    {
+      "path": "rising/google/il.json",
+      "count": 9,
+      "bytes": 15000,
+      "sha256": "7c17c45629103fbb"
+    },
+    {
+      "path": "rising/google/in.json",
+      "count": 2,
+      "bytes": 5466,
+      "sha256": "5ebd918a78f1b542"
+    },
+    {
+      "path": "rising/google/it.json",
+      "count": 6,
+      "bytes": 9361,
+      "sha256": "1b974aead01033ca"
+    },
+    {
+      "path": "rising/google/jp.json",
+      "count": 6,
+      "bytes": 7864,
+      "sha256": "002318e45b0ecfbd"
+    },
+    {
+      "path": "rising/google/kr.json",
+      "count": 15,
+      "bytes": 21006,
+      "sha256": "7194fb2a53a60ce0"
+    },
+    {
+      "path": "rising/google/mx.json",
+      "count": 5,
+      "bytes": 10439,
+      "sha256": "6549f3c892f78741"
+    },
+    {
+      "path": "rising/google/my.json",
+      "count": 9,
+      "bytes": 9303,
+      "sha256": "f7b95fcf80e9d8fd"
+    },
+    {
+      "path": "rising/google/ng.json",
+      "count": 8,
+      "bytes": 10443,
+      "sha256": "d489ab5b366745c5"
+    },
+    {
+      "path": "rising/google/nl.json",
+      "count": 11,
+      "bytes": 15741,
+      "sha256": "fb4032bcbe6eb312"
+    },
+    {
+      "path": "rising/google/no.json",
+      "count": 3,
+      "bytes": 7050,
+      "sha256": "e3f1daa94c70df90"
+    },
+    {
+      "path": "rising/google/nz.json",
+      "count": 5,
+      "bytes": 7298,
+      "sha256": "ad876c89f8b568d7"
+    },
+    {
+      "path": "rising/google/ph.json",
+      "count": 4,
+      "bytes": 11459,
+      "sha256": "a2b71ea59eaf952c"
+    },
+    {
+      "path": "rising/google/pl.json",
+      "count": 4,
+      "bytes": 7085,
+      "sha256": "1258c37162cba92d"
+    },
+    {
+      "path": "rising/google/ru.json",
+      "count": 13,
+      "bytes": 21221,
+      "sha256": "f6f6d5b2e6f63678"
+    },
+    {
+      "path": "rising/google/sa.json",
+      "count": 10,
+      "bytes": 12790,
+      "sha256": "8f8db9570a5b9253"
+    },
+    {
+      "path": "rising/google/se.json",
+      "count": 8,
+      "bytes": 14379,
+      "sha256": "e96d52cbb0e2906d"
+    },
+    {
+      "path": "rising/google/sg.json",
+      "count": 7,
+      "bytes": 8558,
+      "sha256": "094edc40eeb434d6"
+    },
+    {
+      "path": "rising/google/th.json",
+      "count": 8,
+      "bytes": 10563,
+      "sha256": "8d802b5fbf635d03"
+    },
+    {
+      "path": "rising/google/tr.json",
+      "count": 3,
+      "bytes": 5911,
+      "sha256": "e89caa8521bfa2f8"
+    },
+    {
+      "path": "rising/google/tw.json",
+      "count": 14,
+      "bytes": 21296,
+      "sha256": "2f2e7f24998bddd5"
+    },
+    {
+      "path": "rising/google/us.json",
+      "count": 1,
+      "bytes": 4604,
+      "sha256": "8226b3b3233137c1"
+    },
+    {
+      "path": "rising/google/vn.json",
+      "count": 3,
+      "bytes": 7166,
+      "sha256": "25cde422cf0b681b"
+    },
+    {
+      "path": "rising/google/za.json",
+      "count": 6,
+      "bytes": 8928,
+      "sha256": "60db22316f78ed95"
+    },
+    {
+      "path": "mac/ae.json",
+      "count": 30,
+      "bytes": 10666,
+      "sha256": "d6c7f7ddde482a7f"
+    },
+    {
+      "path": "mac/ar.json",
+      "count": 30,
+      "bytes": 10874,
+      "sha256": "afb6bd207b375c5a"
+    },
+    {
+      "path": "mac/au.json",
+      "count": 30,
+      "bytes": 10714,
+      "sha256": "770ccde963f0de0b"
+    },
+    {
+      "path": "mac/br.json",
+      "count": 30,
+      "bytes": 10931,
+      "sha256": "d5eb62912011dfa3"
+    },
+    {
+      "path": "mac/ca.json",
+      "count": 30,
+      "bytes": 10683,
+      "sha256": "46ccdd996b7fa96e"
+    },
+    {
+      "path": "mac/cl.json",
+      "count": 30,
+      "bytes": 10716,
+      "sha256": "c3ee4fe646cbf6c9"
+    },
+    {
+      "path": "mac/cn.json",
+      "count": 30,
+      "bytes": 12329,
+      "sha256": "7f4e300eac36b171"
+    },
+    {
+      "path": "mac/co.json",
+      "count": 30,
+      "bytes": 10963,
+      "sha256": "0839da90347cf3cf"
+    },
+    {
+      "path": "mac/de.json",
+      "count": 30,
+      "bytes": 10931,
+      "sha256": "004900ce5e3a3b65"
+    },
+    {
+      "path": "mac/dk.json",
+      "count": 30,
+      "bytes": 10592,
+      "sha256": "95d9f585e9974d69"
+    },
+    {
+      "path": "mac/eg.json",
+      "count": 30,
+      "bytes": 10687,
+      "sha256": "a9197c88eea6e77a"
+    },
+    {
+      "path": "mac/es.json",
+      "count": 30,
+      "bytes": 10927,
+      "sha256": "718cfb17b2f020c5"
+    },
+    {
+      "path": "mac/fi.json",
+      "count": 30,
+      "bytes": 10609,
+      "sha256": "f8bf6e5daa2dbcc7"
+    },
+    {
+      "path": "mac/fr.json",
+      "count": 30,
+      "bytes": 10930,
+      "sha256": "390def249dc52974"
+    },
+    {
+      "path": "mac/gb.json",
+      "count": 30,
+      "bytes": 10542,
+      "sha256": "70fd4f7d339b72e1"
+    },
+    {
+      "path": "mac/hk.json",
+      "count": 30,
+      "bytes": 11038,
+      "sha256": "dd421f009d086e16"
+    },
+    {
+      "path": "mac/id.json",
+      "count": 30,
+      "bytes": 10922,
+      "sha256": "9c074878a75cf2f2"
+    },
+    {
+      "path": "mac/il.json",
+      "count": 30,
+      "bytes": 10728,
+      "sha256": "ebd214f029f11a79"
+    },
+    {
+      "path": "mac/in.json",
+      "count": 30,
+      "bytes": 11039,
+      "sha256": "0b2b5b20da766de3"
+    },
+    {
+      "path": "mac/it.json",
+      "count": 30,
+      "bytes": 10869,
+      "sha256": "3c7bbc5d35f49a78"
+    },
+    {
+      "path": "mac/jp.json",
+      "count": 30,
+      "bytes": 11685,
+      "sha256": "50471588de3b502f"
+    },
+    {
+      "path": "mac/kr.json",
+      "count": 30,
+      "bytes": 11092,
+      "sha256": "0708f4a5d72012ed"
+    },
+    {
+      "path": "mac/mx.json",
+      "count": 30,
+      "bytes": 10889,
+      "sha256": "a73932a92f7006af"
+    },
+    {
+      "path": "mac/my.json",
+      "count": 30,
+      "bytes": 10961,
+      "sha256": "c84ad34269cadc4d"
+    },
+    {
+      "path": "mac/ng.json",
+      "count": 30,
+      "bytes": 10673,
+      "sha256": "4ee5b1ad03e761b2"
+    },
+    {
+      "path": "mac/nl.json",
+      "count": 30,
+      "bytes": 10806,
+      "sha256": "aeb54f9acc7dc6e9"
+    },
+    {
+      "path": "mac/no.json",
+      "count": 30,
+      "bytes": 10418,
+      "sha256": "c2c361666d2ac410"
+    },
+    {
+      "path": "mac/nz.json",
+      "count": 30,
+      "bytes": 10581,
+      "sha256": "a54208e01b74bdfe"
+    },
+    {
+      "path": "mac/ph.json",
+      "count": 30,
+      "bytes": 10803,
+      "sha256": "33eb246926e79e96"
+    },
+    {
+      "path": "mac/pl.json",
+      "count": 30,
+      "bytes": 10676,
+      "sha256": "58b2370b516c19c8"
+    },
+    {
+      "path": "mac/ru.json",
+      "count": 30,
+      "bytes": 11823,
+      "sha256": "1b76d0a19e27efc8"
+    },
+    {
+      "path": "mac/sa.json",
+      "count": 30,
+      "bytes": 10808,
+      "sha256": "403893acc222c29f"
+    },
+    {
+      "path": "mac/se.json",
+      "count": 30,
+      "bytes": 10715,
+      "sha256": "847fcdf3f5af724d"
+    },
+    {
+      "path": "mac/sg.json",
+      "count": 30,
+      "bytes": 10614,
+      "sha256": "d202b5782c1e526f"
+    },
+    {
+      "path": "mac/th.json",
+      "count": 30,
+      "bytes": 10782,
+      "sha256": "ef9080a1a36cfd5f"
+    },
+    {
+      "path": "mac/tr.json",
+      "count": 30,
+      "bytes": 10969,
+      "sha256": "94ae3c3cf83d7a23"
+    },
+    {
+      "path": "mac/tw.json",
+      "count": 30,
+      "bytes": 11216,
+      "sha256": "3238267d6ea64524"
+    },
+    {
+      "path": "mac/us.json",
+      "count": 30,
+      "bytes": 10761,
+      "sha256": "41bc5bd26683f01e"
+    },
+    {
+      "path": "mac/vn.json",
+      "count": 30,
+      "bytes": 10954,
+      "sha256": "b1de9d5297d5b331"
+    },
+    {
+      "path": "mac/za.json",
+      "count": 30,
+      "bytes": 10752,
+      "sha256": "d67ff6aa25f20da3"
+    },
+    {
+      "path": "podcasts/ae.json",
+      "count": 30,
+      "bytes": 12446,
+      "sha256": "0bb439d0a611c224"
+    },
+    {
+      "path": "podcasts/ar.json",
+      "count": 30,
+      "bytes": 11841,
+      "sha256": "44c7e9b11fbcca50"
+    },
+    {
+      "path": "podcasts/au.json",
+      "count": 30,
+      "bytes": 11131,
+      "sha256": "5b737e79e3722d05"
+    },
+    {
+      "path": "podcasts/br.json",
+      "count": 30,
+      "bytes": 11295,
+      "sha256": "81783ef93eb69bae"
+    },
+    {
+      "path": "podcasts/ca.json",
+      "count": 30,
+      "bytes": 11435,
+      "sha256": "b70063aa98cab1e1"
+    },
+    {
+      "path": "podcasts/cl.json",
+      "count": 30,
+      "bytes": 11800,
+      "sha256": "f4995c5d62d2f7ba"
+    },
+    {
+      "path": "podcasts/cn.json",
+      "count": 30,
+      "bytes": 11772,
+      "sha256": "53d3768984e248a4"
+    },
+    {
+      "path": "podcasts/co.json",
+      "count": 30,
+      "bytes": 11741,
+      "sha256": "94a94eaeb0fde45c"
+    },
+    {
+      "path": "podcasts/de.json",
+      "count": 30,
+      "bytes": 11982,
+      "sha256": "e6baf00bb1237346"
+    },
+    {
+      "path": "podcasts/dk.json",
+      "count": 30,
+      "bytes": 10974,
+      "sha256": "676e35d44399f69f"
+    },
+    {
+      "path": "podcasts/eg.json",
+      "count": 30,
+      "bytes": 14136,
+      "sha256": "307637bed9d4afe2"
+    },
+    {
+      "path": "podcasts/es.json",
+      "count": 30,
+      "bytes": 11309,
+      "sha256": "9e6b5706da5b5af8"
+    },
+    {
+      "path": "podcasts/fi.json",
+      "count": 30,
+      "bytes": 11339,
+      "sha256": "afa3b79a2e6ee77b"
+    },
+    {
+      "path": "podcasts/fr.json",
+      "count": 30,
+      "bytes": 11428,
+      "sha256": "723a23d2e0419d02"
+    },
+    {
+      "path": "podcasts/gb.json",
+      "count": 30,
+      "bytes": 11575,
+      "sha256": "99102b304e3f1e0e"
+    },
+    {
+      "path": "podcasts/hk.json",
+      "count": 30,
+      "bytes": 12358,
+      "sha256": "ce41ba54b1b5e97d"
+    },
+    {
+      "path": "podcasts/id.json",
+      "count": 30,
+      "bytes": 11396,
+      "sha256": "8d5580d12de4ed8d"
+    },
+    {
+      "path": "podcasts/il.json",
+      "count": 30,
+      "bytes": 13235,
+      "sha256": "5d7f64f5d6293d4b"
+    },
+    {
+      "path": "podcasts/in.json",
+      "count": 30,
+      "bytes": 11560,
+      "sha256": "d9bfd1689ea10fa9"
+    },
+    {
+      "path": "podcasts/it.json",
+      "count": 30,
+      "bytes": 11985,
+      "sha256": "b291abcc53ae7e86"
+    },
+    {
+      "path": "podcasts/jp.json",
+      "count": 30,
+      "bytes": 14972,
+      "sha256": "443d2c083be52d51"
+    },
+    {
+      "path": "podcasts/kr.json",
+      "count": 30,
+      "bytes": 12838,
+      "sha256": "75d0b67eb5cfbabe"
+    },
+    {
+      "path": "podcasts/mx.json",
+      "count": 30,
+      "bytes": 11537,
+      "sha256": "dc6fe88c16c8f00a"
+    },
+    {
+      "path": "podcasts/my.json",
+      "count": 30,
+      "bytes": 12253,
+      "sha256": "1deb3dfb9ed47349"
+    },
+    {
+      "path": "podcasts/ng.json",
+      "count": 30,
+      "bytes": 11566,
+      "sha256": "149febebcfd6f300"
+    },
+    {
+      "path": "podcasts/nl.json",
+      "count": 30,
+      "bytes": 11671,
+      "sha256": "c66e763f6c73c11e"
+    },
+    {
+      "path": "podcasts/no.json",
+      "count": 30,
+      "bytes": 11281,
+      "sha256": "ff4ee82bf40a16d5"
+    },
+    {
+      "path": "podcasts/nz.json",
+      "count": 30,
+      "bytes": 11317,
+      "sha256": "b966414e5007fd76"
+    },
+    {
+      "path": "podcasts/ph.json",
+      "count": 30,
+      "bytes": 11898,
+      "sha256": "5532392c01c897ef"
+    },
+    {
+      "path": "podcasts/pl.json",
+      "count": 30,
+      "bytes": 11566,
+      "sha256": "2eb8d082315e214b"
+    },
+    {
+      "path": "podcasts/ru.json",
+      "count": 30,
+      "bytes": 14038,
+      "sha256": "a603c8e928948a25"
+    },
+    {
+      "path": "podcasts/sa.json",
+      "count": 30,
+      "bytes": 13307,
+      "sha256": "16dcf32897802c9e"
+    },
+    {
+      "path": "podcasts/se.json",
+      "count": 30,
+      "bytes": 11387,
+      "sha256": "06422cda75a6bb14"
+    },
+    {
+      "path": "podcasts/sg.json",
+      "count": 30,
+      "bytes": 11825,
+      "sha256": "7e180e6057b465de"
+    },
+    {
+      "path": "podcasts/th.json",
+      "count": 30,
+      "bytes": 12515,
+      "sha256": "285ccaafaae7eb5c"
+    },
+    {
+      "path": "podcasts/tr.json",
+      "count": 30,
+      "bytes": 11275,
+      "sha256": "8abcd081df239878"
+    },
+    {
+      "path": "podcasts/tw.json",
+      "count": 30,
+      "bytes": 12545,
+      "sha256": "761fa6856028be85"
+    },
+    {
+      "path": "podcasts/us.json",
+      "count": 30,
+      "bytes": 11299,
+      "sha256": "018a21685004c1a7"
+    },
+    {
+      "path": "podcasts/vn.json",
+      "count": 30,
+      "bytes": 11998,
+      "sha256": "d657ec6ff59c2a67"
+    },
+    {
+      "path": "podcasts/za.json",
+      "count": 30,
+      "bytes": 11470,
+      "sha256": "4c7090f5c4ecc502"
+    },
+    {
+      "path": "github/daily.json",
+      "count": 30,
+      "bytes": 26946,
+      "sha256": "7a2e44a50952dbc7"
+    },
+    {
+      "path": "github/weekly.json",
+      "count": 30,
+      "bytes": 27425,
+      "sha256": "75612e741802e17d"
+    },
+    {
+      "path": "github/monthly.json",
+      "count": 30,
+      "bytes": 31732,
+      "sha256": "aaf866dfd74208eb"
+    },
+    {
+      "path": "github/quarterly.json",
+      "count": 30,
+      "bytes": 37334,
+      "sha256": "003a71461084ec20"
+    },
+    {
+      "path": "github/yearly.json",
+      "count": 30,
+      "bytes": 46788,
+      "sha256": "806edd57310af8a3"
+    },
+    {
+      "path": "github/tracked.json",
+      "count": 30,
+      "bytes": 25490,
+      "sha256": "968f9618e743ba99"
+    },
+    {
+      "path": "global/risers.json",
+      "count": 30,
+      "bytes": 22539,
+      "sha256": "0001f1128f4fd101"
+    },
+    {
+      "path": "indie/showhn.json",
+      "count": 30,
+      "bytes": 10110,
+      "sha256": "4825f8c622759034"
+    },
+    {
+      "path": "indie/hf-spaces.json",
+      "count": 30,
+      "bytes": 21146,
+      "sha256": "c379463f909e8a66"
+    },
+    {
+      "path": "indie/hf-models.json",
+      "count": 30,
+      "bytes": 14234,
+      "sha256": "cf7bc158d06d53f5"
+    },
+    {
+      "path": "indie/launch-hn.json",
+      "count": 1,
+      "bytes": 628,
+      "sha256": "4f220e74ac66484b"
+    },
+    {
+      "path": "indie/crates-new.json",
+      "count": 30,
+      "bytes": 9096,
+      "sha256": "6fd808393e2284b0"
+    },
+    {
+      "path": "indie/github-indie.json",
+      "count": 9,
+      "bytes": 10304,
+      "sha256": "8dd1644168e02ff8"
+    },
+    {
+      "path": "indie/github-selfhosted.json",
+      "count": 30,
+      "bytes": 25717,
+      "sha256": "59eea18c410a5635"
+    },
+    {
+      "path": "indie/selfhosted.json",
+      "count": 60,
+      "bytes": 54296,
+      "sha256": "4be9f709f90dac44"
+    },
+    {
+      "path": "indie/fdroid.json",
+      "count": 30,
+      "bytes": 11748,
+      "sha256": "a04ce734f1d4cce1"
+    },
+    {
+      "path": "indie/izzy.json",
+      "count": 30,
+      "bytes": 19590,
+      "sha256": "d9dea601de90d3d8"
+    },
+    {
+      "path": "indie/lobsters.json",
+      "count": 25,
+      "bytes": 9611,
+      "sha256": "85ed5cbceeb884ae"
+    },
+    {
+      "path": "indie/devto.json",
+      "count": 30,
+      "bytes": 17045,
+      "sha256": "4f1df1ec7fb3ebd1"
+    },
+    {
+      "path": "indie/obsidian-new.json",
+      "count": 30,
+      "bytes": 11709,
+      "sha256": "e219d043a3ae7866"
+    },
+    {
+      "path": "indie/obsidian-top.json",
+      "count": 30,
+      "bytes": 32790,
+      "sha256": "306e94f50585d0f2"
+    },
+    {
+      "path": "indie/firefox-new.json",
+      "count": 30,
+      "bytes": 11747,
+      "sha256": "58e14ebe197b5290"
+    },
+    {
+      "path": "indie/firefox-top.json",
+      "count": 30,
+      "bytes": 35129,
+      "sha256": "c037370fd3c86b54"
+    },
+    {
+      "path": "alternatives.json",
+      "count": 30,
+      "bytes": 10344,
+      "sha256": "aee48ea8b1b67758"
+    }
+  ]
+}
