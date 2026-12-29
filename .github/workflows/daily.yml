@@ -1,7 +1,8 @@
 name: daily
 on:
   release:
-    types: [published, released]
+    # A new stable release fires both published and released. Deploy only once.
+    types: [released]
   schedule:
     - cron: '0 2 * * *'
   workflow_dispatch:
@@ -178,11 +179,13 @@ jobs:
           git config user.email "rankings-bot@users.noreply.github.com"
           git add -A
           if [ "$(git write-tree)" = "$oldtree" ]; then
+            echo "SITE_HEAD=$old" >> "$GITHUB_ENV"
             echo "Site already current"
             exit 0
           fi
           git commit -q -m "site: $RELEASE_TAG · $(node -p "require('./data/manifest.json').version")"
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q --force-with-lease="refs/heads/gh-pages:$old" "https://github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/gh-pages
+          echo "SITE_HEAD=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Confirm Pages serves the expected release
         env:
@@ -195,7 +198,10 @@ jobs:
               exit 0
             fi
             if [ "$n" = 7 ]; then
-              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "Waiting for Pages"
+              latest="$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq 'select(.status != "errored") | .commit' || true)"
+              if [ "$latest" != "$SITE_HEAD" ]; then
+                gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "Waiting for Pages"
+              fi
             fi
             sleep 8
           done
