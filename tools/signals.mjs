@@ -26,7 +26,7 @@ const text = (url) => getText(url, { timeoutMs: 12000 });
 const job = (group, source, fn, limit = 12) => jobs.push({ group, source, fn, limit });
 const n = (v) => Number(v || 0).toLocaleString('en-US');
 const guard = createLimiter(2),
-  searchGuard = createLimiter(0.38);
+  searchGuard = createLimiter(process.env.GITHUB_TOKEN ? 0.38 : 0.15);
 const headers = process.env.GITHUB_TOKEN ? { authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {};
 const github = (p) => getJson('https://api.github.com/' + p, { headers, retries: 1, timeoutMs: 8000 });
 const validName = (x) => /^[\w.-]+\/[\w.-]+$/.test(x);

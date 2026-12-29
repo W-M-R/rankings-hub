@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { readdirSync } from 'node:fs';
-import { getJson } from './lib/http.mjs';
+import { getJson, githubHeaders } from './lib/http.mjs';
 import { ROOT, writeJson, readJson } from './lib/util.mjs';
 import { createSourceAuditor, sourceUnavailable } from './lib/repo-source.mjs';
 
@@ -416,13 +416,12 @@ async function githubTopic(health, topic, label, days = 30, minStars = 5) {
   try {
     const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
     const q = encodeURIComponent(`is:public topic:${topic} created:>${since} stars:>${minStars}`);
-    const r = await fetch(`https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=${LIMIT}`, {
-      headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'user-agent': 'rankings-hub' },
-    });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const j = await r.json();
+    const j = await getJson(
+      `https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=${LIMIT}`,
+      { headers: githubHeaders(token), retries: 1 },
+    );
     const cache = readJson(join(ROOT, 'state/github-source.json'), {});
-    const audit = createSourceAuditor({ cache, maxChecks: LIMIT });
+    const audit = createSourceAuditor({ cache, maxChecks: token ? LIMIT : 2 });
     const checked = [];
     for (const it of j.items ?? []) {
       const sourceCheck = await audit(it);

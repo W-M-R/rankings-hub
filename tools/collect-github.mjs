@@ -58,7 +58,7 @@ export async function collectGithub(health) {
   const all = new Map();
   const filtered = {};
   const sourceCache = readJson(join(ROOT, 'state/github-source.json'), {});
-  const audit = createSourceAuditor({ cache: sourceCache });
+  const audit = createSourceAuditor({ cache: sourceCache, maxChecks: TOKEN ? 250 : 14 });
   const sourceCounts = {};
 
   for (const w of WINDOWS) {
