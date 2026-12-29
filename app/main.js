@@ -1,3 +1,6 @@
+import { createClient } from './client-v1.js';
+import { appVersion, older, itemOK } from './contract-v1.js';
+import seed from './seed-v1.js';
 import { icon, glyphs, graph, backdrop, esc, safe, number, plus, captions } from './ui.js';
 
 const $ = (s) => document.querySelector(s);
@@ -10,7 +13,15 @@ const basePrefs = () => ({ groups: [], terms: '', saved: {}, follow: {}, hidden:
 let prefs = basePrefs(),
   cached = true;
 try {
-  prefs = { ...prefs, ...JSON.parse(localStorage.getItem(STORE) || '{}') };
+  const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
+  if (Array.isArray(saved.groups)) prefs.groups = saved.groups.filter((k) => typeof k === 'string');
+  if (typeof saved.terms === 'string') prefs.terms = saved.terms;
+  if ([5, 10, 20, 30].includes(saved.gain)) prefs.gain = saved.gain;
+  for (const k of ['saved', 'follow', 'hidden']) {
+    prefs[k] = Object.fromEntries(
+      Object.entries(saved[k] || {}).filter(([key, x]) => itemOK(x) && key === x.key && Array.isArray(x.tags)),
+    );
+  }
 } catch {
   cached = false;
 }
@@ -35,6 +46,15 @@ const sections = [
   ['更多', ['sources', 'hidden']],
 ];
 
+const regionLabel = (cc) => {
+  const code = cc.toUpperCase();
+  let name = db.regions[code];
+  if (!name)
+    try {
+      name = new Intl.DisplayNames(['zh-Hans'], { type: 'region' }).of(code);
+    } catch {}
+  return name && name !== code ? name + ' · ' + code : code;
+};
 const unique = (list) => {
   const seen = new Set();
   return list.filter((x) => {
@@ -92,7 +112,7 @@ const pill = (g) =>
         : '') +
   '">' +
   icon(glyphs[g], 13) +
-  esc(labels[g]) +
+  esc(labels[g] || db.allLabels[g] || '其他') +
   '</span>';
 function toast(message) {
   const tip = $('#toast');
@@ -124,7 +144,7 @@ function navigate(hash) {
   query.value = '';
   reset();
   const [p, id] = hash.replace(/^#/, '').split('/');
-  page = labels[p] ? p : 'daily';
+  page = Object.hasOwn(labels, p) ? p : 'daily';
   if (page === 'steady' && [3, 7, 14].includes(+id)) period = +id;
   else if (byId.get(id)?.window) period = byId.get(id).window;
   render();
@@ -147,11 +167,16 @@ function navigate(hash) {
   }
 }
 function drawNav() {
+  const known = new Set(sections.flatMap(([, keys]) => keys));
+  const extra = Object.keys(db.labels).filter((k) => !known.has(k));
+  const active = [...sections.slice(0, -1), ['其他栏目', extra], sections.at(-1)]
+    .map(([name, keys]) => [name, keys.filter((k) => Object.hasOwn(labels, k))])
+    .filter(([, keys]) => keys.length);
   nav.innerHTML =
     '<div class="mobile spread"><strong>栏目导航</strong>' +
     actionBtn('closeNav', '', 'close', '', 'icon') +
     '</div>' +
-    sections
+    active
       .map(
         ([name, groups]) =>
           (name ? '<div class="navgroup">' + name + '</div>' : '') +
@@ -169,7 +194,7 @@ function drawNav() {
                 k +
                 '">' +
                 icon(glyphs[k], 17) +
-                labels[k] +
+                esc(labels[k]) +
                 (count ? '<span class="badge">' + count + '</span>' : '') +
                 '</a>'
               );
@@ -276,7 +301,7 @@ function row(x) {
 function followup() {
   const f = db.followup,
     gain = prefs.gain;
-  if (!f.regions) return '';
+  if (!f.regions || !f.values?.[gain]) return '';
   const { counts, apps } = f.values[gain],
     total = counts.reduce((a, b) => a + b, 0);
   const colors = ['#228863', '#9bada7', '#dc8558'];
@@ -335,27 +360,29 @@ function sidebar() {
     '<aside class="side"><div id="followup">' +
     followup() +
     '</div>' +
-    '<section class="box"><div class="barhead"><h3 class="line">' +
-    icon('message', 16) +
-    '需求主题</h3><span>条目数</span></div>' +
-    db.themes
-      .slice(0, 5)
-      .map(
-        (t, i) =>
-          '<button class="topic" data-action="topic" data-id="' +
-          esc(t.tag) +
-          '"><span>0' +
-          (i + 1) +
-          '</span>' +
-          esc(t.tag) +
-          '<b>' +
-          t.count +
-          '</b>' +
-          icon('out', 14) +
-          '</button>',
-      )
-      .join('') +
-    '<p>来自社区提问和低分上升的应用，一条记录可属于多个主题。</p></section>' +
+    (db.themes.length
+      ? '<section class="box"><div class="barhead"><h3 class="line">' +
+        icon('message', 16) +
+        '需求主题</h3><span>条目数</span></div>' +
+        db.themes
+          .slice(0, 5)
+          .map(
+            (t, i) =>
+              '<button class="topic" data-action="topic" data-id="' +
+              esc(t.tag) +
+              '"><span>0' +
+              (i + 1) +
+              '</span>' +
+              esc(t.tag) +
+              '<b>' +
+              t.count +
+              '</b>' +
+              icon('out', 14) +
+              '</button>',
+          )
+          .join('') +
+        '<p>来自社区提问和低分上升的应用，一条记录可属于多个主题。</p></section>'
+      : '') +
     '<section class="box"><h3>订阅每日情报</h3><p>选择感兴趣的栏目，在 RSS 阅读器中接收更新。</p><hr class="rule">' +
     actionBtn('settings', '偏好与订阅', 'rss', '', 'link') +
     '</section>' +
@@ -365,7 +392,7 @@ function sidebar() {
     (db.markets.google?.length || 0) +
     ' 个 Android 地区<br>' +
     (db.aiCount + db.translated) +
-    ' 条 AI 摘要或翻译 · ' +
+    ' 条 AI 摘要或中文导读 · ' +
     db.items.length +
     ' 条栏目记录</p><hr class="rule"><a href="#sources" class="link">来源与方法 ' +
     icon('right', 15) +
@@ -389,6 +416,7 @@ function textOf(x) {
     x.proof,
     x.genre,
     x.cc,
+    x.cc && regionLabel(x.cc),
     x.language,
     labels[x.group],
     ...x.tags,
@@ -454,7 +482,16 @@ function filters(list) {
     '</option>' +
     [...new Set(arr.filter(Boolean))]
       .sort()
-      .map((t) => '<option value="' + esc(t) + '" ' + (v === t ? 'selected' : '') + '>' + esc(t) + '</option>')
+      .map(
+        (t) =>
+          '<option value="' +
+          esc(t) +
+          '" ' +
+          (v === t ? 'selected' : '') +
+          '>' +
+          esc(k === 'region' ? regionLabel(t) : t) +
+          '</option>',
+      )
       .join('') +
     '</select>';
   const t =
@@ -519,8 +556,8 @@ function render() {
     Object.keys(prefs.follow).length;
   let content = '';
   if (current === 'daily') {
-    const chosen = list.find((x) => x.group === 'steady' && x.series?.length > 2);
-    const lead = chosen || items.find((x) => x.group === 'steady' && visible(x));
+    const canLead = (x) => x.group === 'steady' && x.series?.length > 2 && x.stats?.[x.window] && visible(x);
+    const lead = list.find(canLead) || items.find(canLead);
     content =
       header(
         '今日情报',
@@ -585,7 +622,7 @@ function render() {
                   '<a class="detailrow" target="_blank" rel="noopener noreferrer" href="' +
                   safe(x.url) +
                   '"><span>' +
-                  esc(labels[x.group] + '　' + x.title) +
+                  esc((db.allLabels[x.group] || '其他') + '　' + x.title) +
                   '</span>' +
                   icon('out', 15) +
                   '</a>',
@@ -609,7 +646,11 @@ function render() {
         ? actionBtn('subscribe', '订阅', 'rss', page)
         : '';
     content =
-      header(title, searching ? '“' + query.value.trim() + '”' : captions[page], cmd) +
+      header(
+        title,
+        searching ? '“' + query.value.trim() + '”' : captions[page] || '查看本期收录的条目。',
+        cmd,
+      ) +
       filters(list) +
       (result.length
         ? '<div class="barhead"><h2>' +
@@ -708,7 +749,7 @@ function detail(id) {
               '</span><span>' +
               number(v) +
               ' ' +
-              x.unit +
+              esc(x.unit) +
               (c != null ? ' · ' + number(c) + ' 条评分' : '') +
               '</span></div>',
           )
@@ -762,7 +803,7 @@ function detail(id) {
           : '') +
       (x.markets
         ? '<h3>在榜地区</h3><p>' +
-          esc(x.markets.join(' · ').toUpperCase()) +
+          esc(x.markets.map(regionLabel).join('、')) +
           '</p><small>仅统计当日已采集的地区与榜单。</small>'
         : '') +
       '<h3>下一步验证' +
@@ -821,7 +862,7 @@ function subscription(g = 'feed') {
   return (
     '<div class="panelbox"><h4>RSS 订阅</h4><select aria-label="订阅频道" id="channel" class="input">' +
     Object.entries(options)
-      .map(([k, v]) => '<option value="' + k + '" ' + (g === k ? 'selected' : '') + '>' + v + '</option>')
+      .map(([k, v]) => '<option value="' + k + '" ' + (g === k ? 'selected' : '') + '>' + esc(v) + '</option>')
       .join('') +
     '</select><input aria-label="订阅地址" readonly class="input" id="feedUrl" value="' +
     esc(new URL('data/radar/' + g + '.xml', location.href).href) +
@@ -848,7 +889,7 @@ function settings() {
             '" data-id="' +
             k +
             '">' +
-            v +
+            esc(v) +
             '</button>',
         )
         .join('') +
@@ -1043,11 +1084,17 @@ query.addEventListener('input', () => {
   if (db) render();
   window.scrollTo(0, 0);
 });
-async function boot() {
-  try {
-    const res = await fetch('data/radar/brief.json', { cache: 'no-cache' });
-    if (!res.ok) throw Error(res.status);
-    db = await res.json();
+const syncNotice = $('#syncNotice');
+const client = createClient({
+  base: new URL('api/v1/', location.href),
+  store: { getItem: (k) => localStorage.getItem(k), setItem: (k, v) => localStorage.setItem(k, v) },
+  seed,
+});
+function present(result, checking = false) {
+  const { source, reason, persisted } = result;
+  const first = !db;
+  if (db !== result.db) {
+    db = result.db;
     items = db.items;
     byId = new Map(items.map((x) => [x.id, x]));
     labels = {
@@ -1059,12 +1106,72 @@ async function boot() {
       hidden: '已忽略',
       sources: '数据来源',
     };
-    window.addEventListener('hashchange', () => navigate(location.hash));
-    navigate(location.hash);
-  } catch (e) {
-    console.error(e);
-    main.innerHTML =
-      '<div class="empty">情报暂时无法加载，请刷新重试。<p><a class="link" href="rankings.html">打开原始榜单</a></p></div>';
+    if (first || !Object.hasOwn(labels, page)) navigate(location.hash);
+    else {
+      offset = 0;
+      render();
+    }
+  }
+  document.documentElement.dataset.sync = checking ? 'checking' : source;
+  const notices = [];
+  if (reason === 'upgrade' || reason === 'schema') notices.push('新数据需要更新客户端，当前内容仍可阅读。');
+  if (source === 'seed') notices.push('正在显示 ' + db.day + ' 的内置示例。');
+  else if (source === 'partial') notices.push('部分记录有误，仅显示可用内容。');
+  else if (source !== 'live')
+    notices.push('正在显示 ' + db.day + (source === 'previous' ? ' 的上一期数据。' : ' 的本地缓存。'));
+  if (checking) notices.push('正在检查更新…');
+  if (persisted === false) notices.push('本次更新无法保存到本机。');
+  if (older(appVersion, db.config.latestAppVersion))
+    notices.push('新版本 ' + db.config.latestAppVersion + ' 可用。');
+  $('#syncMessage').textContent = notices.join(' ');
+  $('#retry').hidden = checking || source === 'live';
+  syncNotice.hidden = !notices.length;
+}
+let busy = false,
+  lastCheck = 0,
+  retryTimer,
+  failures = 0;
+function scheduleRetry() {
+  const delay = [5000, 30000, 120000][failures++] || 300000;
+  retryTimer = setTimeout(() => {
+    if (!document.hidden) refresh();
+  }, delay);
+}
+async function refresh() {
+  if (busy) return;
+  busy = true;
+  clearTimeout(retryTimer);
+  lastCheck = Date.now();
+  try {
+    const result = await client.refresh();
+    present(result);
+    if (result.source === 'live') failures = 0;
+    else if (!['schema', 'upgrade'].includes(result.reason)) scheduleRetry();
+  } catch (error) {
+    console.error(error);
+    $('#syncMessage').textContent = '更新暂时不可用，请稍后重试。';
+    syncNotice.hidden = false;
+    $('#retry').hidden = false;
+  } finally {
+    busy = false;
   }
 }
+async function boot() {
+  const local = await client.restore();
+  if (local.source === 'cache') present(local, true);
+  const timer = setTimeout(() => {
+    if (!db) present(local, true);
+  }, 1200);
+  await refresh();
+  clearTimeout(timer);
+}
+$('#retry').onclick = refresh;
+window.addEventListener('hashchange', () => {
+  if (db) navigate(location.hash);
+});
+window.addEventListener('online', refresh);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && (failures || Date.now() - lastCheck > 300000)) refresh();
+});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 boot();

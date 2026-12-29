@@ -74,6 +74,13 @@
 <div id="overlay"><div class="modal" id="modal"></div></div>
 
 <script>
+function regionLabel(cc) {
+  const code=cc.toUpperCase();
+  try {
+    const name=({CN:'中国大陆',HK:'中国香港',MO:'中国澳门',TW:'中国台湾'})[code]||new Intl.DisplayNames(['zh-Hans'],{type:'region'}).of(code);
+    return name&&name!==code?name+' · '+code:code;
+  } catch { return code; }
+}
 const state = { view:'github', ghWindow:'daily', platform:'apple', desktop:'mac', cc:'us', appList:'risingNow', indie:'showhn' };
 let MANIFEST = null;
 const CACHE = new Map();
@@ -286,20 +293,20 @@ async function render(){
       subTabs(controls,[{key:'apple',label:'iOS'},{key:'google',label:'Android'}], state.platform, (k)=>{state.platform=k;state.cc='us';render();});
       const regs = MANIFEST ? [...new Set(MANIFEST.shards.map(s=>{const m=new RegExp('^rising/'+state.platform+'/([a-z]{2})\\.json$').exec(s.path);return m?m[1]:null;}).filter(Boolean))].sort() : ['us'];
       if(!regs.includes(state.cc)) state.cc = regs.includes('us')?'us':(regs[0]||'us');
-      const sel=el('select'); for(const cc of regs){ const o=el('option',null,cc.toUpperCase()); o.value=cc; if(cc===state.cc)o.selected=true; sel.appendChild(o); }
+      const sel=el('select'); for(const cc of regs){ const o=el('option',null,regionLabel(cc)); o.value=cc; if(cc===state.cc)o.selected=true; sel.appendChild(o); }
       sel.onchange=()=>{state.cc=sel.value;render();}; controls.appendChild(sel);
       subTabs(controls,[{key:'risingNow',label:'Rising now'},{key:'justLaunched',label:'Just launched'},{key:'hiddenGems',label:'Hidden gems'}], state.appList, (k)=>{state.appList=k;render();});
       const d=await getJson(`./data/rising/${state.platform}/${state.cc}.json`);
       const rows=d[state.appList]||[];
       if (current !== ticket) return;
       content.innerHTML=''; content.appendChild(list(rows.map(appRow),'Nothing here yet — small apps need a day of snapshots before movement shows up.'));
-      $('#meta').textContent=`${state.platform==='apple'?'iOS':'Android'} ${state.cc.toUpperCase()} · ${rows.length}`;
+      $('#meta').textContent=`${state.platform==='apple'?'iOS':'Android'} ${regionLabel(state.cc)} · ${rows.length}`;
     }
     if(state.view==='desktop'){
       subTabs(controls,[{key:'mac',label:'Mac apps'},{key:'podcasts',label:'Podcasts'}], state.desktop, (k)=>{state.desktop=k;render();});
       const regs = MANIFEST ? [...new Set(MANIFEST.shards.map(s=>{const m=new RegExp('^'+state.desktop+'/([a-z]{2})\\.json$').exec(s.path);return m?m[1]:null;}).filter(Boolean))].sort() : ['us'];
       if(!regs.includes(state.cc)) state.cc = regs.includes('us')?'us':(regs[0]||'us');
-      const sel=el('select'); for(const cc of regs){ const o=el('option',null,cc.toUpperCase()); o.value=cc; if(cc===state.cc)o.selected=true; sel.appendChild(o); }
+      const sel=el('select'); for(const cc of regs){ const o=el('option',null,regionLabel(cc)); o.value=cc; if(cc===state.cc)o.selected=true; sel.appendChild(o); }
       sel.onchange=()=>{state.cc=sel.value;render();}; controls.appendChild(sel);
       const d=await getJson(`./data/${state.desktop}/${state.cc}.json`);
       const rows = state.desktop==='mac'
@@ -307,7 +314,7 @@ async function render(){
         : (d.items||[]);
       if (current !== ticket) return;
       content.innerHTML=''; content.appendChild(list(rows.map(x=>{const r=appRow({...x,ratingCount:null,ageDays:null}); r.querySelector('.stat').innerHTML=x.list?`<b>#${x.rank}</b><br><sub>${x.list}</sub>`:`<b>#${x.rank}</b><br><sub>chart</sub>`; return r;}),'No data for this storefront yet.'));
-      $('#meta').textContent=`${state.desktop} ${state.cc.toUpperCase()} · ${rows.length}`;
+      $('#meta').textContent=`${state.desktop} ${regionLabel(state.cc)} · ${rows.length}`;
     }
     if(state.view==='indie'){
       const sources=[
