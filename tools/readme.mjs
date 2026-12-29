@@ -52,7 +52,7 @@ function githubSection(w) {
 </tr>`;
   });
   return [
-    `## GitHub · ${w}`,
+    `## GitHub · ${w === 'daily' ? 'daily (created in the past 3 days)' : w}`,
     '',
     `<table><thead><tr><th>#</th><th>Repository</th><th>What it does</th><th align="right">Stars</th><th>Star trend</th></tr></thead><tbody>`,
     ...rows,
@@ -88,7 +88,7 @@ export function generateReadme(manifest) {
   const parts = [];
   parts.push('# rankings-hub');
   parts.push('');
-  parts.push('Rising apps and GitHub repositories, rebuilt every day. Tables and star charts below are regenerated from the latest run.');
+  parts.push('每日产品与技术情报 · [今日精选](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [订阅 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [使用与开发指南](GUIDE.md)');
   parts.push('');
   parts.push(`**Last update:** ${v.replace('T', ' ').replace('Z', ' UTC')} · **[Open the site](https://w-m-r.github.io/rankings-hub/)**`);
   parts.push('');
@@ -228,9 +228,9 @@ export function generateReadme(manifest) {
   parts.push('');
   parts.push('- Apple storefront RSS (charts, new releases, genre charts), Google Play top charts, GitHub Search API.');
   parts.push('- Stores do not publish download counts: rising lists use **rank movement** and **rating deltas**; `+/day` switches on once two daily snapshots exist, until then the table shows the lifetime **avg/day**.');
-  parts.push('- Star charts are built from our daily snapshots; on day one they show a size bar and switch to a line as soon as a second snapshot exists. The GitHub `stargazers` endpoint now returns 404 for everyone, so there is no historic backfill.');
+  parts.push('- Star charts are built from our daily snapshots; on day one they show a size bar and switch to a line as soon as a second snapshot exists.');
   parts.push('- Rotating storefronts are sampled every few days; rank and rating deltas are normalised per day so regions with a 2–3 day gap stay comparable.');
-  parts.push('- Small = fewer than 5,000 ratings; big publishers, gambling, dating and VPN apps are filtered. GitHub recent-creation results are ~90% star-farm spam and are filtered.');
+  parts.push('- iOS risers have fewer than 5,000 ratings. Android uses publisher and installation filters. Heuristics reduce spam but may miss some entries.');
   parts.push('- GitHub candidates are checked against the current default-branch file tree. Repositories with no recognized source/content or inaccessible repositories are excluded. Content/skill collections remain labeled; rate limits and incomplete checks mean "not verified", not "deleted". Source files found does not imply a successful build or deployment.');
   parts.push('');
   parts.push('### Files');
@@ -238,7 +238,7 @@ export function generateReadme(manifest) {
   parts.push('```');
   parts.push('data/manifest.json                    version + every shard (path, bytes, sha256)');
   parts.push('data/rising/{apple,google}/{cc}.json  risingNow / justLaunched / hiddenGems');
-  parts.push('data/charts/{apple,google}/{cc}.json  mainstream charts');
+  parts.push('data/radar/{brief.json,feed.xml}      daily intelligence and RSS');
   parts.push('data/mac/{cc}.json · data/podcasts/{cc}.json');
   parts.push('data/github/{daily,weekly,monthly,quarterly,yearly,tracked}.json');
   parts.push('data/global/risers.json · data/alternatives.json · data/health.json');

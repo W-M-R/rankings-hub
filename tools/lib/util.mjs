@@ -2,7 +2,8 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
-export const ROOT = new URL('../../', import.meta.url).pathname.replace(/\/$/, '');
+import { fileURLToPath } from 'node:url';
+export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 
 export const today = (d = new Date()) => d.toISOString().slice(0, 10);
 

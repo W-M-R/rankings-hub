@@ -415,7 +415,7 @@ async function githubTopic(health, topic, label, days = 30, minStars = 5) {
   const token = process.env.GITHUB_TOKEN ?? '';
   try {
     const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
-    const q = encodeURIComponent(`topic:${topic} created:>${since} stars:>${minStars}`);
+    const q = encodeURIComponent(`is:public topic:${topic} created:>${since} stars:>${minStars}`);
     const r = await fetch(`https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=${LIMIT}`, {
       headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'user-agent': 'rankings-hub' },
     });

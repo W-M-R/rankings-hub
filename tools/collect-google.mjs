@@ -11,7 +11,7 @@ const regions = LIMIT ? GOOGLE_MARKETS.slice(0, LIMIT) : GOOGLE_MARKETS;
 const enabled = process.env.ENABLE_GOOGLE_PLAY === 'true';
 
 const blockedSeller = (seller = '') => {
-  const s = seller.toLowerCase();
+  const s = String(seller ?? '').toLowerCase();
   return SELLER_BLOCKLIST.some((b) => s.includes(b));
 };
 
@@ -88,7 +88,7 @@ async function collectRegion(g, cc) {
       rankDelta,
       rankPerDay: Number((rankDelta / gapDays).toFixed(2)),
       isNew: prev ? prevRank == null : false,
-      ratingDelta: 0,
+      ratingDelta: prev?.ratings?.[e.id] == null || e.ratingCount == null ? 0 : e.ratingCount - prev.ratings[e.id],
       deltaDays: prevSnap ? gapDays : null,
       bigPublisher: blockedSeller(e.seller) || (e.installsNum ?? 0) >= BIG_INSTALLS,
       platform: 'google',
@@ -118,6 +118,7 @@ async function collectRegion(g, cc) {
   const chartFree = list.slice(0, 30).map((a, i) => ({ ...entryOf(a), rank: i + 1 }));
 
   writeJson(join(ROOT, 'state/google', cc, `${DATE}.json`), {
+    ratings: Object.fromEntries(items.filter(i => i.ratingCount != null).map(i => [i.id, i.ratingCount])),
     free: Object.fromEntries(items.filter((i) => i.catalogRank).map((i) => [i.id, i.catalogRank])),
   });
 

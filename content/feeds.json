@@ -1,0 +1,14 @@
+[
+  ["new", "Product Hunt", "https://www.producthunt.com/feed"],
+  ["new", "少数派", "https://sspai.com/feed"],
+  ["money", "RevenueCat", "https://www.revenuecat.com/blog/rss.xml"],
+  ["money", "36氪", "https://www.36kr.com/feed"],
+  ["design", "Awwwards", "https://www.awwwards.com/blog/feed/"],
+  ["design", "Smashing Magazine", "https://www.smashingmagazine.com/feed/"],
+  ["design", "Creative Bloq", "https://www.creativebloq.com/feeds/all"],
+  ["dev", "PyPI", "https://pypi.org/rss/updates.xml"],
+  ["ai", "OpenAI News", "https://openai.com/news/rss.xml"],
+  ["ai", "arXiv · AI", "https://rss.arxiv.org/rss/cs.AI"],
+  ["free", "GitHub Releases · Ollama", "https://github.com/ollama/ollama/releases.atom"],
+  ["dev", "GitHub Releases · VS Code", "https://github.com/microsoft/vscode/releases.atom"]
+]

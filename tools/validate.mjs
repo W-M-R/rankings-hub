@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { ROOT, readJson, sha, bytes } from './lib/util.mjs';
 import { sourceUnavailable } from './lib/repo-source.mjs';
 
+import {checks} from './lib/radar-checks.mjs';
 const problems = [];
 const dataDir = join(ROOT, 'data');
 const manifest = readJson(join(dataDir, 'manifest.json'), null);
@@ -100,6 +101,16 @@ for (const name of [...seen].filter((p) => p.startsWith('rising/apple/')).slice(
 const health = readJson(join(dataDir, 'health.json'), { entries: [] });
 const sources = health.entries?.filter((e) => e.ok).length ?? 0;
 if (sources === 0) problems.push('health.json 没有任何成功源');
+
+const brief=readJson(join(dataDir,'radar/brief.json'));
+problems.push(...checks(brief,readJson(join(dataDir,'alternatives.json')),manifest,readJson(join(dataDir,'github/tracked.json'))));
+for(const group of ['feed',...Object.keys(brief?.labels??{})]){
+  const file=join(dataDir,'radar',group+'.xml');
+  if (!existsSync(file)||!readFileSync(file,'utf8').includes('</channel></rss>'))problems.push('RSS 缺失 '+group);
+}
+for(const file of ['index.html','rankings.html','app/mark.svg','app/style.css','app/main.js','app/ui.js']){
+  if (!existsSync(join(ROOT,file)))problems.push('站点文件缺失 '+file);
+}
 
 if (problems.length) {
   console.error(`❌ validate 失败 ${problems.length} 项`);

@@ -6,10 +6,14 @@
   "description": "Daily discovery feed: rising / new / under-the-radar apps and GitHub repositories.",
   "scripts": {
     "collect": "node tools/collect.mjs",
-    "build": "node tools/build.mjs",
+    "build": "node tools/build.mjs && node tools/radar.mjs",
     "validate": "node tools/validate.mjs",
-    "all": "node --test tests/*.test.mjs && node tools/collect.mjs && node tools/build.mjs && node tools/validate.mjs",
-    "test": "node --test tests/*.test.mjs"
+    "all": "npm test && npm run collect && npm run build:base && npm run signals && npm run brief && npm run validate",
+    "test": "node --test tests/*.test.mjs",
+    "build:base": "node tools/build.mjs",
+    "signals": "node tools/signals.mjs",
+    "brief": "node tools/radar.mjs",
+    "notify:preview": "node tools/notify.mjs --preview"
   },
   "optionalDependencies": {
     "google-play-scraper": "^10.0.0"

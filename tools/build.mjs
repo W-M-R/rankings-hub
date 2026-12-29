@@ -73,7 +73,7 @@ for (const r of readAll(join(ROOT, 'raw/apple'))) {
     justLaunched: slimRows(withSparks(justLaunched, series)),
     hiddenGems: slimRows(withSparks(hiddenGems, series)),
   }, risingNow.length);
-  buckets.apple.push({ region: r.region, risingNow });
+  buckets.apple.push({ region: r.region, risingNow: withSparks(risingNow, series) });
 }
 
 for (const r of readAll(join(ROOT, 'raw/google'))) {
@@ -90,7 +90,7 @@ for (const r of readAll(join(ROOT, 'raw/google'))) {
     justLaunched: slimRows(withSparks(justLaunched, series)),
     hiddenGems: slimRows(withSparks(hiddenGems, series)),
   }, risingNow.length);
-  buckets.google.push({ region: r.region, risingNow });
+  buckets.google.push({ region: r.region, risingNow: withSparks(risingNow, series) });
 }
 
 for (const r of readAll(join(ROOT, 'raw/mac'))) {
@@ -104,13 +104,14 @@ for (const r of readAll(join(ROOT, 'raw/podcasts'))) {
 }
 
 // iOS/Android 每个地区的榜单条目的历史（用于站点详情弹窗）
-const gh = readJson(join(ROOT, 'raw/github.json'), null);if (gh) {
+const gh = readJson(join(ROOT, 'raw/github.json'), null);
+if (gh) {
   const snaps = snapshotSeries();
   for (const [key, windowsItems] of Object.entries(gh.windows)) {
     const items = windowsItems.map((it) => ({ ...it, spark: seriesFor(it, snaps) }));
     emit(`github/${key}.json`, { window: key, generatedAt: gh.generatedAt, items }, items.length);
   }
-  if (gh.tracked?.length) emit('github/tracked.json', { window: 'tracked', generatedAt: gh.generatedAt, items: gh.tracked }, gh.tracked.length);
+  if (gh.tracked?.length) emit('github/tracked.json', { window: 'tracked', generatedAt: gh.generatedAt, items: gh.tracked.map(it => ({...it, spark: seriesFor(it, snaps)})) }, gh.tracked.length);
 }
 
 function globalRisers(bucket, platform) {

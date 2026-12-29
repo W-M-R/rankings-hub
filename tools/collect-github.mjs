@@ -62,7 +62,7 @@ export async function collectGithub(health) {
   const sourceCounts = {};
 
   for (const w of WINDOWS) {
-    const q = encodeURIComponent(`created:>${isoDaysAgo(w.days)} stars:>${w.minStars}`);
+    const q = encodeURIComponent(`is:public created:>${isoDaysAgo(w.days)} stars:>${w.minStars}`);
     const raw = [];
     for (let page = 1; page <= (w.pages ?? 1); page++) {
       const url = `https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=${PER_PAGE}&page=${page}`;

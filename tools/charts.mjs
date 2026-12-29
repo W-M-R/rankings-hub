@@ -1,10 +1,10 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 
-const ROOT = new URL('../', import.meta.url).pathname.replace(/\/$/, '');
+import { ROOT } from './lib/util.mjs';
 const OUT = join(ROOT, 'charts/spark');
 const READ_JSON = (p, fb = null) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return fb; } };
-const slugOf = (fullName) => fullName.replace('/', '__');
+const slugOf = (fullName) => fullName.replace(/[^a-zA-Z0-9_.-]/g, '__');
 
 // GitHub 的 stargazers 接口已对所有 token 返回 404，没有历史可回填。
 // 这里只用自己的每日快照，序列随天数自然变长。

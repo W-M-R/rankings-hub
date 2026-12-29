@@ -2,7 +2,7 @@ import { CONFIG, SELLER_BLOCKLIST, CATEGORY_BLOCKLIST } from './regions.mjs';
 import { norm } from './util.mjs';
 
 const sellerBlocked = (seller = '') => {
-  const s = seller.toLowerCase();
+  const s = String(seller ?? '').toLowerCase();
   return SELLER_BLOCKLIST.some((b) => s.includes(b));
 };
 
@@ -16,8 +16,8 @@ const categoryBlocked = (genre = '') => CATEGORY_BLOCKLIST.some((re) => re.test(
 export function scoreRisers(items) {
   if (!items.length) return items;
 
-  const rd = norm(items.map((i) => Math.max(0, i.rankDelta ?? 0)));
-  const rg = norm(items.map((i) => Math.max(0, i.ratingDelta ?? 0)));
+  const rd = norm(items.map((i) => Math.max(0, i.rankPerDay ?? i.rankDelta ?? 0)));
+  const rg = norm(items.map((i) => Math.max(0, i.ratingPerDay ?? i.ratingDelta ?? 0)));
   const fresh = norm(items.map((i) => 1 / Math.max(i.ageDays ?? 999, 1)));
 
   const newPerSeller = new Map();
@@ -43,7 +43,7 @@ export function selectLists(scored, { smallOnly = true } = {}) {
     (i) =>
       !sellerBlocked(i.seller) &&
       !i.bigPublisher &&
-      !categoryBlocked(i.genre ?? '') &&
+      !categoryBlocked(i.genre ?? '') && !/vpn|赌博|博彩/i.test(i.name ?? '') &&
       (!smallOnly || (i.ratingCount ?? 0) < CONFIG.smallRatingCount || i.catalogRank != null),
   );
 
@@ -53,7 +53,7 @@ export function selectLists(scored, { smallOnly = true } = {}) {
       ((i.ratingCount ?? 0) >= 10 || (i.rankDelta ?? 0) >= 5) &&
       (!smallOnly || (i.ratingCount ?? 0) < CONFIG.smallRatingCount) &&
       // "Rising now" 必须是真的在涨：名次前进，或首次进榜且落在可见名次内
-      ((i.rankDelta ?? 0) > 0 || (i.isNew && (i.bestRank ?? 9999) <= CONFIG.newEntrantRank)),
+      ((i.rankDelta ?? 0) > 0 || (i.isNew && (i.bestRank ?? i.catalogRank ?? i.genreRank ?? 9999) <= CONFIG.newEntrantRank)),
   );
   const small = base.filter((i) => !smallOnly || (i.ratingCount ?? 0) < CONFIG.smallRatingCount);
 

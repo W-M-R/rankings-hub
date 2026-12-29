@@ -20,7 +20,7 @@ export function parseAlternatives(file) {
       if (cur) out.push(cur);
       cur = { paid: null, category: null, alternatives: [] };
       inAlt = false;
-      const kv = text.slice(2).split(/:\s*/);
+      const kv = text.slice(2).split(/:\s+/, 2);
       if (kv.length === 2) cur[kv[0]] = kv[1];
       continue;
     }
@@ -31,13 +31,15 @@ export function parseAlternatives(file) {
       continue;
     }
 
-    const [k, ...rest] = text.split(/:\s*/);
-    const v = rest.join(': ').trim();
+    const sep = text.indexOf(':');
+    if (sep < 0) continue;
+    const k = text.slice(0, sep);
+    const v = text.slice(sep + 1).trim();
 
     if (inAlt && indent >= 4 && text.startsWith('- ')) {
       if (alt) cur.alternatives.push(alt);
       alt = {};
-      const pair = text.slice(2).split(/:\s*/);
+      const pair = text.slice(2).split(/:\s+/, 2);
       if (pair.length === 2) alt[pair[0]] = pair[1];
       continue;
     }
