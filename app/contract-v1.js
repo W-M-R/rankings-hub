@@ -1,5 +1,20 @@
 // v1 is additive. Keep the reader independent of Node and of the collector's data model.
 export const appVersion = '1.0.0';
+// Release of the publisher, independent of the native app version and daily batch.
+export const stableBuild = (d) =>
+  d?.channel === 'stable' &&
+  typeof d.tag === 'string' &&
+  /^v1\.(0|[1-9]\d{0,5})\.(0|[1-9]\d{0,5})$/.test(d.tag) &&
+  typeof d.commit === 'string' &&
+  /^[0-9a-f]{40}$/.test(d.commit);
+export function sameBuild(a, b) {
+  return a?.channel === b?.channel && a?.tag === b?.tag && a?.commit === b?.commit;
+}
+export function canAdvance(from, to) {
+  if (!stableBuild(to)) return false;
+  if (!from) return true;
+  return stableBuild(from) && (sameBuild(from, to) || older(from.tag.slice(1), to.tag.slice(1)));
+}
 export const defaults = {
   schemaVersion: 1,
   minimumAppVersion: '1.0.0',

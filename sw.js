@@ -1,4 +1,4 @@
-const revision="631e179cc6472949d8e615400beeb1c02c7eebf53b8ee7adadfaaea532ce53fe",shell=["index.html","app/main.js","app/ui.js","app/style.css","app/mark.svg","app/client-v1.js","app/contract-v1.js","app/seed-v1.js"];
+const revision="d441da1afeb164e3f71867168e0bcc3300bfd96988a6396a42e2a4c0a72f550c",shell=["index.html","app/main.js","app/ui.js","app/style.css","app/mark.svg","app/client-v1.js","app/contract-v1.js","app/seed-v1.js"];
 // Only intercept this app's shell. The v1 reader owns data integrity and rollback.
 const scope = new URL(self.registration.scope);
 const prefix = 'rankings-hub:' + scope.pathname + ':';
