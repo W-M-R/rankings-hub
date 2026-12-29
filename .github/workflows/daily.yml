@@ -1,6 +1,17 @@
 name: daily
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/app-config.json'
+      - 'app/**'
+      - 'index.html'
+      - 'rankings.html'
+      - 'tools/api.mjs'
+      - 'tools/lib/api-v1.mjs'
+      - 'tools/lib/shell.mjs'
+      - 'tools/shell-template.js'
   schedule:
     # 02:00 UTC；GitHub 的 cron 常有 10~60 分钟排队，实际数据时间以 manifest.version 为准
     - cron: '0 2 * * *'
@@ -33,27 +44,42 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Load published releases
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/gh-pages
+          echo "SITE_HEAD=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+          echo "SITE_TREE=$(git rev-parse FETCH_HEAD^{tree})" >> "$GITHUB_ENV"
+          git archive FETCH_HEAD api | tar -xf -
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            git archive FETCH_HEAD data charts | tar -xf -
+          fi
+
       - name: Install optional collector
+        if: github.event_name != 'push'
         run: npm ci --ignore-scripts --no-audit --no-fund --omit=dev
 
       - name: Test
         run: node --test tests/*.test.mjs
 
       - name: Collect
+        if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PH_TOKEN: ${{ secrets.PH_TOKEN }}
         run: node tools/collect.mjs
 
       - name: Build
+        if: github.event_name != 'push'
         run: node tools/build.mjs
 
       - name: Collect public signals
+        if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node tools/signals.mjs
 
       - name: Cache pinned public models
+        if: github.event_name != 'push'
         continue-on-error: true
         uses: actions/cache@v4
         with:
@@ -61,11 +87,13 @@ jobs:
           key: radar-models-${{ hashFiles('tools/language/run.mjs') }}
 
       - name: Install language worker
+        if: github.event_name != 'push'
         continue-on-error: true
         timeout-minutes: 3
         run: npm ci --prefix tools/language --ignore-scripts --no-audit --no-fund
 
       - name: Build digest and RSS
+        if: github.event_name != 'push'
         env:
           RADAR_LOCAL: '1'
           RADAR_AI_URL: ${{ secrets.RADAR_AI_URL }}
@@ -73,13 +101,19 @@ jobs:
           RADAR_AI_TOKEN: ${{ secrets.RADAR_AI_TOKEN }}
         run: node tools/radar.mjs
 
-      - name: Validate
-        run: node tools/validate.mjs
+      - name: Build API and offline shell
+        env:
+          PREVIOUS_API: api/v1
+        run: npm run api
+
+      - name: Validate source data, site, releases and old clients
+        run: npm run validate
 
       # main 只保留源码 + state（滚动窗口，有上限）+ README。
       # data/ 与 charts/ 是纯派生产物，每天全量重建，进 git 会让历史无限膨胀
       # （实测 5.6MB/天 ≈ 2GB/年），所以只发布到 gh-pages。
       - name: Commit state and README
+        if: github.event_name != 'push'
         run: |
           if [ -z "$(git status --porcelain -- state README.md)" ]; then
             echo "no changes"
@@ -95,18 +129,22 @@ jobs:
       - name: Publish site to gh-pages
         run: |
           mkdir -p _site
-          cp -R index.html rankings.html app data charts _site/
+          cp -R index.html rankings.html sw.js app api data charts _site/
           touch _site/.nojekyll
           cd _site
           git init -q -b gh-pages
           git config user.name "rankings-bot"
           git config user.email "rankings-bot@users.noreply.github.com"
           git add -A
+          if [ "$(git write-tree)" = "$SITE_TREE" ]; then
+            echo 'Site already current'
+            exit 0
+          fi
           git commit -q -m "site: $(node -p "require('../data/manifest.json').version")"
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+          git push -q --force-with-lease="refs/heads/gh-pages:$SITE_HEAD" "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
 
       - name: Optional personalized digest
-        if: success()
+        if: success() && github.event_name != 'push'
         continue-on-error: true
         env:
           RADAR_WEBHOOK: ${{ secrets.RADAR_WEBHOOK }}

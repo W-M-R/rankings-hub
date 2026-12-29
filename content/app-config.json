@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "latestAppVersion": "1.0.0",
+  "minimumAppVersion": "1.0.0",
+  "features": {
+    "github": true,
+    "apps": true,
+    "opportunities": true,
+    "ai": true
+  }
+}

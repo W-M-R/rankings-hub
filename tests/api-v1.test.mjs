@@ -1,0 +1,263 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { publishApi, verifyApi } from '../tools/lib/api-v1.mjs';
+import { createClient } from '../app/client-v1.js';
+import { decodeV1, defaults, older } from '../app/contract-v1.js';
+import seed from '../app/seed-v1.js';
+
+function fixture(t) {
+  const folder = mkdtempSync(join(tmpdir(), 'rankings-'));
+  t.after(() => rmSync(folder, { recursive: true, force: true }));
+  const root = join(folder, 'v1');
+  const config = structuredClone(defaults);
+  const brief = {
+    day: seed.day,
+    version: seed.version,
+    labels: { ...seed.labels },
+    archive: [],
+    items: [],
+    picks: [],
+    markets: { apple: ['cn', 'gb', 'ae'] },
+  };
+  for (const group of ['early', 'ai', 'new', 'gap']) {
+    const item = {
+      id: group + '-demo',
+      key: group,
+      group,
+      title: group,
+      source: 'source',
+      url: 'https://example.org/' + group,
+      summary: '',
+      proof: 'test',
+      tags: [],
+      links: [],
+      related: [],
+    };
+    if (group === 'gap') item.cc = 'cn';
+    brief.items.push(item);
+    brief.picks.push(item.id);
+  }
+  const build = () => publishApi({ root, brief, config });
+  const file = (path) => readFileSync(join(root, path), 'utf8');
+  const read = async (url) => file(new URL(url).pathname.slice('/api/v1/'.length));
+  const store = {
+    value: null,
+    getItem() {
+      return this.value;
+    },
+    setItem(_, v) {
+      this.value = v;
+    },
+  };
+  const client = (opts = {}) =>
+    createClient({ base: 'https://test.invalid/api/v1', store, seed, read, ...opts });
+  return { root, config, brief, build, file, read, store, client };
+}
+const offline = () => {
+  throw Error('offline');
+};
+
+test('v1 keeps immutable releases and aliases, rotates once per change and retains two', (t) => {
+  const { build, root, config, brief, file } = fixture(t);
+  const a = build();
+  assert.equal(a.previous, null);
+  assert.deepEqual(build(), a);
+  config.features.ai = false;
+  const b = build();
+  assert.equal(b.current.revision, 2);
+  assert.deepEqual(b.previous, a.current);
+  assert.notEqual(b.current.id, a.current.id);
+  assert.deepEqual(build(), b);
+  assert.equal(JSON.parse(file('config.json')).features.ai, false);
+  assert.equal(JSON.parse(file('regions.json')).regions.CN, '中国大陆');
+  assert.equal(JSON.parse(file('regions.json')).regions.GB, '英国');
+  brief.archive.push({ day: '2026-01-01', items: [brief.items[0]] });
+  const c = build();
+  assert.deepEqual(c.previous, b.current);
+  assert.deepEqual(JSON.parse(file('history/index.json')).days, [brief.day, '2026-01-01']);
+  assert.deepEqual(readdirSync(join(root, 'releases')).sort(), [c.current.id, b.current.id].sort());
+  assert.deepEqual(verifyApi(root, brief, config), c);
+});
+test('bad, empty, mismatched or unsafe batches fail closed and leave the published tree intact', (t) => {
+  const { brief, config, build, file, root } = fixture(t);
+  build();
+  const before = file('manifest.json');
+  for (const change of [
+    (b) => (b.items = []),
+    (b) => (b.picks = ['missing']),
+    (b) => b.items.push(b.items[0]),
+    (b) => (b.items[0].url = 'javascript:foo'),
+    (b) => (b.items[0].source = 17),
+    (b) => (b.items[0].related = ['bad']),
+    (b) => (b.items[0].tags = {}),
+    (b) => (b.items[0].summary = null),
+    (b) => (b.labels['../oops'] = 'invalid'),
+    (b) => delete b.labels.ai,
+    (b) => (b.day = '2026-02-31'),
+    (b) => (b.archive = [{ day: '../foo', items: [] }]),
+  ]) {
+    const copy = structuredClone(brief);
+    change(copy);
+    assert.throws(() => publishApi({ root, brief: copy, config }));
+    assert.equal(file('manifest.json'), before);
+  }
+  const olderData = { ...brief, day: '2025-01-01', version: '2025-01-01T00:00Z' };
+  assert.throws(() => publishApi({ root, brief: olderData, config }), /older data/);
+  config.features.apps = 'yes';
+  assert.throws(build);
+  assert.throws(() =>
+    publishApi({ root, brief, config: defaults, previous: join(root, 'missing'), requirePrevious: true }),
+  );
+  assert.equal(file('manifest.json'), before);
+});
+test('truncated and mixed release files, including aliases, block publication', (t) => {
+  const { brief, root, config, build, file } = fixture(t);
+  const a = build();
+  const path = join(root, 'home.json'),
+    text = file('home.json');
+  writeFileSync(path, '{}');
+  assert.throws(() => verifyApi(root, brief, config), /stale alias/);
+  writeFileSync(path, text);
+  writeFileSync(join(root, 'releases', a.current.id, 'details/ai.json'), '{');
+  assert.throws(build, /integrity/);
+});
+test('first-launch fallback, old client, malformed optional fields, new group, one bad item', async (t) => {
+  const { client, brief } = fixture(t);
+  const sample = await client({ read: offline }).refresh();
+  assert.equal(sample.source, 'seed');
+  assert(sample.db.items.length > 0);
+  const data = { ...brief, schemaVersion: 1, config: { features: { ai: 'unknown' } }, newField: 'x' };
+  data.labels.experiment = '实验';
+  data.items.push(
+    {
+      ...data.items[0],
+      id: 'exp',
+      group: 'experiment',
+      tags: null,
+      links: 'bad',
+      cc: 42,
+      reviews: {},
+      series: [null],
+      related: ['missing'],
+    },
+    null,
+  );
+  const { db, degraded } = decodeV1(data);
+  assert(degraded);
+  assert.equal(db.labels.experiment, '实验');
+  assert.deepEqual(db.items.at(-1).tags, []);
+  assert.deepEqual(db.items.at(-1).related, []);
+  assert.equal(db.items.at(-1).reviews, undefined);
+  assert.equal(db.config.features.ai, true);
+  assert.throws(() => decodeV1({ ...data, schemaVersion: 2 }), /schema/);
+  assert.throws(() => decodeV1({ ...data, items: [null] }), /empty/);
+  assert(older('1.2.10', '1.10.0'));
+  assert(!older('1.11.0', '1.2.9'));
+});
+test('cache-first restart, unchanged refresh fetches only manifest, parallel callers coalesce', async (t) => {
+  const { build, client, read } = fixture(t);
+  build();
+  const calls = [];
+  const c = client({
+    read: (url) => {
+      calls.push(url);
+      return read(url);
+    },
+  });
+  const [a, b] = await Promise.all([c.refresh(), c.refresh()]);
+  assert.equal(a.source, 'live');
+  assert.equal(b.release.id, a.release.id);
+  assert.equal(calls.length, 3);
+  assert.equal((await c.refresh()).source, 'live');
+  assert.equal(calls.length, 4);
+  const next = client({ read: offline });
+  assert.equal((await next.restore()).source, 'cache');
+  assert.deepEqual((await next.refresh()).db.items, a.db.items);
+});
+test('digest or format failure does not overwrite last good cache, even after restart', async (t) => {
+  const { build, client, read, brief, store } = fixture(t);
+  build();
+  const good = await client().refresh(),
+    cache = store.value;
+  brief.items[0].title = 'new';
+  build();
+  for (const bad of [
+    (url) => (url.endsWith('snapshot.json') ? '{}' : read(url)),
+    (url) => (url.endsWith('index.json') ? 'oops' : read(url)),
+    () => JSON.stringify({ schemaVersion: 2 }),
+    () => '{}',
+    offline,
+  ]) {
+    const r = await client({ read: bad }).refresh();
+    assert.equal(r.source, 'cache');
+    assert.equal(r.release.id, good.release.id);
+    assert.equal(store.value, cache);
+  }
+  const p = JSON.parse(store.value);
+  p.body = p.body.replace('source', 'wrong');
+  store.value = JSON.stringify(p);
+  assert.equal((await client({ read: offline }).refresh()).source, 'seed');
+});
+test('cold install can recover previous release when the latest is only partially distributed', async (t) => {
+  const { build, client, read, brief } = fixture(t);
+  const a = build();
+  brief.items[0].title = 'update';
+  const b = build();
+  const c = client({ read: (url) => (url.includes(b.current.id) ? offline() : read(url)) });
+  const result = await c.refresh();
+  assert.equal(result.source, 'previous');
+  assert.equal(result.release.id, a.current.id);
+  assert.equal((await client().refresh()).release.id, b.current.id);
+});
+test('a stale manifest cannot silently downgrade a healthy client', async (t) => {
+  const { build, client, brief, read } = fixture(t);
+  const a = build();
+  brief.items[0].title = 'changed';
+  const b = build();
+  await client().refresh();
+  const r = await client({
+    read: (url) => (url.endsWith('manifest.json') ? JSON.stringify(a) : read(url)),
+  }).refresh();
+  assert.equal(r.reason, 'stale');
+  assert.equal(r.release.id, b.current.id);
+});
+test('minimum version is enforced, optional updates and module switches do not require reinstall', async (t) => {
+  const { build, client, config, store } = fixture(t);
+  build();
+  await client().refresh();
+  config.features.ai = false;
+  config.features.apps = false;
+  config.latestAppVersion = '1.2.0';
+  build();
+  const r = await client().refresh();
+  assert.equal(r.source, 'live');
+  assert.deepEqual(r.db.items.map((x) => x.group).sort(), ['early', 'new']);
+  assert(!r.db.labels.ai && !r.db.labels.gap);
+  assert.equal(r.db.config.latestAppVersion, '1.2.0');
+  const cache = store.value;
+  config.minimumAppVersion = '1.1.0';
+  build();
+  const old = await client().refresh();
+  assert.equal(old.reason, 'upgrade');
+  assert.equal(old.source, 'cache');
+  assert.equal(store.value, cache);
+  assert.equal((await client({ version: '1.2.0' }).refresh()).source, 'live');
+});
+test('storage quota failures keep current online data and the old on-disk copy', async (t) => {
+  const { build, client, brief, store } = fixture(t);
+  build();
+  await client().refresh();
+  const prior = store.value;
+  brief.items[0].title = 'new';
+  build();
+  store.setItem = () => {
+    throw Error('quota');
+  };
+  const r = await client().refresh();
+  assert.equal(r.persisted, false);
+  assert.equal(r.db.items[0].title, 'new');
+  assert.equal(store.value, prior);
+});

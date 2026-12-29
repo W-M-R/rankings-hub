@@ -4,6 +4,8 @@
 
 ## 从哪里开始
 
+- [App 接入指南](API.md) 说明版本、缓存、回退和配置开关。在线访问一次并完成离线文件安装后，首页可在断网时读取本地缓存。没有可用缓存时会标明内置示例的日期。原始榜单、RSS 和外部链接仍需网络。
+
 - 从首页的趋势卡片打开项目，查看历史快照、原始链接、同主题项目与原型思路。按 `/` 全局搜索，按 Esc 关闭弹窗或清空搜索。
 - 在「偏好与订阅」选择栏目和关键词，按逗号分隔。首页按兴趣、收藏主题和关注记录优先排序。每日每栏最多一条，跨栏目按项目去重。相同项目只展示一次时可能少于 16 条。
 - 铃铛保留一份关注时的指标，下次访问对照本期记录。书签收藏项目，眼睛按钮忽略项目，可在「已忽略」恢复。数据存在当前浏览器的 localStorage，不上传、不同步。下榜后显示存档，并不代表项目已停止。
@@ -37,6 +39,8 @@ GitHub Actions 的 `.github/workflows/daily.yml` 每日 UTC 02 时计划运行�
 - `data/radar/brief.json` 包含栏目、项目、精选、样本回看与来源状态。引用用 `id`，跨期识别用 `key`，不同市场的热门应用可能共用 key。原有榜单数据路径不变。
 - `data/radar/feed.xml` 和 `data/radar/{栏目代码}.xml` 为订阅地址。可用代码为 `early steady cross revival gap geo paid pain alt ai new dev free money design trends`。
 
+- 修改 [App 配置](content/app-config.json)、客户端或 API 构建文件并推送到 main，会复用线上榜单，校验通过后更新站点。采集源、导读和排行算法的修改在下次完整任务运行后生效。
+
 ### 本地运行
 
 要求 Node.js 22 或更高版本、npm 与 curl。完整采集会访问多个公开服务，运行数分钟，还会重建 README、快照、data 和 charts。建议在单独的工作副本中运行。
@@ -58,7 +62,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 ```sh
 git fetch --depth=1 origin gh-pages
-git archive FETCH_HEAD data charts | tar -xf -
+git archive FETCH_HEAD data charts api sw.js | tar -xf -
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 

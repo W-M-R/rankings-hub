@@ -88,7 +88,7 @@ export function generateReadme(manifest) {
   const parts = [];
   parts.push('# rankings-hub');
   parts.push('');
-  parts.push('每日产品与技术情报 · [今日精选](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [订阅 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [使用与开发指南](GUIDE.md)');
+  parts.push('每日产品与技术情报 · [今日精选](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [订阅 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [使用与开发指南](GUIDE.md) · [App 接入与兼容策略](API.md)');
   parts.push('');
   parts.push(`**Last update:** ${v.replace('T', ' ').replace('Z', ' UTC')} · **[Open the site](https://w-m-r.github.io/rankings-hub/)**`);
   parts.push('');
@@ -239,6 +239,7 @@ export function generateReadme(manifest) {
   parts.push('data/manifest.json                    version + every shard (path, bytes, sha256)');
   parts.push('data/rising/{apple,google}/{cc}.json  risingNow / justLaunched / hiddenGems');
   parts.push('data/radar/{brief.json,feed.xml}      daily intelligence and RSS');
+  parts.push('api/v1/manifest.json                  versioned App releases and rollback');
   parts.push('data/mac/{cc}.json · data/podcasts/{cc}.json');
   parts.push('data/github/{daily,weekly,monthly,quarterly,yearly,tracked}.json');
   parts.push('data/global/risers.json · data/alternatives.json · data/health.json');
