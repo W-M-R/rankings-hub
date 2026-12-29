@@ -1,3 +1,4 @@
+import { exportPrefs, mergePrefs } from './preferences.js';
 import { createClient } from './client-v1.js';
 import { appVersion, older, itemOK } from './contract-v1.js';
 import seed from './seed-v1.js';
@@ -907,6 +908,13 @@ function settings() {
       actionBtn('savePrefs', '保存偏好', 'check', '', 'button solid') +
       actionBtn('clearPrefs', '重置偏好', 'clock') +
       '</div>' +
+      '<div class="panelbox"><h4>换域名或设备</h4>' +
+      '<p class="small">导出已保存的收藏、关注、隐藏列表和偏好。在另一台设备或新站导入即可合并。文件只在本机处理，请妥善保管。</p>' +
+      '<div class="tags">' +
+      actionBtn('exportPrefs', '导出备份', 'bookmark') +
+      actionBtn('importPrefs', '导入备份', '') +
+      '</div><input type="file" id="prefsFile" accept="application/json,.json" hidden>' +
+      '<p class="small" role="status" id="prefsStatus"></p></div>' +
       subscription(),
   );
 }
@@ -1030,6 +1038,18 @@ document.addEventListener('click', (e) => {
     case 'pref':
       b.setAttribute('aria-pressed', String(b.classList.toggle('on')));
       return;
+    case 'exportPrefs': {
+      const file = new Blob([exportPrefs(prefs)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(file);
+      a.download = 'rankings-hub-' + db.day + '.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+      return;
+    }
+    case 'importPrefs':
+      $('#prefsFile').click();
+      return;
     case 'clearPrefs':
       dialog.querySelectorAll('[data-action=pref]').forEach((b) => {
         b.classList.remove('on');
@@ -1056,7 +1076,36 @@ document.addEventListener('click', (e) => {
   render();
   window.scrollTo(0, 0);
 });
-document.addEventListener('change', (e) => {
+document.addEventListener('change', async (e) => {
+  if (e.target.id === 'prefsFile') {
+    const file = e.target.files[0];
+    if (!file) return;
+    const status = $('#prefsStatus');
+    e.target.value = '';
+    let next;
+    try {
+      if (file.size > 16 * 1024 * 1024) throw Error('size');
+      next = mergePrefs(prefs, await file.text());
+    } catch (error) {
+      status.textContent = error.message === 'keywords'
+        ? '合并的关键词超过 220 字，请先精简后重试。'
+        : '无法导入，请选择本站导出的 JSON 备份。原有偏好已保留。';
+      return;
+    }
+    if (!dialog.open || !status.isConnected) return;
+    try {
+      localStorage.setItem(STORE, JSON.stringify(next));
+    } catch {
+      status.textContent = '浏览器无法保存备份，请检查可用空间。原有偏好已保留。';
+      return;
+    }
+    prefs = next;
+    cached = true;
+    dialog.close();
+    render();
+    toast('备份已合并，当前共收藏 ' + Object.keys(prefs.saved).length + ' 项');
+    return;
+  }
   const v = e.target.value;
   if (e.target.id === 'channel') {
     const path = 'data/radar/' + v + '.xml';
@@ -1092,6 +1141,14 @@ query.addEventListener('input', () => {
   if (db) render();
   window.scrollTo(0, 0);
 });
+if (location.origin === 'https://w-m-r.github.io' && location.pathname.startsWith('/rankings-hub/')) {
+  const note = document.createElement('div');
+  note.className = 'container sync-notice';
+  note.innerHTML =
+    '此处保留备用快照。<a class="link" href="https://rankings-hub.starexplorer.top/">前往每日更新的新站 ↗</a>' +
+    '　如有收藏，可在“偏好与订阅”导出备份，再到新站导入。';
+  $('#syncNotice').before(note);
+}
 const syncNotice = $('#syncNotice');
 const client = createClient({
   base: new URL('api/v1/', location.href),

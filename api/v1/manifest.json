@@ -1,6 +1,30 @@
 {
   "schemaVersion": 1,
   "current": {
+    "id": "b8f24ed08ab5f99d28e805f52c6477439f34f7a037e4a41bc3f9750d83f6ed9b",
+    "path": "releases/b8f24ed08ab5f99d28e805f52c6477439f34f7a037e4a41bc3f9750d83f6ed9b/index.json",
+    "revision": 4,
+    "version": "2026-12-29T04:26Z",
+    "distribution": {
+      "channel": "stable",
+      "tag": "v1.0.2",
+      "commit": "8525b0fd65c268ba34829dc710f9ccb479d68540"
+    },
+    "bytes": 4605,
+    "sha256": "38097b2bdf0d23566f0954f4d89adb7fd6aedc7e403cb9a3f9d22d27c4da0ead",
+    "bundles": {
+      "format": 1,
+      "br": {
+        "bytes": 104266,
+        "sha256": "195f1c1538555e8d7e63aac4d557ca119a8e75b4aacdd3f00b1238c8949d8b4a"
+      },
+      "gz": {
+        "bytes": 141255,
+        "sha256": "f3c87a0c19e51d34d5caa8faf9b525c210ae3c27093643be219f29d6b3d23a87"
+      }
+    }
+  },
+  "previous": {
     "id": "ebb0f298bd43fa5f0ca9f956b6e636afa09f93a81c569caac8681f7dc6d8e486",
     "path": "releases/ebb0f298bd43fa5f0ca9f956b6e636afa09f93a81c569caac8681f7dc6d8e486/index.json",
     "revision": 3,
@@ -23,18 +47,5 @@
         "sha256": "0d7b7a101c523f0433be41e96988c12c9873ffdc8bcac3a7b5873f1fccefd20c"
       }
     }
-  },
-  "previous": {
-    "id": "8c04dfe5e3d80d184b262657e7c64b35b31682b79547695fd76930ad9e37b398",
-    "path": "releases/8c04dfe5e3d80d184b262657e7c64b35b31682b79547695fd76930ad9e37b398/index.json",
-    "revision": 2,
-    "version": "2026-12-29T04:26Z",
-    "distribution": {
-      "channel": "stable",
-      "tag": "v1.0.0",
-      "commit": "6384d354abccc0792ca8579bc1b1c0460aabf3f7"
-    },
-    "bytes": 4605,
-    "sha256": "bd7234e9cfa68098db598b1d98592aeec8f7c8419e59806d36723ed213e91b48"
   }
 }
