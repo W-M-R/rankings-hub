@@ -1,6 +1,42 @@
 {
   "schemaVersion": 1,
   "current": {
+    "id": "6d5c38ef5613a8de35197df42b9a7b6ca579a1c7f100ca2a9822c26bd0d7663a",
+    "path": "releases/6d5c38ef5613a8de35197df42b9a7b6ca579a1c7f100ca2a9822c26bd0d7663a/index.json",
+    "revision": 6,
+    "version": "2026-12-29T04:26Z",
+    "distribution": {
+      "channel": "stable",
+      "tag": "v1.0.4",
+      "commit": "69badad0b845237a8786b991b54a725c19913342"
+    },
+    "bytes": 4605,
+    "sha256": "08e63139e16505a0e7cc0035a86845f89ca79b700e0be691c79710bf652e7657",
+    "bundles": {
+      "format": 1,
+      "br": {
+        "bytes": 104305,
+        "sha256": "21fc8000b9c84e881d5aba70c5fcfc80e3dff8e05f1144f1d0f224d4b90beb29"
+      },
+      "gz": {
+        "bytes": 141259,
+        "sha256": "1c8470647db6b19a0e220c66f3f373ee8b06ea139d56f0d5ec3a346911594f9a"
+      }
+    },
+    "delta": {
+      "format": 1,
+      "from": "5041eda84ff81c8bda8d1e1a84f8b0405f603a4f04c994f19b0062816fdec3ae",
+      "br": {
+        "bytes": 2141,
+        "sha256": "34564ceea03813b0bbf4b903e2bfd23f01c3f68691de22bd56d26cf7ce13af82"
+      },
+      "gz": {
+        "bytes": 2173,
+        "sha256": "22f7e08ec05b94cad3f2195cdbef9161873589a4a89accfe69ad492a913325a2"
+      }
+    }
+  },
+  "previous": {
     "id": "5041eda84ff81c8bda8d1e1a84f8b0405f603a4f04c994f19b0062816fdec3ae",
     "path": "releases/5041eda84ff81c8bda8d1e1a84f8b0405f603a4f04c994f19b0062816fdec3ae/index.json",
     "revision": 5,
@@ -21,30 +57,6 @@
       "gz": {
         "bytes": 141259,
         "sha256": "16a5f655fed30f4fbc6ae8829dc0eba999e014dec9f31a8675732124926c8aec"
-      }
-    }
-  },
-  "previous": {
-    "id": "b8f24ed08ab5f99d28e805f52c6477439f34f7a037e4a41bc3f9750d83f6ed9b",
-    "path": "releases/b8f24ed08ab5f99d28e805f52c6477439f34f7a037e4a41bc3f9750d83f6ed9b/index.json",
-    "revision": 4,
-    "version": "2026-12-29T04:26Z",
-    "distribution": {
-      "channel": "stable",
-      "tag": "v1.0.2",
-      "commit": "8525b0fd65c268ba34829dc710f9ccb479d68540"
-    },
-    "bytes": 4605,
-    "sha256": "38097b2bdf0d23566f0954f4d89adb7fd6aedc7e403cb9a3f9d22d27c4da0ead",
-    "bundles": {
-      "format": 1,
-      "br": {
-        "bytes": 104266,
-        "sha256": "195f1c1538555e8d7e63aac4d557ca119a8e75b4aacdd3f00b1238c8949d8b4a"
-      },
-      "gz": {
-        "bytes": 141255,
-        "sha256": "f3c87a0c19e51d34d5caa8faf9b525c210ae3c27093643be219f29d6b3d23a87"
       }
     }
   }
