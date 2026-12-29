@@ -1,31 +1,32 @@
 name: daily
-
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'content/app-config.json'
-      - 'app/**'
-      - 'index.html'
-      - 'rankings.html'
-      - 'tools/api.mjs'
-      - 'tools/lib/api-v1.mjs'
-      - 'tools/lib/shell.mjs'
-      - 'tools/shell-template.js'
+  release:
+    types: [published, released]
   schedule:
-    # 02:00 UTC；GitHub 的 cron 常有 10~60 分钟排队，实际数据时间以 manifest.version 为准
     - cron: '0 2 * * *'
   workflow_dispatch:
+    inputs:
+      reuse_data:
+        type: boolean
+        description: '仅用已发布数据重建当前稳定版，跳过采集、模型与通知'
+        default: false
 
 permissions:
   contents: write
-
+  pages: write
 concurrency: daily
 
 jobs:
   refresh:
+    if: >-
+      (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft &&
+      startsWith(github.event.release.tag_name, 'v1.')) ||
+      (github.event_name != 'release' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: build
     env:
       TZ: UTC
       ENABLE_GOOGLE_PLAY: 'true'
@@ -37,63 +38,97 @@ jobs:
       GOOGLE_CONCURRENCY: '4'
       GOOGLE_DETAILS_LIMIT: '0'
       SITE_BASE: 'https://w-m-r.github.io/rankings-hub'
+      REUSE: ${{ github.event_name == 'release' || inputs.reuse_data == true }}
+      REQUIRE_STABLE: '1'
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          ref: gh-pages
+          path: published
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-
-      - name: Load published releases
+      - name: Select published release or reuse the deployed commit
+        id: pin
+        working-directory: published
+        env:
+          EVENT_TAG: ${{ github.event.release.tag_name }}
         run: |
-          git fetch --no-tags --depth=1 origin refs/heads/gh-pages
-          echo "SITE_HEAD=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
-          echo "SITE_TREE=$(git rev-parse FETCH_HEAD^{tree})" >> "$GITHUB_ENV"
-          git archive FETCH_HEAD api | tar -xf -
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            git archive FETCH_HEAD data charts | tar -xf -
+          if [ "$GITHUB_EVENT_NAME" = release ]; then
+            tag="$EVENT_TAG"
+            commit="$GITHUB_SHA"
+          else
+            tag="$(node -p "require('./api/v1/manifest.json').current.distribution.tag")"
+            commit="$(node -p "require('./api/v1/manifest.json').current.distribution.commit")"
+          fi
+          [[ "$tag" =~ ^v1\.(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})$ ]]
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]]
+          echo "RELEASE_TAG=$tag" >> "$GITHUB_ENV"
+          echo "RELEASE_COMMIT=$commit" >> "$GITHUB_ENV"
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          echo "Building $tag from $commit"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.pin.outputs.commit }}
+          path: build
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: env.REUSE != 'true'
+        with:
+          ref: main
+          path: rolling
+      - name: Prepare published releases and rolling state
+        run: |
+          test "$(git rev-parse HEAD)" = "$RELEASE_COMMIT"
+          test "v$(node -p "require('./package.json').version")" = "$RELEASE_TAG"
+          cp -R ../published/api .
+          if [ "$REUSE" = true ]; then
+            cp -R ../published/data ../published/charts .
+          else
+            rsync -a --delete ../rolling/state/ state/
           fi
 
       - name: Install optional collector
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         run: npm ci --ignore-scripts --no-audit --no-fund --omit=dev
 
       - name: Test
         run: node --test tests/*.test.mjs
 
       - name: Collect
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PH_TOKEN: ${{ secrets.PH_TOKEN }}
         run: node tools/collect.mjs
 
       - name: Build
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         run: node tools/build.mjs
 
       - name: Collect public signals
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node tools/signals.mjs
 
       - name: Cache pinned public models
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         continue-on-error: true
         uses: actions/cache@v4
         with:
-          path: raw/model-cache
-          key: radar-models-${{ hashFiles('tools/language/run.mjs') }}
+          path: build/raw/model-cache
+          key: radar-models-${{ hashFiles('build/tools/language/run.mjs') }}
 
       - name: Install language worker
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         continue-on-error: true
         timeout-minutes: 3
         run: npm ci --prefix tools/language --ignore-scripts --no-audit --no-fund
 
       - name: Build digest and RSS
-        if: github.event_name != 'push'
+        if: env.REUSE != 'true'
         env:
           RADAR_LOCAL: '1'
           RADAR_AI_URL: ${{ secrets.RADAR_AI_URL }}
@@ -109,42 +144,66 @@ jobs:
       - name: Validate source data, site, releases and old clients
         run: npm run validate
 
-      # main 只保留源码 + state（滚动窗口，有上限）+ README。
-      # data/ 与 charts/ 是纯派生产物，每天全量重建，进 git 会让历史无限膨胀
-      # （实测 5.6MB/天 ≈ 2GB/年），所以只发布到 gh-pages。
-      - name: Commit state and README
-        if: github.event_name != 'push'
+      - name: Commit only daily state and README to main
+        if: env.REUSE != 'true'
         run: |
-          if [ -z "$(git status --porcelain -- state README.md)" ]; then
-            echo "no changes"
-            exit 0
-          fi
+          rsync -a --delete state/ ../rolling/state/
+          cp README.md ../rolling/
+          cd ../rolling
+          git add state README.md
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "rankings-bot"
           git config user.email "rankings-bot@users.noreply.github.com"
-          git add state README.md
-          git commit -m "data: $(node -p "require('./data/manifest.json').version")"
-          git push
+          git commit -m "data: $(node -p "require('../build/data/manifest.json').version")"
+          git push origin HEAD:refs/heads/main
 
-      # gh-pages 每次用 orphan 单提交覆盖，历史永远只有 1 个 commit
-      - name: Publish site to gh-pages
+      - name: Publish checked site to gh-pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir -p _site
+          mkdir _site
           cp -R index.html rankings.html sw.js app api data charts _site/
           touch _site/.nojekyll
-          cd _site
-          git init -q -b gh-pages
+          old="$(git -C ../published rev-parse HEAD)"
+          oldtree="$(git -C ../published rev-parse HEAD^{tree})"
+          if [ "$GITHUB_EVENT_NAME" = release ]; then
+            rsync -a --delete --exclude=.git _site/ ../published/
+            cd ../published
+          else
+            # Keep daily generated data history bounded.
+            cd _site
+            git init -q -b gh-pages
+          fi
           git config user.name "rankings-bot"
           git config user.email "rankings-bot@users.noreply.github.com"
           git add -A
-          if [ "$(git write-tree)" = "$SITE_TREE" ]; then
-            echo 'Site already current'
+          if [ "$(git write-tree)" = "$oldtree" ]; then
+            echo "Site already current"
             exit 0
           fi
-          git commit -q -m "site: $(node -p "require('../data/manifest.json').version")"
-          git push -q --force-with-lease="refs/heads/gh-pages:$SITE_HEAD" "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+          git commit -q -m "site: $RELEASE_TAG · $(node -p "require('./data/manifest.json').version")"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q --force-with-lease="refs/heads/gh-pages:$old" "https://github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/gh-pages
+
+      - name: Confirm Pages serves the expected release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for n in {1..24}; do
+            if curl -fsSL --max-time 10 "$SITE_BASE/api/v1/manifest.json?check=$GITHUB_RUN_ID-$n" -o "$RUNNER_TEMP/live.json" &&
+              cmp -s api/v1/manifest.json "$RUNNER_TEMP/live.json"; then
+              node tools/verify-live.mjs
+              exit 0
+            fi
+            if [ "$n" = 7 ]; then
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "Waiting for Pages"
+            fi
+            sleep 8
+          done
+          echo "::error::Pages did not serve the selected release"
+          exit 1
 
       - name: Optional personalized digest
-        if: success() && github.event_name != 'push'
+        if: success() && env.REUSE != 'true'
         continue-on-error: true
         env:
           RADAR_WEBHOOK: ${{ secrets.RADAR_WEBHOOK }}

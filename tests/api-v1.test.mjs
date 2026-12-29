@@ -8,6 +8,7 @@ import { createClient } from '../app/client-v1.js';
 import { decodeV1, defaults, older } from '../app/contract-v1.js';
 import seed from '../app/seed-v1.js';
 
+const stable = { channel: 'stable', tag: 'v1.0.0', commit: 'a'.repeat(40) };
 function fixture(t) {
   const folder = mkdtempSync(join(tmpdir(), 'rankings-'));
   t.after(() => rmSync(folder, { recursive: true, force: true }));
@@ -40,7 +41,7 @@ function fixture(t) {
     brief.items.push(item);
     brief.picks.push(item.id);
   }
-  const build = () => publishApi({ root, brief, config });
+  const build = (distribution = stable) => publishApi({ root, brief, config, distribution });
   const file = (path) => readFileSync(join(root, path), 'utf8');
   const read = async (url) => file(new URL(url).pathname.slice('/api/v1/'.length));
   const store = {
@@ -260,4 +261,106 @@ test('storage quota failures keep current online data and the old on-disk copy',
   assert.equal(r.persisted, false);
   assert.equal(r.db.items[0].title, 'new');
   assert.equal(store.value, prior);
+});
+
+test('stable reader refuses preview data even when all files and digests match', async (t) => {
+  const { build, client, store } = fixture(t);
+  build({ channel: 'preview' });
+  const result = await client().refresh();
+  assert.equal(result.source, 'seed');
+  assert.equal(result.reason, 'channel');
+  assert.equal(store.value, null);
+  assert.equal((await client({ allowPreview: true }).refresh()).source, 'live');
+  assert.equal((await client({ read: offline }).restore()).source, 'seed');
+});
+test('different feed URLs and preview mode do not share caches', async (t) => {
+  const { build, client } = fixture(t);
+  build();
+  const values = new Map();
+  const store = { getItem: (key) => values.get(key), setItem: (key, v) => values.set(key, v) };
+  const a = client({ store, base: 'https://staging.invalid/api/v1/' });
+  await a.refresh();
+  assert.equal((await client({ store, read: offline }).refresh()).source, 'seed');
+  await client({ store, allowPreview: true }).refresh();
+  assert.equal((await client({ store, read: offline }).refresh()).source, 'seed');
+  assert.equal((await client({ store }).refresh()).source, 'live');
+  assert.equal(values.size, 3);
+  assert.equal((await client({ store, read: offline }).restore()).source, 'cache');
+});
+test('only stable v1 releases can advance, never rewrite tags or downgrade', (t) => {
+  const { build, file } = fixture(t);
+  const a = build();
+  for (const tag of ['main', 'v1.2.3-rc.1', 'v1.3.2-beta', 'v1.1.1+preview', 'v1.0.01', 'v2.0.0', 'v1.0']) {
+    assert.throws(() => build({ ...stable, tag }), /invalid channel/);
+  }
+  assert.throws(() => build({ ...stable, commit: 'b'.repeat(40) }), /tag moved/);
+  const b = build({ ...stable, tag: 'v1.1.0', commit: 'c'.repeat(40) });
+  assert.equal(b.current.revision, a.current.revision + 1);
+  assert.notEqual(a.current.id, b.current.id);
+  assert.throws(() => build(), /downgrade/);
+  assert.deepEqual(JSON.parse(file('manifest.json')), b);
+});
+test('publishing a release preserves its commit pin when daily data changes', async (t) => {
+  const { build, brief, client } = fixture(t);
+  const a = build();
+  brief.items[0].title = 'fresh data';
+  const b = build();
+  assert.deepEqual(a.current.distribution, b.current.distribution);
+  const r = await client().refresh();
+  assert.deepEqual(r.db.distribution, stable);
+  assert.equal(r.db.items[0].title, 'fresh data');
+  assert.equal(r.release.revision, 2);
+});
+test('reader rejects a changed release label on a genuine index or a rollback with a larger revision', async (t) => {
+  const { build, client, read } = fixture(t);
+  const m = build();
+  const fake = structuredClone(m);
+  fake.current.distribution.tag = 'v1.0.1';
+  const altered = () =>
+    client({ read: (url) => (url.endsWith('manifest.json') ? JSON.stringify(fake) : read(url)) }).refresh();
+  assert.equal((await altered()).reason, 'channel');
+  const newer = build({ ...stable, tag: 'v1.1.0', commit: 'c'.repeat(40) });
+  await client().refresh();
+  fake.current.revision = 123;
+  const result = await altered();
+  assert.equal(result.source, 'cache');
+  assert.equal(result.release.id, newer.current.id);
+  assert.equal(result.reason, 'channel');
+});
+test('a delayed tab cannot overwrite newer data saved by another tab', async (t) => {
+  const { build, brief, client, read } = fixture(t);
+  build();
+  const { promise: seen, resolve: signal } = Promise.withResolvers();
+  const { promise: pause, resolve: resume } = Promise.withResolvers();
+  const slow = client({
+    read: async (url) => {
+      const text = await read(url);
+      if (url.endsWith('snapshot.json')) {
+        signal();
+        await pause;
+      }
+      return text;
+    },
+  }).refresh();
+  await seen;
+  brief.items[0].title = 'newer in tab two';
+  build();
+  const newer = await client().refresh();
+  resume();
+  const late = await slow;
+  assert.equal(late.source, 'cache');
+  assert.equal(late.reason, 'stale');
+  assert.equal(late.release.id, newer.release.id);
+  assert.equal((await client({ read: offline }).restore()).db.items[0].title, 'newer in tab two');
+});
+test('corrupt cached revision does not block future refreshes', async (t) => {
+  const { build, client, store } = fixture(t);
+  const release = build();
+  await client().refresh();
+  const altered = JSON.parse(store.value);
+  altered.release.revision = 999999;
+  store.value = JSON.stringify(altered);
+  const recovered = await client().refresh();
+  assert.equal(recovered.source, 'live');
+  assert.equal(recovered.release.revision, release.current.revision);
 });

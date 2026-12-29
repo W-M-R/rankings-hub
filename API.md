@@ -4,10 +4,20 @@
 
 网站和未来的移动端共用公开的静态 JSON。客户端固定使用 `https://w-m-r.github.io/rankings-hub/api/v1/`，无需登录、GitHub Token 或模型密钥。仓库只提供数据、显示开关和示例代码。原生功能、系统权限及新的交互仍由 App 自身发版。
 
+## 稳定版与每日数据
+
+[GitHub Releases](https://github.com/W-M-R/rankings-hub/releases) 负责选定正式代码和配置。App 始终从线上清单读每日数据。举例来说，连续十天都可以使用 `v1.0.0` 的采集程序和页面，同时每天收到新榜单。App 包内的原生代码仍由应用商店更新。
+
+- `main` 和 Pull Request 只做预览与验证，不向 App 发布。草稿和预发布版本不会切换稳定版。
+- 正式发布 `v1.x.y` 后，Actions 根据标签指向的提交构建并验证。成功部署后，`current.distribution` 包含 `channel: "stable"`、`tag` 和完整的 `commit`。索引和快照中的三项必须一致。
+- 每日任务从已部署清单读取提交号，用该版本的采集器、配置和客户端更新内容。仅从 main 取得滚动历史 `state/`。定时工作流本身由 main 中的工作流文件管理。
+- SDK 默认只接受 stable。缓存按通道和接口地址分开。仅本机开发时可传 `allowPreview: true`。浏览器优先用 Web Locks 串行提交，移动端多进程共享存储时可提供 `lock(name, task)` 实现互斥。
+- 新客户端会重新建立独立缓存，首次使用稳定版时需联网。原有收藏和关注继续保留。接入稳定版前的首批历史数据缺少发布标签，新客户端不会加载该批次。
+
 ## 接入流程
 
 1. 打开应用时先显示本机上次验证成功的内容。没有缓存时可使用随包发布的[带日期示例](app/seed-v1.js)，明确标注来源。
-2. 请求 `manifest.json`，确认 `schemaVersion === 1`。比较 `current.revision` 和 `current.id`。版本相同就复用缓存，旧清单不覆盖本机较新内容。
+2. 请求 `manifest.json`，确认 `schemaVersion === 1`。先检查 `current.distribution` 的正式标签和提交号，拒绝版本下降及同一标签更换提交。再比较 `current.revision` 和 `current.id`。版本相同就复用缓存，旧清单不覆盖本机较新内容。
 3. 相对 v1 根目录解析 `current.path`，它应为 `releases/<id>/index.json`。校验响应的 UTF-8 字节数与 SHA-256，再从索引的 `files` 里选文件。每个文件的路径都相对于这个索引。固定同一批次，避免发布期间混读两天的数据。
 4. 简单客户端只需下载 `snapshot.json`。按需加载的客户端可先取 `config.json`、`home.json`、`categories.json`，再根据栏目加载列表和详情。每份文件都要校验索引中的 `bytes`、`sha256` 和文件中的 `schemaVersion`、`releaseId`、`version`。摘要基于原始 UTF-8 内容，校验前不要重新序列化。
 5. 验证必需字段、最低版本、非空列表和引用后，使用单次写入或数据库事务提交整批内容。下载中断、文件混版、解析失败时保留旧缓存。首次安装没有缓存且新批次下载失败时，可尝试 `previous`。服务器只保留最近两个不同批次，首发的 `previous` 为 `null`。若目录已过期，重新读取清单。
@@ -67,8 +77,8 @@ console.log(result.source, result.reason, result.db.items.length);
 
 | 修改 | 生效时间 |
 | --- | --- |
-| [app-config.json](content/app-config.json)、网页或 API 构建文件 | 推送 main 后，Actions 复用现有数据并验证。发布完成后客户端下次检查时读取 |
-| 采集源、导读、榜单算法 | 下次定时任务或手动执行 daily，完整采集和验证通过后生效 |
+| [app-config.json](content/app-config.json)、网页或 API 构建文件 | 正式发布后，Actions 用现有数据重新构建。部署成功后客户端下次检查时读取 |
+| 采集源、导读、榜单算法 | 发布正式版后，在下次定时任务或手动执行完整 daily 时生效 |
 | 新的原生页面、系统能力或本地存储迁移 | 在移动端工程完成并发布新版 App |
 
 `schemaVersion` 是数据格式主版本，`version` 是采集时间，`revision` 是递增的发布序号。只改配置也会产生新批次。客户端版本号使用三段数字，当前参考实现为 1.0.0。日常更新保持 `minimumAppVersion` 不变。提高 `latestAppVersion` 只提示更新。提高最低版本会阻止旧客户端接收新内容，须先提供可更新的客户端。
@@ -77,7 +87,13 @@ console.log(result.source, result.reason, result.db.items.length);
 
 ## 发布和维护
 
-- 在已检出 main 的干净工作副本中，用以下命令复现一次仅配置更新，完整构建见 [维护指南](GUIDE.md)。
+1. 在 main 完成功能和测试。为下一次发布修改 `package.json` 及锁文件中的版本号，例如 `npm version patch --no-git-tag-version`。提交后确认 `check` 通过。
+2. 在 GitHub Releases 创建匹配该提交的正式版本，标签为 `v` 加包版本，例如 `v1.0.1`。保持预发布选项关闭。单独推送标签不会上线。
+3. 查看 [daily 运行记录](https://github.com/W-M-R/rankings-hub/actions/workflows/daily.yml) 和线上清单，核对 `current.distribution.tag` 与提交号。发布时跳过抓取、模型与通知。要立即刷新内容，可手动运行 daily。勾选 `reuse_data` 仅复核已上线版本，避免消耗采集配额。
+4. 若某项更新出错，恢复上一版对应代码，发布一个更高的修复版本。这样旧客户端的防倒退检查仍有效。不要移动已发布标签。
+
+
+- 在已检出 main 的干净工作副本中，用以下命令在本机预览配置更新，完整构建见 [维护指南](GUIDE.md)。
 
 ```sh
 git fetch --depth=1 origin gh-pages
@@ -88,6 +104,6 @@ npm run validate
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-- 生成器先在临时目录构建并校验，再替换 `api/v1/`。工作流先读回 gh-pages 的整个 `api/`，保留其他主版本目录。生成文件只发布到 gh-pages。独立的 [1.0.0 读取检查](tools/check-legacy.mjs) 会读取当前和上一批次。任一验证失败，工作流在发布前停止。
-- 若配置有误，撤销该配置变更后重新发布，客户端会获取更高的发布序号。榜单有误时修正数据源并重跑完整任务。不要直接调低序号或手改线上快照。
+- 生成器先在临时目录构建并校验，再替换 `api/v1/`。工作流先读回 gh-pages 的整个 `api/`，保留其他主版本目录。生成文件只发布到 gh-pages。独立的 [1.0.0 读取检查](tools/check-legacy.mjs) 会读取当前和上一批次。预发布验证失败时停止部署。推送后还会通过正式客户端读取公共地址并验证页面文件，若此时失败，需检查 Pages 部署状态。
+- 若榜单有误，修复采集源并发布修复版本，再重跑完整任务。不要直接调低序号或手改线上快照。
 - v1 只新增可选字段，原字段名、类型和含义保持稳定。删除字段或调整语义需要新建 `api/v2/`、单独的生成器和兼容性测试，同时继续生成 v1。新客户端完成迁移后再评估旧版维护周期。

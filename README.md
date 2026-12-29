@@ -1,6 +1,6 @@
 # rankings-hub
 
-每日产品与技术情报 · [今日精选](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [订阅 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [使用与开发指南](GUIDE.md) · [App 接入与兼容策略](API.md)
+每日产品与技术情报 · [今日精选](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [订阅 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [使用与开发指南](GUIDE.md) · [App 接入与兼容策略](API.md) · [稳定版](https://github.com/W-M-R/rankings-hub/releases/latest)
 
 **Last update:** 2026-12-29 04:26 UTC · **[Open the site](https://w-m-r.github.io/rankings-hub/)**
 

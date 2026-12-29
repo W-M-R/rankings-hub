@@ -394,7 +394,15 @@ function sidebar() {
     (db.aiCount + db.translated) +
     ' 条 AI 摘要或中文导读 · ' +
     db.items.length +
-    ' 条栏目记录</p><hr class="rule"><a href="#sources" class="link">来源与方法 ' +
+    ' 条栏目记录</p>' +
+    (db.distribution?.channel === 'stable'
+      ? '<p><a class="link" target="_blank" rel="noopener" href="https://github.com/W-M-R/rankings-hub/releases/tag/' +
+        esc(db.distribution.tag) +
+        '">稳定版 ' +
+        esc(db.distribution.tag) +
+        '</a></p>'
+      : '') +
+    '<hr class="rule"><a href="#sources" class="link">来源与方法 ' +
     icon('right', 15) +
     '</a></section></aside>'
   );
@@ -1087,6 +1095,7 @@ query.addEventListener('input', () => {
 const syncNotice = $('#syncNotice');
 const client = createClient({
   base: new URL('api/v1/', location.href),
+  allowPreview: ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname),
   store: { getItem: (k) => localStorage.getItem(k), setItem: (k, v) => localStorage.setItem(k, v) },
   seed,
 });

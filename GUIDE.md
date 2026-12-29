@@ -31,7 +31,7 @@ iOS 使用免费综合榜与所采分类榜中的最好名次，两者可能切�
 
 ## 每日任务
 
-GitHub Actions 的 `.github/workflows/daily.yml` 每日 UTC 02 时计划运行，也可在 Actions → daily 手动执行。实际完成时间以页面为准。基础采集与公开扩展采集分开执行，源级失败会进入状态列表。构建并验证通过后，工作流更新 main 上的快照、精选历史和 README，再把静态网站发布到 gh-pages。沿用原仓库的单次提交发布方式。
+GitHub Actions 的 `.github/workflows/daily.yml` 每日 UTC 02 时计划运行，也可在 Actions → daily 手动执行。实际完成时间以页面为准。基础采集与公开扩展采集分开执行，源级失败会进入状态列表。构建并验证通过后，工作流更新 main 上的快照、精选历史和 README，再把静态网站发布到 gh-pages。日常采集锁定线上稳定版的提交号，沿用原仓库的单次提交发布方式。
 
 - `content/feeds.json` 收录公开 RSS / Atom，数组各项依次为栏目、来源名、HTTPS 地址。
 - `content/alternatives.yml` 维护人工替代品，`content/directory.json` 维护外部访问入口。
@@ -39,7 +39,7 @@ GitHub Actions 的 `.github/workflows/daily.yml` 每日 UTC 02 时计划运行�
 - `data/radar/brief.json` 包含栏目、项目、精选、样本回看与来源状态。引用用 `id`，跨期识别用 `key`，不同市场的热门应用可能共用 key。原有榜单数据路径不变。
 - `data/radar/feed.xml` 和 `data/radar/{栏目代码}.xml` 为订阅地址。可用代码为 `early steady cross revival gap geo paid pain alt ai new dev free money design trends`。
 
-- 修改 [App 配置](content/app-config.json)、客户端或 API 构建文件并推送到 main，会复用线上榜单，校验通过后更新站点。采集源、导读和排行算法的修改在下次完整任务运行后生效。
+- 推送 main 只运行预览检查。发布 [正式版本](https://github.com/W-M-R/rankings-hub/releases) 后，[App 配置](content/app-config.json)、网页与 API 更新会复用线上榜单。采集源、导读和排行算法的修改在正式发布后的下次完整任务运行时生效。详见 [发布流程](API.md#发布和维护)。
 
 ### 本地运行
 

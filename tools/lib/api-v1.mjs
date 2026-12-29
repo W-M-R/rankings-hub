@@ -4,6 +4,9 @@ import { dirname, join } from 'node:path';
 import { writeJson, sha, byteLength } from './util.mjs';
 import {
   decodeV1,
+  stableBuild,
+  sameBuild,
+  canAdvance,
   defaults,
   isDay,
   isGroup,
@@ -132,15 +135,19 @@ function filesFor(snapshot) {
   for (const a of history) files['history/' + a.day + '.json'] = a;
   return files;
 }
-function plan(brief, config) {
-  const snapshot = { ...brief, schemaVersion: 1, config, regions: regionNames(brief) };
+function plan(brief, config, distribution) {
+  assert(stableBuild(distribution) || distribution?.channel === 'preview', 'invalid channel or release tag');
+  const snapshot = { ...brief, schemaVersion: 1, distribution, config, regions: regionNames(brief) };
   validateSnapshot(snapshot);
   const payloads = filesFor(snapshot);
   // Include every generated view and config in the ID, even for a same-minute rebuild.
   const id = sha(JSON.stringify(payloads)),
     version = brief.version;
   const files = Object.fromEntries(
-    Object.entries(payloads).map(([path, v]) => [path, { ...v, schemaVersion: 1, version, releaseId: id }]),
+    Object.entries(payloads).map(([path, v]) => [
+      path,
+      { ...v, schemaVersion: 1, version, releaseId: id, distribution },
+    ]),
   );
   return { id, version, files };
 }
@@ -151,7 +158,13 @@ function inspectRelease(root, r, aliases = false) {
   const doc = JSON.parse(indexText),
     paths = Object.keys(doc.files);
   const header = (v) =>
-    assert(v.schemaVersion === 1 && v.releaseId === r.id && v.version === r.version, 'mixed releases');
+    assert(
+      v.schemaVersion === 1 &&
+        v.releaseId === r.id &&
+        v.version === r.version &&
+        sameBuild(v.distribution, r.distribution),
+      'mixed releases',
+    );
   header(doc);
   assert(paths.includes('snapshot.json'), 'no snapshot');
   const payloads = {};
@@ -166,11 +179,12 @@ function inspectRelease(root, r, aliases = false) {
   validateSnapshot(payloads['snapshot.json']);
   return payloads;
 }
-export function verifyApi(root, brief, config) {
+export function verifyApi(root, brief, config, expectedBuild) {
   const m = json(join(root, 'manifest.json'));
   assert.equal(m.schemaVersion, 1);
   const payloads = inspectRelease(root, m.current, true);
-  const expected = plan(brief, config);
+  if (expectedBuild) assert(sameBuild(m.current.distribution, expectedBuild), 'unexpected build');
+  const expected = plan(brief, config, m.current.distribution);
   assert.equal(m.current.id, expected.id, 'stale release');
   assert.deepEqual(payloads, expected.files, 'views differ from source');
   if (m.previous !== null) {
@@ -179,13 +193,26 @@ export function verifyApi(root, brief, config) {
   }
   return m;
 }
-export function publishApi({ root, brief, config, previous = root, requirePrevious = false }) {
-  const { id, version, files } = plan(brief, config);
+export function publishApi({
+  root,
+  brief,
+  config,
+  previous = root,
+  requirePrevious = false,
+  distribution = { channel: 'preview' },
+}) {
+  const { id, version, files } = plan(brief, config, distribution);
   const file = join(previous, 'manifest.json');
   const prior = existsSync(file) ? json(file) : null;
   if (requirePrevious || existsSync(previous)) assert(prior?.schemaVersion === 1, 'previous v1 unavailable');
   if (prior) {
     inspectRelease(previous, prior.current, true);
+    if (stableBuild(distribution))
+      assert(
+        canAdvance(prior.current.distribution, distribution),
+        'release downgrade, preview promotion or tag moved',
+      );
+    assert(Number.isSafeInteger(prior.current.revision + 1), 'invalid revision');
     assert(Date.parse(version) >= Date.parse(prior.current.version), 'refusing to publish older data');
   }
   const same = prior?.current.id === id;
@@ -196,13 +223,13 @@ export function publishApi({ root, brief, config, previous = root, requirePrevio
     backup = join(stage, 'old');
   try {
     const path = 'releases/' + id + '/index.json';
-    const index = { schemaVersion: 1, releaseId: id, version, files: {} };
+    const index = { schemaVersion: 1, releaseId: id, version, distribution, files: {} };
     for (const [name, body] of Object.entries(files)) {
       const text = writeJson(join(next, dirname(path), name), body);
       index.files[name] = meta(text);
       writeJson(join(next, name), body);
     }
-    const current = { id, path, revision, version, ...meta(writeJson(join(next, path), index)) };
+    const current = { id, path, revision, version, distribution, ...meta(writeJson(join(next, path), index)) };
     if (rollback) {
       assert(releaseOK(rollback));
       const dir = dirname(rollback.path);

@@ -1,0 +1,27 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - name: Validate a private build against the published dataset
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/gh-pages
+          git archive FETCH_HEAD data charts api | tar -xf -
+          npm run api
+          npm run validate
+          node -e "require('node:assert/strict').equal(require('./api/v1/manifest.json').current.distribution.channel,'preview')"
