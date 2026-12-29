@@ -9,6 +9,7 @@ function render() {
     'app/style.css',
     'app/mark.svg',
     'app/client-v1.js',
+    'app/pack-v1.js',
     'app/contract-v1.js',
     'app/seed-v1.js',
   ];

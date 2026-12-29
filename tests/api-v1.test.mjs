@@ -364,3 +364,125 @@ test('corrupt cached revision does not block future refreshes', async (t) => {
   assert.equal(recovered.source, 'live');
   assert.equal(recovered.release.revision, release.current.revision);
 });
+
+function packReader(f, options = {}) {
+  const base = 'https://w-m-r.github.io/rankings-hub/api/v1/';
+  const calls = [];
+  const read = async (url) => {
+    calls.push(url);
+    return f.file(url.slice(base.length));
+  };
+  const binary = async (url) => {
+    calls.push(url);
+    const name = new URL(url).pathname.split('/').at(-1);
+    const m = JSON.parse(f.file('manifest.json'));
+    const release = [m.current, m.previous].find(
+      (x) =>
+        x && (url.includes(x.id) || url.includes(x.bundles.br.sha256) || url.includes(x.bundles.gz.sha256)),
+    );
+    const codec = name.endsWith('.br') || name.endsWith('br.bin') ? 'br' : 'gz';
+    return readFileSync(join(f.root, 'releases', release.id, 'bundle-v1.' + codec + '.bin'));
+  };
+  return { client: f.client({ base, read, binary, ...options }), calls, read, binary };
+}
+test('Brotli app reads only the Pages manifest and the pinned GitHub attachment', async (t) => {
+  const f = fixture(t);
+  f.brief.items[0].related = [f.brief.items[2].id];
+  f.brief.items[1].future = { unicode: '中文 🚀', list: [null, 2, 3] };
+  const m = f.build();
+  const { client, calls } = packReader(f);
+  const result = await client.refresh();
+  assert.equal(result.via, 'release-br');
+  assert.equal(calls.length, 2);
+  assert(calls[0].endsWith('/manifest.json'));
+  assert.equal(
+    calls[1],
+    'https://github.com/W-M-R/rankings-hub/releases/download/v1.0.0/rankings-' +
+      m.current.bundles.br.sha256 +
+      '.jsonl.br',
+  );
+  assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+  assert.equal((await client.refresh()).via, 'unchanged');
+  assert(calls.at(-1).endsWith('/latest.json'));
+  assert.equal(calls.length, 3);
+  f.brief.items[1].title = 'next day';
+  f.build();
+  assert.equal((await client.refresh()).db.items[1].title, 'next day');
+  assert.equal(calls.length, 6);
+});
+test('browser downloads one same-origin gzip bundle and restores every byte', async (t) => {
+  const f = fixture(t);
+  f.build();
+  const { client, calls } = packReader(f, { transport: 'pages', codec: 'gz' });
+  assert.equal((await client.refresh()).via, 'pages-gz');
+  assert(calls.every((url) => url.startsWith('https://w-m-r.github.io/rankings-hub/api/v1/')));
+  assert(calls.at(-1).endsWith('/bundle-v1.gz.bin'));
+  assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+  assert.equal(JSON.parse(f.store.value).index, f.file(JSON.parse(f.file('manifest.json')).current.path));
+});
+test('non-Node app adapters can request gzip assets instead of Brotli', async (t) => {
+  const f = fixture(t);
+  f.build();
+  const { client, calls } = packReader(f, { transport: 'release', codec: 'gz' });
+  assert.equal((await client.refresh()).via, 'release-gz');
+  assert(calls.at(-1).endsWith('.jsonl.gz'));
+});
+test('unavailable or corrupt packs recover via checked JSON, never cache bad bytes', async (t) => {
+  const f = fixture(t);
+  f.build();
+  for (const options of [
+    { binary: offline },
+    { binary: async () => new Uint8Array([1, 2, 3]) },
+    { inflate: () => new Uint8Array([9, 9]) },
+  ]) {
+    f.store.value = null;
+    const { client, calls } = packReader(f, options);
+    const r = await client.refresh();
+    assert.equal(r.via, 'json');
+    assert(calls.at(-1).endsWith('/snapshot.json'));
+    assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+  }
+  const before = f.store.value;
+  f.brief.items[0].title = 'bad next';
+  f.build();
+  const { read } = packReader(f);
+  const { client } = packReader(f, {
+    binary: offline,
+    read: (url) => (url.endsWith('/snapshot.json') ? 'truncated' : read(url)),
+  });
+  assert.equal((await client.refresh()).source, 'cache');
+  assert.equal(f.store.value, before);
+});
+test('invalid checksum blocks decompression and invalid hint cannot authorize a new cached release', async (t) => {
+  const f = fixture(t);
+  f.build();
+  let inflated = false;
+  const { binary, read } = packReader(f);
+  const { client } = packReader(f, {
+    binary: async (url) => {
+      const bytes = await binary(url);
+      bytes[0] ^= 1;
+      return bytes;
+    },
+    inflate: () => {
+      inflated = true;
+      throw Error('invalid');
+    },
+    read: (url) => (url.endsWith('latest.json') ? '{"id":"bad","revision":9999}' : read(url)),
+  });
+  assert.equal((await client.refresh()).via, 'json');
+  const before = f.store.value;
+  assert.equal((await client.refresh()).via, 'unchanged');
+  assert(!inflated);
+  assert.equal(f.store.value, before);
+});
+test('bundle backup and stale hint corruption block publication', (t) => {
+  const f = fixture(t);
+  const m = f.build();
+  const tip = join(f.root, 'latest.json');
+  writeFileSync(tip, '{}');
+  assert.throws(() => verifyApi(f.root, f.brief, f.config), /stale refresh/);
+  f.build();
+  writeFileSync(join(f.root, 'releases', m.current.id, 'bundle-v1.br.bin'), 'corrupt');
+  assert.throws(f.build, /corrupt br/);
+});

@@ -14,7 +14,28 @@
 - SDK 默认只接受 stable。缓存按通道和接口地址分开。仅本机开发时可传 `allowPreview: true`。浏览器优先用 Web Locks 串行提交，移动端多进程共享存储时可提供 `lock(name, task)` 实现互斥。
 - 新客户端会重新建立独立缓存，首次使用稳定版时需联网。原有收藏和关注继续保留。接入稳定版前的首批历史数据缺少发布标签，新客户端不会加载该批次。
 
-## 接入流程
+## 低流量同步（v1.0.1 起）
+
+[下载客户端 SDK](https://github.com/W-M-R/rankings-hub/releases/tag/v1.0.1) 后把四个模块一起打包，接口地址沿用 v1。旧版读取器可继续按下文的 JSON 流程工作。
+
+| 状态 | 请求 |
+| --- | --- |
+| 本机已有完整缓存 | 先读 [latest.json](https://w-m-r.github.io/rankings-hub/api/v1/latest.json)。若 `revision` 和 `id` 都匹配，直接读取本地数据 |
+| 首次使用或数据变动 | 读 `manifest.json`，检查正式版信息，再下载清单指定的一份压缩包 |
+| 独立 App | 从当前 GitHub Release 下载 Brotli 或 gzip 包。每个客户端只下载一种 |
+| 浏览器 | 直接下载 Pages 同域的 gzip 包，避免 GitHub 附件的跨域限制 |
+| 缺少压缩包或解压失败 | 自动尝试原始 v1 JSON 并验证。若也失败，保留已有缓存 |
+
+`latest.json` 只用于跳过重复下载，不能单独触发写入。SDK 返回的 `via` 区分 `unchanged`、`release-br`、`release-gz`、`pages-gz`、`pages-br` 和 `json`。传入自定义 `read` 时还需提供 `binary(url, timeoutMs, expectedBytes)` 返回原始 Uint8Array，否则继续走 JSON。Node.js 22 使用内置 Brotli。React Native 等无浏览器跨域限制的环境可显式传入 `transport: 'release'`、`codec: 'br'` 与 `inflate(bytes, codec, maxPlainBytes)`。解压函数返回 UTF-8 字节数组。无 Brotli 时可选择 `codec: 'gz'`，缺少 DecompressionStream 时也需提供解压函数。默认只对本仓库的官方接口启用 Release 地址。
+
+### 压缩包格式
+
+- 检查 `current.bundles.format === 1`。选取 `br` 或 `gz` 对应的 `bytes` 和 `sha256`。附件地址为 `https://github.com/W-M-R/rankings-hub/releases/download/<distribution.tag>/rankings-<sha256>.jsonl.<br或gz>`。Pages 备用文件位于批次索引同目录的 `bundle-v1.<br或gz>.bin`。
+- 先校验压缩字节数和 SHA-256。压缩包最大 8 MiB，解压上限 24 MiB。解压后是两行 UTF-8 JSON，第一行是原始索引，第二行是压缩字段后的快照。只在第一个 LF 处分隔。
+- `items` 存为 `[shapes, layout, columns]`。按 layout 的顺序找到该行的字段列表，每个字段从对应列依次取出下一个值。空的 id 使用 `group + '-' + key` 还原，related 是从 0 开始的行号列表，全部行构造完成后换回 id。其余数据原样保留。[还原代码](app/pack-v1.js) 保持 JSON 字段顺序供索引复核。
+- 构建任务逐字节复核两种格式。上传步骤只追加新附件，先验证公开下载地址，再发布清单。重复构建复用相同内容的附件。每个新批次通常追加两个文件，应在接近单个 Release 的附件数量限制前发布下一个稳定版本。不要删除线上清单仍引用的文件。
+
+## 原始 JSON 接入流程
 
 1. 打开应用时先显示本机上次验证成功的内容。没有缓存时可使用随包发布的[带日期示例](app/seed-v1.js)，明确标注来源。
 2. 请求 `manifest.json`，确认 `schemaVersion === 1`。先检查 `current.distribution` 的正式标签和提交号，拒绝版本下降及同一标签更换提交。再比较 `current.revision` 和 `current.id`。版本相同就复用缓存，旧清单不覆盖本机较新内容。
@@ -24,7 +45,7 @@
 
 ### JavaScript 参考实现
 
-将 [client-v1.js](app/client-v1.js)、[contract-v1.js](app/contract-v1.js) 和 [seed-v1.js](app/seed-v1.js) 随客户端打包。网站的 [main.js](app/main.js) 已经使用同一读取流程。
+将 [client-v1.js](app/client-v1.js)、[contract-v1.js](app/contract-v1.js)、[pack-v1.js](app/pack-v1.js) 和 [seed-v1.js](app/seed-v1.js) 随客户端打包。网站的 [main.js](app/main.js) 已经使用同一读取流程。
 
 ```js
 import { createClient } from './app/client-v1.js';

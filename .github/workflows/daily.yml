@@ -145,6 +145,12 @@ jobs:
       - name: Validate source data, site, releases and old clients
         run: npm run validate
 
+      - name: Upload and verify compressed data on the pinned release
+        if: env.RELEASE_TAG != 'v1.0.0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/publish-packs.mjs
+
       - name: Commit only daily state and README to main
         if: env.REUSE != 'true'
         run: |

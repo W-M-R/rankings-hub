@@ -16,6 +16,7 @@ import {
   isUrl,
   older,
 } from '../../app/contract-v1.js';
+import { makePacks, verifyPacks } from './packs.mjs';
 import { releaseOK } from '../../app/client-v1.js';
 const read = (p) => readFileSync(p, 'utf8');
 const json = (p) => JSON.parse(read(p));
@@ -176,13 +177,20 @@ function inspectRelease(root, r, aliases = false) {
     payloads[path] = JSON.parse(text);
     header(payloads[path]);
   }
+  if (r.bundles) verifyPacks(join(root, dirname(r.path)), r.bundles);
   validateSnapshot(payloads['snapshot.json']);
   return payloads;
 }
 export function verifyApi(root, brief, config, expectedBuild) {
   const m = json(join(root, 'manifest.json'));
   assert.equal(m.schemaVersion, 1);
+  assert.deepEqual(
+    json(join(root, 'latest.json')),
+    { revision: m.current.revision, id: m.current.id },
+    'stale refresh hint',
+  );
   const payloads = inspectRelease(root, m.current, true);
+  assert.equal(m.current.bundles?.format, 1, 'missing packed snapshot');
   if (expectedBuild) assert(sameBuild(m.current.distribution, expectedBuild), 'unexpected build');
   const expected = plan(brief, config, m.current.distribution);
   assert.equal(m.current.id, expected.id, 'stale release');
@@ -229,12 +237,24 @@ export function publishApi({
       index.files[name] = meta(text);
       writeJson(join(next, name), body);
     }
-    const current = { id, path, revision, version, distribution, ...meta(writeJson(join(next, path), index)) };
+    const indexText = writeJson(join(next, path), index);
+    const dir = join(next, dirname(path));
+    let bundles;
+    if (same && prior.current.bundles) {
+      // Preserve already published bytes across changes to the system compression library.
+      bundles = prior.current.bundles;
+      for (const codec of ['br', 'gz']) {
+        const name = 'bundle-v1.' + codec + '.bin';
+        cpSync(join(previous, dirname(path), name), join(dir, name));
+      }
+    } else bundles = makePacks(dir, indexText, files['snapshot.json']);
+    const current = { id, path, revision, version, distribution, ...meta(indexText), bundles };
     if (rollback) {
       assert(releaseOK(rollback));
       const dir = dirname(rollback.path);
       cpSync(join(previous, dir), join(next, dir), { recursive: true });
     }
+    writeJson(join(next, 'latest.json'), { revision: current.revision, id: current.id });
     writeJson(join(next, 'manifest.json'), { schemaVersion: 1, current, previous: rollback }, true);
     const verified = verifyApi(next, brief, config);
     if (existsSync(root)) renameSync(root, backup);

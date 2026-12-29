@@ -1,5 +1,6 @@
 // Browser and JS app reference reader. No Node APIs or DOM dependencies.
 import { appVersion, decodeV1, isVersion, stableBuild, sameBuild, canAdvance } from './contract-v1.js';
+import { assetName, fetchBytes, preferredCodec, inflatePack, readPack } from './pack-v1.js';
 const prefix = 'rankings-hub/api/v1';
 function withLock(name, task) {
   return globalThis.navigator?.locks?.request ? navigator.locks.request(name, task) : task();
@@ -35,6 +36,10 @@ export function createClient({
   seed,
   version = appVersion,
   read = request,
+  binary = read === request ? fetchBytes : null,
+  codec = preferredCodec,
+  inflate = inflatePack,
+  transport = 'auto',
   digest = sha256,
   timeout = 8000,
   allowPreview = false,
@@ -98,15 +103,48 @@ export function createClient({
     await loadNewer();
     return last || (seed ? { ...decodeV1(seed, version), source: 'seed' } : null);
   }
-  async function download(release) {
-    if (!accepts(release)) throw Error('channel');
+  const useReleases =
+    transport === 'release' ||
+    (transport === 'auto' &&
+      (globalThis.process?.versions?.node || globalThis.navigator?.product === 'ReactNative'));
+  async function fetchSnapshot(release) {
     const url = new URL(release.path, root);
+    const checksum = await metadataDigest(release);
+    async function verify(parts, via) {
+      const packet = { origin: root.href, release, checksum, ...parts };
+      return { packet, decoded: await unpack(packet), via };
+    }
+    if (transport !== 'json' && binary && release.bundles?.format === 1 && ['br', 'gz'].includes(codec)) {
+      const meta = release.bundles[codec];
+      const github =
+        useReleases &&
+        stableBuild(release.distribution) &&
+        root.href === 'https://w-m-r.github.io/rankings-hub/api/v1/';
+      try {
+        // Only the fixed official origin may use the repository mirror. Never fetch an arbitrary URL from a manifest.
+        const href = github
+          ? 'https://github.com/W-M-R/rankings-hub/releases/download/' +
+            release.distribution.tag +
+            '/' +
+            assetName(meta, codec)
+          : new URL('bundle-v1.' + codec + '.bin', url).href;
+        const parts = await readPack({ url: href, codec, meta, binary, inflate, timeout, digest });
+        return await verify(parts, (github ? 'release-' : 'pages-') + codec);
+      } catch (e) {
+        if (e.message === 'upgrade' || e.message === 'schema') throw e;
+        // A blocked mirror, unsupported decoder or bad bundle must not poison the cache.
+        // Recover through the independently authenticated v1 JSON files.
+      }
+    }
     const index = await read(url.href, timeout);
     const listing = await checked(index, release, release);
     if (!listing.files?.['snapshot.json']) throw Error('index');
     const body = await read(new URL('snapshot.json', url).href, timeout);
-    const packet = { origin: root.href, release, checksum: await metadataDigest(release), index, body };
-    const decoded = await unpack(packet);
+    return verify({ index, body }, 'json');
+  }
+  async function download(release) {
+    if (!accepts(release)) throw Error('channel');
+    const { packet, decoded, via } = await fetchSnapshot(release);
     if (decoded.degraded) {
       if (last) throw Error('degraded');
       return { ...decoded, source: 'partial', reason: 'degraded' };
@@ -123,19 +161,30 @@ export function createClient({
         /* keep the in-memory result */
       }
       last = { ...decoded, persisted, source: 'cache' };
-      return { ...last, source: 'live' };
+      return { ...last, source: 'live', via };
     });
   }
   async function sync() {
     const fallback = await restore();
     try {
+      if (last?.release.bundles?.format === 1 && binary && transport !== 'json') {
+        try {
+          const tip = JSON.parse(await read(new URL('latest.json', root).href, timeout));
+          // This hint can skip a request, but can never authorize a download or cache write.
+          if (tip?.revision === last.release.revision && tip.id === last.release.id)
+            return { ...last, source: 'live', via: 'unchanged' };
+        } catch {
+          /* older deployments may not have a hint */
+        }
+      }
       const manifest = JSON.parse(await read(new URL('manifest.json', root).href, timeout));
       if (manifest?.schemaVersion !== 1) throw Error('schema');
       const { current, previous } = manifest;
       if (!releaseOK(current)) throw Error('manifest');
       if (!accepts(current)) throw Error('channel');
       compare(last?.release, current);
-      if (last && current.revision === last.release.revision) return { ...last, source: 'live' };
+      if (last && current.revision === last.release.revision)
+        return { ...last, source: 'live', via: 'unchanged' };
       try {
         return await download(current);
       } catch (e) {
