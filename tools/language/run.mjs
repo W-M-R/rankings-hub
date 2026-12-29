@@ -1,12 +1,12 @@
 // CPU-only, bounded, and isolated from credentials. Only curated public fields enter the models.
-import { env, pipeline } from '@huggingface/transformers';
+import { encodeCached } from './vector-cache.mjs';
 import { join } from 'node:path';
 import { ROOT, writeJson, readJson } from '../lib/util.mjs';
 import { unique } from '../lib/radar-utils.mjs';
 
 const { rows, ids } = readJson(join(ROOT, 'raw/lang-in.json'));
 const settings = { dtype: 'q8', session_options: { intraOpNumThreads: 2, interOpNumThreads: 1 } };
-env.cacheDir = join(ROOT, 'raw/model-cache');
+const directory = join(ROOT, 'raw/model-cache');
 const result = { nearby: {}, topics: {} };
 const store = () => writeJson(join(ROOT, 'raw/lang-out.json'), result);
 const order = unique(
@@ -29,17 +29,21 @@ const prompts = {
   娱乐与内容: '影视短剧、听音乐和音视频播放器',
   'AI 模型': '训练人工智能模型、大语言模型推理和评测',
 };
-const embed = await pipeline('feature-extraction', 'Xenova/paraphrase-multilingual-MiniLM-L12-v2', {
-  ...settings,
-  revision: '2c4055b12046f11709e9df2c122e59ffbdc2f900',
-});
+const revision = '2c4055b12046f11709e9df2c122e59ffbdc2f900';
 async function encode(inputs) {
+  const { env, pipeline } = await import('@huggingface/transformers');
+  env.cacheDir = directory;
+  const embed = await pipeline('feature-extraction', 'Xenova/paraphrase-multilingual-MiniLM-L12-v2', {
+    ...settings,
+    revision,
+  });
   const vectors = [];
   for (let start = 0; start < inputs.length; start += 12) {
     const batch = inputs.slice(start, start + 12);
     const out = await embed(batch, { pooling: 'mean', normalize: true });
     vectors.push(...out.tolist());
   }
+  await embed.dispose();
   return vectors;
 }
 function dot(a, b) {
@@ -47,8 +51,19 @@ function dot(a, b) {
   for (let k = 0; k < a.length; k++) score += a[k] * b[k];
   return score;
 }
-const topics = await encode(Object.values(prompts));
-const vectors = await encode(order.map((x) => (x.title + ' ' + x.description).slice(0, 180)));
+const inputs = [
+  ...Object.values(prompts),
+  ...order.map((x) => (x.title + ' ' + x.description).slice(0, 180)),
+];
+const { vectors: all, computed } = await encodeCached({
+  inputs,
+  directory,
+  version: revision + '/q8/mean/normalized/v1',
+  infer: encode,
+});
+console.log('Embedded', computed, 'of', inputs.length, 'texts');
+const topics = all.slice(0, Object.keys(prompts).length);
+const vectors = all.slice(topics.length);
 for (let i = 0; i < order.length; i++) {
   const scores = [];
   for (let j = 0; j < order.length; j++) {
@@ -67,7 +82,6 @@ for (let i = 0; i < order.length; i++) {
   if (best[1] >= 0.46) result.topics[order[i].key] = best[0];
 }
 store();
-await embed.dispose();
 console.log(
   'Language models:',
   Object.keys(result.nearby).length,

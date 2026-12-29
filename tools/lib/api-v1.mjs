@@ -16,18 +16,20 @@ import {
   isUrl,
   older,
 } from '../../app/contract-v1.js';
-import { makePacks, verifyPacks } from './packs.mjs';
+import { makePacks, verifyPacks, makeDelta, verifyDelta, deltaName } from './packs.mjs';
 import { releaseOK } from '../../app/client-v1.js';
 const read = (p) => readFileSync(p, 'utf8');
 const json = (p) => JSON.parse(read(p));
 const meta = (text) => ({ bytes: byteLength(text), sha256: sha(text) });
-const coreGroups = 'early steady cross revival gap geo paid pain alt ai new dev free money design trends'.split(
-  ' ',
-);
+const coreGroups =
+  'early steady cross revival gap geo paid pain alt ai new dev free money design trends'.split(' ');
 const codes = new Intl.DisplayNames(['zh-Hans'], { type: 'region' });
 function regionNames(brief) {
   const codesUsed = new Set(
-    [...Object.values(brief.markets || {}).flat(), ...brief.items.flatMap((x) => [x.cc, ...(x.markets || [])])]
+    [
+      ...Object.values(brief.markets || {}).flat(),
+      ...brief.items.flatMap((x) => [x.cc, ...(x.markets || [])]),
+    ]
       .filter(Boolean)
       .map((c) => c.toUpperCase()),
   );
@@ -195,9 +197,12 @@ export function verifyApi(root, brief, config, expectedBuild) {
   const expected = plan(brief, config, m.current.distribution);
   assert.equal(m.current.id, expected.id, 'stale release');
   assert.deepEqual(payloads, expected.files, 'views differ from source');
+  if (m.current.delta) assert(m.previous, 'delta requires a base');
   if (m.previous !== null) {
     assert(m.previous.revision < m.current.revision && m.previous.id !== m.current.id, 'invalid rollback');
-    inspectRelease(root, m.previous);
+    const old = inspectRelease(root, m.previous);
+    if (m.current.delta)
+      verifyDelta(join(root, dirname(m.current.path)), m.current.delta, old['snapshot.json']);
   }
   return m;
 }
@@ -251,8 +256,24 @@ export function publishApi({
     const current = { id, path, revision, version, distribution, ...meta(indexText), bundles };
     if (rollback) {
       assert(releaseOK(rollback));
-      const dir = dirname(rollback.path);
-      cpSync(join(previous, dir), join(next, dir), { recursive: true });
+      const older = dirname(rollback.path);
+      cpSync(join(previous, older), join(next, older), { recursive: true });
+      if (same && prior.current.delta) {
+        current.delta = prior.current.delta;
+        for (const codec of ['br', 'gz']) {
+          const name = deltaName(rollback.id, codec);
+          cpSync(join(previous, dirname(path), name), join(dir, name));
+        }
+      } else if (!same) {
+        const delta = makeDelta(
+          dir,
+          indexText,
+          files['snapshot.json'],
+          json(join(next, older, 'snapshot.json')),
+          bundles,
+        );
+        if (delta) current.delta = delta;
+      }
     }
     writeJson(join(next, 'latest.json'), { revision: current.revision, id: current.id });
     writeJson(join(next, 'manifest.json'), { schemaVersion: 1, current, previous: rollback }, true);

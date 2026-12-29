@@ -1209,7 +1209,7 @@ async function refresh() {
   clearTimeout(retryTimer);
   lastCheck = Date.now();
   try {
-    const result = await client.refresh();
+    const result = navigator.onLine === false ? await client.restore() : await client.refresh();
     present(result);
     if (result.source === 'live') failures = 0;
     else if (!['schema', 'upgrade'].includes(result.reason)) scheduleRetry();

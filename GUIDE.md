@@ -31,7 +31,7 @@ iOS 使用免费综合榜与所采分类榜中的最好名次，两者可能切�
 
 ## 下载与缓存
 
-新版客户端先检查 [更新标记](https://rankings-hub.starexplorer.top/api/v1/latest.json)。有更新时，从同一批数据中下载一份压缩包。校验失败保留本机缓存。具体见 [接口与压缩格式](API.md)。
+新版客户端先检查 [更新标记](https://rankings-hub.starexplorer.top/api/v1/latest.json)。浏览器可缓存更新标记 15 分钟。已有上一批数据时优先下载增量包，在设备上解压和合并。若跳过多次更新或无法使用增量包，则下载完整包。校验失败保留本机缓存。具体见 [接口与压缩格式](API.md)。
 
 旧站和新站分别保存本机偏好。要迁移收藏、关注、隐藏列表、关键词和栏目设置，请在[旧站](https://w-m-r.github.io/rankings-hub/)的“偏好与订阅”导出备份，在新站同一位置导入。导入会合并已有项目，重复项目保留本机记录。请保管好含个人偏好的 JSON 文件。RSS 用户请换用本页顶部的新地址。
 
@@ -78,7 +78,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 ### 可选模型
 
-默认工作流用 CPU 运行固定版本的 [多语言 MiniLM](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) 做主题分类与相似度匹配。模型缓存在 raw/model-cache，模型文件与向量不发布。相似度只用于推荐，不能证明两个项目相同。工作进程超时或依赖不可用时，回退到关键词关联与基于指标的解读。设置 `RADAR_LOCAL=0` 可跳过。
+默认工作流用 CPU 运行固定版本的 [多语言 MiniLM](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) 做主题分类与相似度匹配。模型缓存在 raw/model-cache。每天只保留本轮需要的向量，重复文本复用计算结果。模型文件与向量不发布。相似度只用于推荐，不能证明两个项目相同。工作进程超时或依赖不可用时，回退到关键词关联与基于指标的解读。设置 `RADAR_LOCAL=0` 可跳过。
 
 主站默认关闭生成式摘要，不需要付费模型密钥。以下 Actions 选项只适用于手动或恢复的 GitHub 采集。需要时将兼容 Chat Completions 的 HTTPS 地址和密钥分别存入 Actions Secrets 的 `RADAR_AI_URL`、`RADAR_AI_TOKEN`，模型名存入 Actions Variables 的 `RADAR_AI_MODEL`。仅发送入选的公开标题、短描述和指标，结果会公开。服务不可用时保留原始内容与本地导读。
 

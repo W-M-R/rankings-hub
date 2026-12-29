@@ -486,3 +486,134 @@ test('bundle backup and stale hint corruption block publication', (t) => {
   writeFileSync(join(f.root, 'releases', m.current.id, 'bundle-v1.br.bin'), 'corrupt');
   assert.throws(f.build, /corrupt br/);
 });
+
+function deltaReader(t, { codec = 'gz', httpBrotli = false, corrupt = false } = {}) {
+  const f = fixture(t);
+  // Stable, distinct strings make this fixture large enough for a useful patch.
+  for (let i = 0; i < 92; i++) {
+    f.brief.items.push({
+      ...f.brief.items[0],
+      id: 'early-key' + i,
+      key: 'key' + i,
+      title: '项目' + i,
+      summary: Array.from({ length: 32 }, (_, j) =>
+        String.fromCodePoint(0x4e00 + ((i * 997 + j * 199) % 16000)),
+      ).join(''),
+    });
+  }
+  const calls = [];
+  const binary = async (url) => {
+    const name = new URL(url).pathname.slice('/api/v1/'.length);
+    calls.push(name);
+    if (corrupt && name.includes('/delta-')) return new Uint8Array([1, 2]);
+    const path = join(f.root, name.replace(/\.http$/, '.bin'));
+    const data = readFileSync(path);
+    if (name.endsWith('.http')) {
+      const { brotliDecompressSync } = await import('node:zlib');
+      return brotliDecompressSync(data);
+    }
+    return data;
+  };
+  const create = () => f.client({ binary, codec, httpBrotli });
+  return { ...f, create, calls };
+}
+
+for (const codec of ['br', 'gz']) {
+  test(
+    'verified ' +
+      codec +
+      ' delta preserves original bytes and handles insertion, deletion, reordering and references',
+    async (t) => {
+      const f = deltaReader(t, { codec });
+      f.brief.items[4].note = '可删除的扩展';
+      const first = f.build();
+      const cold = await f.create().refresh();
+      assert.equal(cold.via, 'pages-' + codec);
+      const rows = f.brief.items;
+      rows[0].title = '更新 🚀';
+      rows[0].related = [rows[5].id];
+      rows[1].related = [rows[2].id];
+      rows.splice(11, 1);
+      delete rows[4].note;
+      rows[6].newOptional = { list: [1, 2, null] };
+      rows.push({ ...rows[7], id: 'early-other', key: 'other', related: [rows[5].id] });
+      rows.reverse();
+      const second = f.build();
+      assert.equal(second.current.delta.from, first.current.id);
+      assert.deepEqual(f.build(), second);
+      const fresh = await f.create().refresh();
+      assert.equal(fresh.via, 'delta-' + codec);
+      assert.equal(f.calls.length, 2);
+      assert(f.calls[1].endsWith('/delta-v1-' + first.current.id + '.' + codec + '.bin'));
+      assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+      assert.equal((await f.create().refresh()).via, 'unchanged');
+      assert.equal((await f.create().restore()).db.items.length, rows.length);
+      assert.equal(f.calls.length, 2);
+      writeFileSync(join(f.root, f.calls[1]), 'broken');
+      assert.throws(() => verifyApi(f.root, f.brief, f.config));
+    },
+  );
+}
+test('invalid deltas fall back to the full pack and never replace the cache with partial data', async (t) => {
+  const f = deltaReader(t, { corrupt: true });
+  f.build();
+  await f.create().refresh();
+  f.brief.items[0].title = 'Changed';
+  f.build();
+  const next = await f.create().refresh();
+  assert.equal(next.via, 'pages-gz');
+  assert(f.calls[1].includes('/delta-'));
+  assert(f.calls[2].endsWith('/bundle-v1.gz.bin'));
+  assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+});
+test('skipped generations download a full pack and never apply an unrelated delta', async (t) => {
+  const f = deltaReader(t);
+  f.build();
+  await f.create().refresh();
+  f.brief.items[0].title = 'b';
+  f.build();
+  f.brief.items[0].title = 'c';
+  f.build();
+  const result = await f.create().refresh();
+  assert.equal(result.via, 'pages-gz');
+  assert.equal(result.db.items[0].title, 'c');
+  assert(!f.calls.some((x) => x.includes('delta-')));
+});
+test('HTTP decoded Brotli is authenticated before cache writes, including differential updates', async (t) => {
+  const f = deltaReader(t, { httpBrotli: true });
+  const saved = process.env.HUB_HTTP_BR;
+  try {
+    process.env.HUB_HTTP_BR = '1';
+    f.build();
+    assert.equal((await f.create().refresh()).via, 'pages-http-br');
+    f.brief.items[0].title = 'new';
+    f.build();
+    assert.equal((await f.create().refresh()).via, 'delta-http-br');
+    assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+    assert(f.calls.every((k) => k.endsWith('.br.http')));
+    f.store.value = null;
+    const client = f.client({
+      httpBrotli: true,
+      codec: 'gz',
+      binary: async (url) => {
+        if (url.endsWith('.http')) return new Uint8Array(100);
+        return readFileSync(join(f.root, new URL(url).pathname.slice('/api/v1/'.length)));
+      },
+    });
+    assert.equal((await client.refresh()).via, 'pages-gz');
+  } finally {
+    if (saved === undefined) delete process.env.HUB_HTTP_BR;
+    else process.env.HUB_HTTP_BR = saved;
+  }
+});
+
+test('daily archive changes reuse unchanged days even when the item table stays identical', async (t) => {
+  const f = deltaReader(t);
+  f.brief.archive = [{ day: '2024-01-01', items: [f.brief.items[0]] }];
+  f.build();
+  await f.create().refresh();
+  f.brief.archive.unshift({ day: '2024-01-02', items: [f.brief.items[2]] });
+  f.build();
+  assert.equal((await f.create().refresh()).via, 'delta-gz');
+  assert.equal(JSON.parse(f.store.value).body, f.file('snapshot.json'));
+});

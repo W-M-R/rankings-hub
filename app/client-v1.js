@@ -23,7 +23,10 @@ async function request(url, timeout) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeout);
   try {
-    const response = await fetch(url, { cache: 'no-cache', signal: controller.signal });
+    const response = await fetch(url, {
+      cache: url.endsWith('/latest.json') ? 'default' : 'no-cache',
+      signal: controller.signal,
+    });
     if (!response.ok) throw Error('http ' + response.status);
     return await response.text();
   } finally {
@@ -38,6 +41,7 @@ export function createClient({
   read = request,
   binary = read === request ? fetchBytes : null,
   codec = preferredCodec,
+  httpBrotli = binary === fetchBytes && typeof window !== 'undefined' && globalThis.isSecureContext,
   inflate = inflatePack,
   transport = 'auto',
   digest = sha256,
@@ -84,7 +88,8 @@ export function createClient({
     const data = await checked(body, listing.files?.['snapshot.json'], release);
     return { ...decodeV1(data, version), release };
   }
-  let last = null,
+  let rawBody = null,
+    last = null,
     pending = null;
   async function loadNewer() {
     try {
@@ -94,7 +99,10 @@ export function createClient({
       if (packet.checksum !== (await metadataDigest(packet.release))) return;
       const loaded = await unpack(packet);
       compare(last?.release, loaded.release);
-      if (!loaded.degraded) last = { ...loaded, source: 'cache' };
+      if (!loaded.degraded) {
+        rawBody = packet.body;
+        last = { ...loaded, source: 'cache' };
+      }
     } catch {
       // Only fully verified packets from this feed can replace the in-memory copy.
     }
@@ -115,21 +123,57 @@ export function createClient({
       return { packet, decoded: await unpack(packet), via };
     }
     if (transport !== 'json' && binary && release.bundles?.format === 1 && ['br', 'gz'].includes(codec)) {
-      const meta = release.bundles[codec];
+      // Deltas are optional, and can only refer to our verified immediate predecessor.
+      // The decoded v1 JSON is checked by the same verifier as a fresh download.
+      async function fromSite(meta, name, base) {
+        const prefix = base ? 'delta-' : 'pages-';
+        const args = { binary, inflate, timeout, digest, base };
+        if (httpBrotli && meta.httpBr) {
+          try {
+            // Browser fetch decodes Content-Encoding before exposing the response stream.
+            const href = new URL(name + '.br.http', url).href;
+            const parts = await readPack({ ...args, url: href, codec: 'http', meta: meta.httpBr });
+            return await verify(parts, prefix + 'http-br');
+          } catch (error) {
+            if (error.message === 'upgrade' || error.message === 'schema') throw error;
+          }
+        }
+        const href = new URL(name + '.' + codec + '.bin', url).href;
+        const parts = await readPack({ ...args, url: href, codec, meta: meta[codec] });
+        return verify(parts, prefix + codec);
+      }
       const github =
         useReleases &&
         stableBuild(release.distribution) &&
         root.href === 'https://w-m-r.github.io/rankings-hub/api/v1/';
+      const delta = release.delta;
+      if (
+        !github &&
+        rawBody &&
+        last &&
+        delta?.format === 1 &&
+        delta.from === last.release.id &&
+        release.revision > last.release.revision &&
+        delta[codec]?.bytes < release.bundles[codec]?.bytes
+      ) {
+        try {
+          return await fromSite(delta, 'delta-v1-' + last.release.id, JSON.parse(rawBody));
+        } catch (error) {
+          if (error.message === 'upgrade' || error.message === 'schema') throw error;
+          // Missing or invalid delta: recover with a complete, independent pack.
+        }
+      }
+      const meta = release.bundles[codec];
       try {
         // Only the fixed official origin may use the repository mirror. Never fetch an arbitrary URL from a manifest.
-        const href = github
-          ? 'https://github.com/W-M-R/rankings-hub/releases/download/' +
-            release.distribution.tag +
-            '/' +
-            assetName(meta, codec)
-          : new URL('bundle-v1.' + codec + '.bin', url).href;
+        if (!github) return await fromSite(release.bundles, 'bundle-v1');
+        const href =
+          'https://github.com/W-M-R/rankings-hub/releases/download/' +
+          release.distribution.tag +
+          '/' +
+          assetName(meta, codec);
         const parts = await readPack({ url: href, codec, meta, binary, inflate, timeout, digest });
-        return await verify(parts, (github ? 'release-' : 'pages-') + codec);
+        return await verify(parts, 'release-' + codec);
       } catch (e) {
         if (e.message === 'upgrade' || e.message === 'schema') throw e;
         // A blocked mirror, unsupported decoder or bad bundle must not poison the cache.
@@ -160,6 +204,7 @@ export function createClient({
       } catch {
         /* keep the in-memory result */
       }
+      rawBody = packet.body;
       last = { ...decoded, persisted, source: 'cache' };
       return { ...last, source: 'live', via };
     });

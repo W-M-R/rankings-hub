@@ -2,7 +2,7 @@
   "name": "rankings-hub",
   "private": false,
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Daily discovery feed: rising / new / under-the-radar apps and GitHub repositories.",
   "scripts": {
     "collect": "node tools/collect.mjs",

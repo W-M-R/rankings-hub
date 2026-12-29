@@ -16,17 +16,26 @@
 
 ## 低流量同步（v1.0.1 起）
 
-[下载客户端 SDK](https://github.com/W-M-R/rankings-hub/releases/tag/v1.0.1) 后把四个模块一起打包，接口地址沿用 v1。旧版读取器可继续按下文的 JSON 流程工作。
+[下载客户端 SDK](https://github.com/W-M-R/rankings-hub/releases/tag/v1.0.4) 后把四个模块一起打包，接口地址沿用 v1。旧版读取器可继续按下文的 JSON 流程工作。
 
 | 状态 | 请求 |
 | --- | --- |
 | 本机已有完整缓存 | 先读 [latest.json](https://rankings-hub.starexplorer.top/api/v1/latest.json)。若 `revision` 和 `id` 都匹配，直接读取本地数据 |
-| 首次使用或数据变动 | 读 `manifest.json`，检查正式版信息，再下载清单指定的一份压缩包 |
+| 首次使用或数据变动 | 读 `manifest.json`，检查正式版信息，按缓存版本选择增量或完整包 |
 | 独立 App | 从主站批次目录下载 Brotli 或 gzip 包。每次只取一种 |
-| 浏览器 | 从主站同域下载 gzip 包，支持离线读取 |
-| 缺少压缩包或解压失败 | 自动尝试原始 v1 JSON 并验证。若也失败，保留已有缓存 |
+| 浏览器 | 主站优先使用 HTTP Brotli 自动解压，其次为 gzip 包，支持离线读取 |
+| 缺包、解压或校验失败 | 增量失败则下载完整包。完整包失败再验证原始 JSON。全部失败时保留已有缓存 |
 
 `latest.json` 只用于跳过重复下载。保留 SDK 默认的 `transport` 即可。主站的 `via` 返回 `pages-br` 或 `pages-gz` 代表从当前域名获取压缩包，`unchanged` 代表命中本地缓存，`json` 代表使用原始 JSON。传入自定义 `read` 时还需提供 `binary(url, timeoutMs, expectedBytes)` 返回原始 Uint8Array，否则走 JSON。Node.js 22 使用内置 Brotli。移动端可指定 `codec` 为 `br` 或 `gz`，并提供 `inflate(bytes, codec, maxPlainBytes)` 返回 UTF-8 字节数组。
+
+### 增量同步（v1.0.4 起）
+
+主站的 `latest.json` 允许浏览器缓存 15 分钟。正常联网时，重复打开页面可以直接命中缓存，新发布内容可能晚一个缓存周期才被发现。清单每次重新验证，带内容 ID 的不可变文件可长期缓存。
+
+1. 使用 [客户端](app/client-v1.js) 和 [解包模块](app/pack-v1.js) 时自动选包。已校验缓存批次的 ID 必须等于 `current.delta.from`，且增量格式为 1。跨过一批、首次启动或增量节省不足时，直接取完整包。旧版客户端可忽略 `delta`。
+2. 原始增量包与完整包位于同一个批次目录，名称为 `delta-v1-<from>.br.bin` 或 `delta-v1-<from>.gz.bin`。先核对 `delta.br` 或 `delta.gz` 的字节数和摘要，再在客户端限量解压。`via` 为 `delta-br`、`delta-gz` 或 `delta-http-br` 时表示增量命中。
+3. 增量包第一行是新索引。第二行的 `fields` 记录顶层键顺序，`changed` 只含变更字段。未变的内容复用已验证的原始快照，往期日报可用旧数组下标引用。条目表包含字段组合及复用标记、行布局、变化列和旧行下标，新增行用 −1。必须按新顺序还原，不能在已经筛选、排序或裁剪的数据上打补丁。
+4. 主站声明 `httpBr` 时，浏览器可使用同目录的 `.br.http` 地址。浏览器处理 HTTP 内容编码，SDK 限制输出大小并核对 `httpBr` 中的解压后字节数和摘要，完整包返回 `pages-http-br`。任何路径最终都要校验新索引和完整快照的原始字节、版本及引用，成功后才整体替换缓存。使用原生解压器的客户端直接使用 `.bin` 文件。
 
 ### 压缩包格式
 
