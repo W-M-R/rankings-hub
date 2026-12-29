@@ -1,6 +1,30 @@
 {
   "schemaVersion": 1,
   "current": {
+    "id": "5041eda84ff81c8bda8d1e1a84f8b0405f603a4f04c994f19b0062816fdec3ae",
+    "path": "releases/5041eda84ff81c8bda8d1e1a84f8b0405f603a4f04c994f19b0062816fdec3ae/index.json",
+    "revision": 5,
+    "version": "2026-12-29T04:26Z",
+    "distribution": {
+      "channel": "stable",
+      "tag": "v1.0.3",
+      "commit": "aee22bcbb2baf5da7f062c84ead2b2570a143c5c"
+    },
+    "bytes": 4605,
+    "sha256": "70aec405ce7e6729d5837bfbedf8e178308927f412a7d46e8d7844ee7e84f732",
+    "bundles": {
+      "format": 1,
+      "br": {
+        "bytes": 104308,
+        "sha256": "70b031e79a31392dbc23e09f01d7f61d03e173a50d5875ebc5214b7c302ddb34"
+      },
+      "gz": {
+        "bytes": 141259,
+        "sha256": "16a5f655fed30f4fbc6ae8829dc0eba999e014dec9f31a8675732124926c8aec"
+      }
+    }
+  },
+  "previous": {
     "id": "b8f24ed08ab5f99d28e805f52c6477439f34f7a037e4a41bc3f9750d83f6ed9b",
     "path": "releases/b8f24ed08ab5f99d28e805f52c6477439f34f7a037e4a41bc3f9750d83f6ed9b/index.json",
     "revision": 4,
@@ -21,30 +45,6 @@
       "gz": {
         "bytes": 141255,
         "sha256": "f3c87a0c19e51d34d5caa8faf9b525c210ae3c27093643be219f29d6b3d23a87"
-      }
-    }
-  },
-  "previous": {
-    "id": "ebb0f298bd43fa5f0ca9f956b6e636afa09f93a81c569caac8681f7dc6d8e486",
-    "path": "releases/ebb0f298bd43fa5f0ca9f956b6e636afa09f93a81c569caac8681f7dc6d8e486/index.json",
-    "revision": 3,
-    "version": "2026-12-29T04:26Z",
-    "distribution": {
-      "channel": "stable",
-      "tag": "v1.0.1",
-      "commit": "b90de8e8af9858601b5c7a444c1c66d91e0322d1"
-    },
-    "bytes": 4605,
-    "sha256": "6bd02fc596813f41ad9a95f4eba548cdb6565ca5d0257bf9e9170526fc03270f",
-    "bundles": {
-      "format": 1,
-      "br": {
-        "bytes": 104264,
-        "sha256": "a425b61d9b1e767756ea0619f33590767f80951c958051a279c5e19477fb6ad3"
-      },
-      "gz": {
-        "bytes": 141258,
-        "sha256": "0d7b7a101c523f0433be41e96988c12c9873ffdc8bcac3a7b5873f1fccefd20c"
       }
     }
   }
