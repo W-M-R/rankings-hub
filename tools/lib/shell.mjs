@@ -6,6 +6,7 @@ function render() {
     'index.html',
     'app/main.js',
     'app/ui.js',
+    'app/preferences.js',
     'app/style.css',
     'app/mark.svg',
     'app/client-v1.js',

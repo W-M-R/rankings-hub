@@ -209,3 +209,5 @@ export function decodeV1(data, version = appVersion) {
     },
   };
 }
+
+export { row as normalizeItem };

@@ -1,6 +1,6 @@
 # Rankings Hub · 使用与维护
 
-[今日情报](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [每日 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [情报 JSON](https://w-m-r.github.io/rankings-hub/data/radar/brief.json)
+[今日情报](https://rankings-hub.starexplorer.top/) · [原始榜单](https://rankings-hub.starexplorer.top/rankings.html) · [每日 RSS](https://rankings-hub.starexplorer.top/data/radar/feed.xml) · [情报 JSON](https://rankings-hub.starexplorer.top/data/radar/brief.json)
 
 ## 从哪里开始
 
@@ -31,11 +31,15 @@ iOS 使用免费综合榜与所采分类榜中的最好名次，两者可能切�
 
 ## 下载与缓存
 
-新版客户端先检查 [更新标记](https://w-m-r.github.io/rankings-hub/api/v1/latest.json)。需要更新时，独立客户端可以从发布附件读取压缩数据，网页使用同域 gzip 包。内置的校验和缓存机制继续生效。具体见 [接口与压缩格式](API.md)。
+新版客户端先检查 [更新标记](https://rankings-hub.starexplorer.top/api/v1/latest.json)。有更新时，从同一批数据中下载一份压缩包。校验失败保留本机缓存。具体见 [接口与压缩格式](API.md)。
+
+旧站和新站分别保存本机偏好。要迁移收藏、关注、隐藏列表、关键词和栏目设置，请在[旧站](https://w-m-r.github.io/rankings-hub/)的“偏好与订阅”导出备份，在新站同一位置导入。导入会合并已有项目，重复项目保留本机记录。请保管好含个人偏好的 JSON 文件。RSS 用户请换用本页顶部的新地址。
 
 ## 每日任务
 
-GitHub Actions 的 `.github/workflows/daily.yml` 每日 UTC 02 时计划运行，也可在 Actions → daily 手动执行。实际完成时间以页面为准。基础采集与公开扩展采集分开执行，源级失败会进入状态列表。构建并验证通过后，工作流更新 main 上的快照、精选历史和 README，再把静态网站发布到 gh-pages。日常采集锁定线上稳定版的提交号，沿用原仓库的单次提交发布方式。
+主站每日 UTC 02:00 左右（北京时间 10:00）开始采集，完成时间以页面为准。全部用户共用同一批数据。主站使用最近通过验证的正式版本和本机保存的历史数据，按来源记录采集状态。网站、API、RSS 和历史记录一起切换。校验失败时继续提供上次的内容。
+
+GitHub 的 `daily` 工作流负责正式版发布和备用站。仓库变量 `RANKINGS_SELF_HOSTED=true` 时跳过云端定时采集。手动运行默认复用备用站数据。清除此变量可恢复 GitHub 采集，切回前应先同步历史记录并停用主站的采集定时器。README 中的榜单是仓库快照。
 
 - `content/feeds.json` 收录公开 RSS / Atom，数组各项依次为栏目、来源名、HTTPS 地址。
 - `content/alternatives.yml` 维护人工替代品，`content/directory.json` 维护外部访问入口。
@@ -76,7 +80,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 默认工作流用 CPU 运行固定版本的 [多语言 MiniLM](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) 做主题分类与相似度匹配。模型缓存在 raw/model-cache，模型文件与向量不发布。相似度只用于推荐，不能证明两个项目相同。工作进程超时或依赖不可用时，回退到关键词关联与基于指标的解读。设置 `RADAR_LOCAL=0` 可跳过。
 
-生成式摘要默认关闭。需要时把支持 Chat Completions 的完整 HTTPS 地址和对应密钥分别存到仓库 Actions Secrets 的 `RADAR_AI_URL`、`RADAR_AI_TOKEN`，模型名写入 Actions Variables 的 `RADAR_AI_MODEL`。只对每日精选发送公开标题、短描述和指标。生成结果会公开，使用前确认模型服务的计费与处理条款。服务不可用时保留原始内容与本地导读。
+主站默认关闭生成式摘要，不需要付费模型密钥。以下 Actions 选项只适用于手动或恢复的 GitHub 采集。需要时将兼容 Chat Completions 的 HTTPS 地址和密钥分别存入 Actions Secrets 的 `RADAR_AI_URL`、`RADAR_AI_TOKEN`，模型名存入 Actions Variables 的 `RADAR_AI_MODEL`。仅发送入选的公开标题、短描述和指标，结果会公开。服务不可用时保留原始内容与本地导读。
 
 ### 订阅和推送
 

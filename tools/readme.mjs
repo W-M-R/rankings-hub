@@ -88,9 +88,9 @@ export function generateReadme(manifest) {
   const parts = [];
   parts.push('# rankings-hub');
   parts.push('');
-  parts.push('每日产品与技术情报 · [今日精选](https://w-m-r.github.io/rankings-hub/) · [原始榜单](https://w-m-r.github.io/rankings-hub/rankings.html) · [订阅 RSS](https://w-m-r.github.io/rankings-hub/data/radar/feed.xml) · [使用与开发指南](GUIDE.md) · [App 接入与兼容策略](API.md) · [稳定版](https://github.com/W-M-R/rankings-hub/releases/latest)');
+  parts.push('每日产品与技术情报 · [今日精选](https://rankings-hub.starexplorer.top/) · [原始榜单](https://rankings-hub.starexplorer.top/rankings.html) · [订阅 RSS](https://rankings-hub.starexplorer.top/data/radar/feed.xml) · [使用与开发指南](GUIDE.md) · [App 接入与兼容策略](API.md) · [稳定版](https://github.com/W-M-R/rankings-hub/releases/latest)');
   parts.push('');
-  parts.push(`**Last update:** ${v.replace('T', ' ').replace('Z', ' UTC')} · **[Open the site](https://w-m-r.github.io/rankings-hub/)**`);
+  parts.push(`**仓库快照** ${v.replace('T', ' ').replace('Z', ' UTC')} · **[获取每日更新](https://rankings-hub.starexplorer.top/)** · [备用站](https://w-m-r.github.io/rankings-hub/)`);
   parts.push('');
 
   for (const w of ['daily', 'weekly', 'monthly', 'quarterly', 'yearly']) {

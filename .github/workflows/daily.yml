@@ -10,7 +10,7 @@ on:
       reuse_data:
         type: boolean
         description: '仅用已发布数据重建当前稳定版，跳过采集、模型与通知'
-        default: false
+        default: true
 
 permissions:
   contents: write
@@ -22,7 +22,8 @@ jobs:
     if: >-
       (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft &&
       startsWith(github.event.release.tag_name, 'v1.')) ||
-      (github.event_name != 'release' && github.ref == 'refs/heads/main')
+      (github.event_name != 'release' && github.ref == 'refs/heads/main' &&
+      (github.event_name != 'schedule' || vars.RANKINGS_SELF_HOSTED != 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 40
     defaults:
